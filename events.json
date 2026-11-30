@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-11-30",
- "count": 285,
+ "count": 294,
  "events": [
   {
    "category": "onsite",
@@ -3851,6 +3851,252 @@
   },
   {
    "category": "onsite",
+   "datesNote": "2026年10月より定期開催。開催日は予約サイトのカレンダーに準じる",
+   "description": "多久市とイマーシブ・ラボ共同主催の宿泊周遊型マーダーミステリー。オカルト掲示板で知り合った参加者たちが多久市に伝わる「七不思議」の噂を追い、老舗旅館・富亀和旅館（6名1組貸切・1人1部屋）とまちを巡る1泊2日。15歳以上対象。",
+   "endDate": null,
+   "eventUrl": null,
+   "genres": [
+    "マーダーミステリー",
+    "宿泊型",
+    "周遊型"
+   ],
+   "id": 298,
+   "imagePageUrl": null,
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "佐賀県",
+   "priceText": "29,800円/人（1泊2日・夕食コース付き）",
+   "region": "九州・沖縄",
+   "runs": [
+    {
+     "datesNote": "2026年10月より定期開催。開催日は予約サイトのカレンダーに準じる",
+     "endDate": null,
+     "prefecture": "佐賀県",
+     "startDate": null,
+     "venue": "富亀和旅館（佐賀県多久市北多久町大字小侍805）ほか多久市内"
+    }
+   ],
+   "sourceName": null,
+   "startDate": null,
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『メグリ様の言うとおり』",
+   "venue": "富亀和旅館（佐賀県多久市北多久町大字小侍805）ほか多久市内",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2026年2月28日より順次開催（日程の詳細は予約サイトで確認）",
+   "description": "兵庫県加東市とイマーシブ・ラボ、マーダーミステリー専門店NAGAKUTSUが連携した宿泊周遊型マーダーミステリー。1泊2日で加東市を巡り、夜はホテルで骨董品オークションに参加する。16〜26人、2名1組での予約制。",
+   "endDate": null,
+   "eventUrl": "https://immersivelab.jp/Cursed-auction",
+   "genres": [
+    "マーダーミステリー",
+    "宿泊型",
+    "周遊型"
+   ],
+   "id": 299,
+   "imagePageUrl": "https://immersivelab.jp/Cursed-auction",
+   "imageUrl": "https://immersivelab.jp/assets/ba10d50e42_a0bb24c1-cdd2-49ff-8270-ea55a28b9a43.jpg",
+   "ongoing": false,
+   "prefecture": "兵庫県",
+   "priceText": "28,000円/人（夕食・朝食・宿泊費込み）",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "2026年2月28日より順次開催（日程の詳細は予約サイトで確認）",
+     "endDate": null,
+     "prefecture": "兵庫県",
+     "startDate": "2026-02-28",
+     "venue": "ホテルグリーンプラザ東条湖（兵庫県加東市）ほか加東市内"
+    }
+   ],
+   "sourceName": null,
+   "startDate": "2026-02-28",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『カースドオークション』",
+   "venue": "ホテルグリーンプラザ東条湖（兵庫県加東市）ほか加東市内",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "毎月開催（日程は特設ページで確認）。昼の部『言の葉の送り人』／夜の部『言の葉の護り人（宿泊付き）』",
+   "description": "山梨県丹波山村のイマーシブ・レストラン。物語と地元食材のコース料理が一体になった没入体験で、参加者は物語の登場人物として宴に参加し、村に伝わる伝統儀式の謎を解き明かす。昼の部はランチ、夜の部は宿泊付きディナー。",
+   "endDate": null,
+   "eventUrl": "https://immersivelab.jp/tabayama-immersive-village/",
+   "genres": [
+    "イマーシブ",
+    "宿泊型"
+   ],
+   "id": 300,
+   "imagePageUrl": "https://immersivelab.jp/tabayama-immersive-village/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "山梨県",
+   "priceText": "昼の部16,000円/人、夜の部29,000円/人（夜は宿泊付き・2名1組で予約）",
+   "region": "甲信越",
+   "runs": [
+    {
+     "datesNote": "毎月開催（日程は特設ページで確認）。昼の部『言の葉の送り人』／夜の部『言の葉の護り人（宿泊付き）』",
+     "endDate": null,
+     "prefecture": "山梨県",
+     "startDate": "2026-02-14",
+     "venue": "山梨県丹波山村（TABACAFEほか、宿泊先：ワーケーション丹波山／丹波山村交流促進センター）"
+    }
+   ],
+   "sourceName": null,
+   "startDate": "2026-02-14",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『狼ノ宴（おおかみのうたげ）』",
+   "venue": "山梨県丹波山村（TABACAFEほか、宿泊先：ワーケーション丹波山／丹波山村交流促進センター）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "予約制で随時開催（5名1組の貸切公演のみ受付）。開始時期は未確認",
+   "description": "8HOTEL CHIGASAKIを舞台にした宿泊型マーダーミステリー。裏組織「salon」の噂が集まるホテルを舞台に、日常と非日常が交錯する物語を1泊2日で体験する。5名貸切・GMレス・1人1部屋、16歳以上対象。",
+   "endDate": null,
+   "eventUrl": "https://immersivelab.jp/jitsuzokyozo_chigasaki/",
+   "genres": [
+    "マーダーミステリー",
+    "宿泊型"
+   ],
+   "id": 302,
+   "imagePageUrl": "https://immersivelab.jp/jitsuzokyozo_chigasaki/",
+   "imageUrl": "https://immersivelab.jp/assets/f1c8303b19_35179f16-acf7-423d-826d-c56f95112a96.jpg",
+   "ongoing": false,
+   "prefecture": "神奈川県",
+   "priceText": "23,300円/人（参加費8,000円＋宿泊費15,300円、食事なし）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "予約制で随時開催（5名1組の貸切公演のみ受付）。開始時期は未確認",
+     "endDate": null,
+     "prefecture": "神奈川県",
+     "startDate": null,
+     "venue": "8HOTEL CHIGASAKI（神奈川県茅ヶ崎市幸町18-35）"
+    }
+   ],
+   "sourceName": null,
+   "startDate": null,
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『実象、虚象。』",
+   "venue": "8HOTEL CHIGASAKI（神奈川県茅ヶ崎市幸町18-35）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2026年開催。会期の詳細は未確認",
+   "description": "映画『マジカル・シークレット・ツアー』（有村架純×黒木華×南沙良）の世界に迷い込む選択型ストーリーゲーム。運ぶのはただの小包か、それとも誰かの人生か——選択で結末が変わる。イマーシブ・ラボ企画制作。",
+   "endDate": null,
+   "eventUrl": null,
+   "genres": [
+    "イマーシブ"
+   ],
+   "id": 304,
+   "imagePageUrl": null,
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": null,
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "2026年開催。会期の詳細は未確認",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "渋谷サクラステージ"
+    }
+   ],
+   "sourceName": null,
+   "startDate": null,
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『ANOTHER ROUTE』",
+   "venue": "渋谷サクラステージ",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "飛び飛びの日程で開催（2026年10月28日〜12月公演分まで確認。以後の日程は公式サイト・Peatixで確認）。チケットはPeatixで日程ごとに販売",
+   "description": "イマーシブナイトが贈る少人数・完全没入型の非日常体験シリーズ「Strange Lounge」の第1弾（Story by シン太郎）。何の変哲もないラウンジを舞台に、命がけの勝負を愛する男の歪んだフェチを満たすため、デスゲームに巻き込まれていく。体験時間約60分、1組1〜4名（同一料金）、R-15（15歳以上対象）。運営は株式会社CRAFTRANS。第2弾「002」は近日公開予定。",
+   "endDate": null,
+   "eventUrl": "https://immersive-night.com/strangelounge/",
+   "genres": [
+    "イマーシブ"
+   ],
+   "id": 305,
+   "imagePageUrl": "https://immersive-night.com/strangelounge/",
+   "imageUrl": "https://immersive-night.com/strangelounge/img/og.png",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1組8,000円（2026年12月公演から1組10,000円に改定）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "飛び飛びの日程で開催（2026年10月28日〜12月公演分まで確認。以後の日程は公式サイト・Peatixで確認）。チケットはPeatixで日程ごとに販売",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-10-28",
+     "venue": "東京・北参道（集合場所は参加者にのみ連絡）"
+    }
+   ],
+   "sourceName": null,
+   "startDate": "2026-10-28",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『Strange Lounge：001 命がけフェチ』",
+   "venue": "東京・北参道（集合場所は参加者にのみ連絡）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2027年3月より定期開催（年間20回程度、開催日は予約サイトのカレンダーで確認）。チケットは2026年11月30日14:00より販売開始（escape.id）",
+   "description": "山形県大石田町とイマーシブ・ラボが共同企画した宿泊周遊型イマーシブ観光体験。20年前に埋めたタイムカプセルを掘りに帰郷した友人・薫から届いた「誰か、私を見つけて」というメッセージを最後に連絡が途絶え、参加者は消えた友人を探す旅人として町を巡る。地元劇団MOYUとCeremotionの俳優陣が出演し、Webシステム「記憶の箱」を使って物語が進む。各回最大13名、2名から参加可、15歳以上（推奨18歳以上）。",
+   "endDate": null,
+   "eventUrl": "https://immersivelab.jp/yumeutsushi/",
+   "genres": [
+    "イマーシブ",
+    "宿泊型",
+    "周遊型"
+   ],
+   "id": 306,
+   "imagePageUrl": "https://immersivelab.jp/yumeutsushi/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "山形県",
+   "priceText": "30,800円/人（1泊2日・夕食／朝食付き）",
+   "region": "東北",
+   "runs": [
+    {
+     "datesNote": "2027年3月より定期開催（年間20回程度、開催日は予約サイトのカレンダーで確認）。チケットは2026年11月30日14:00より販売開始（escape.id）",
+     "endDate": null,
+     "prefecture": "山形県",
+     "startDate": null,
+     "venue": "山形県北村山郡大石田町（集合：KOE no KURA、宿泊：アトリエ×ゲストハウス KURUTO）"
+    }
+   ],
+   "sourceName": null,
+   "startDate": null,
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『ユメウツシ ―記憶の箱と、消えた君―』",
+   "venue": "山形県北村山郡大石田町（集合：KOE no KURA、宿泊：アトリエ×ゲストハウス KURUTO）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": null,
    "description": "童話の住人たちが迷い込んだ不思議なホテルの新人コンシェルジュとなり、館内に隠された手がかりを集めて謎を解く没入型謎解きステイプラン。タカラッシュの「ブラックレーベル」シリーズ。想定所要時間は5時間〜。謎解きキット、プラン限定オリジナルカクテル、朝食付き。予約は2026年10月26日より受付。",
    "endDate": "2027-05-31",
@@ -4889,6 +5135,42 @@
    "ticketUrl": "https://w.pia.jp/t/exhibition-of-silenthill2/",
    "title": "EXHIBITION OF SILENT HILL 2 Return Tour",
    "venue": "心斎橋PARCO 9F EVENT SPACE",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2026年12月〜2027年4月の土日に開催（1泊2日）。日程ごとに対象年齢が異なる（20〜32歳／28〜39歳／35〜49歳）。予約はEscape ID",
+   "description": "イマーシブ・ラボ×8HOTELの宿泊周遊型「恋活」イベント。受付でスマホの電源を切り、同じものを手にした“誰か”を湘南の街で探して手紙で想いを伝える1泊2日の恋愛リアリティ体験。公式FAQでは「純粋な恋活イベントでゲームや作られた物語はない」と明記されている。",
+   "endDate": "2027-04-04",
+   "eventUrl": "https://immersivelab.jp/loveencount/",
+   "genres": [
+    "イマーシブ",
+    "宿泊型",
+    "周遊型"
+   ],
+   "id": 301,
+   "imagePageUrl": "https://immersivelab.jp/loveencount/",
+   "imageUrl": "https://love-encount-lp-2026.netlify.app/assets/ogp.png",
+   "ongoing": false,
+   "prefecture": "神奈川県",
+   "priceText": "32,800円/人（初回12/19〜20の回のみ先行体験価格25,000円/人）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "2026年12月〜2027年4月の土日に開催（1泊2日）。日程ごとに対象年齢が異なる（20〜32歳／28〜39歳／35〜49歳）。予約はEscape ID",
+     "endDate": "2027-04-04",
+     "prefecture": "神奈川県",
+     "startDate": "2026-12-19",
+     "venue": "8HOTEL CHIGASAKI（女性宿泊）／8HOTEL SHONAN FUJISAWA（男性宿泊）、茅ヶ崎・藤沢エリア"
+    }
+   ],
+   "sourceName": null,
+   "startDate": "2026-12-19",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『LOVE ENCOUNT（ラブエンカウント）』",
+   "venue": "8HOTEL CHIGASAKI（女性宿泊）／8HOTEL SHONAN FUJISAWA（男性宿泊）、茅ヶ崎・藤沢エリア",
    "venueType": "limited"
   },
   {
@@ -11282,6 +11564,41 @@
    "ticketUrl": "https://w.pia.jp/t/mu-psychic-lab/",
    "title": "映像センター Presents ムー超能力研究所 イマーシブ謎解き ～人類覚醒計画～ MU PSYCHIC LAB",
    "venue": "SUPERNOVA KAWASAKI",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "ウルトラマンシリーズ60周年記念の参加型ストーリー体験。映像・音響・演劇で構成されたウルトラマンの世界を実際に歩きながら、自らの選択で物語や結末を変えていく。体験企画制作はイマーシブ・ラボ（主催：三菱地所／ぴあ／灯白社）。",
+   "endDate": "2026-08-16",
+   "eventUrl": "https://event.tohakusha.com/ultraman_sde",
+   "genres": [
+    "イマーシブ",
+    "展示"
+   ],
+   "id": 303,
+   "imagePageUrl": "https://event.tohakusha.com/ultraman_sde",
+   "imageUrl": "https://event.tohakusha.com/ultraman_sde/assets/images/ogp.png",
+   "ongoing": false,
+   "prefecture": "神奈川県",
+   "priceText": null,
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": "2026-08-16",
+     "prefecture": "神奈川県",
+     "startDate": "2026-07-27",
+     "venue": "ランドマークホール（横浜市西区みなとみらい2-2-1 ランドマークプラザ5F）"
+    }
+   ],
+   "sourceName": null,
+   "startDate": "2026-07-27",
+   "status": "ended",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『没入型体験イベント：ウルトラマン ストーリーダイブ展』",
+   "venue": "ランドマークホール（横浜市西区みなとみらい2-2-1 ランドマークプラザ5F）",
    "venueType": "limited"
   },
   {
