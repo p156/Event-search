@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-02",
  "count": 294,
  "events": [
   {
@@ -2369,7 +2369,7 @@
     "周遊型"
    ],
    "id": 21,
-   "imagePageUrl": "https://prcdn.freetls.fastly.net/release_image/148619/180/148619-180-982b7b1f045d7f5f2c6c143e6ebd8025-907x1280.jpg",
+   "imagePageUrl": "https://escape.id/platform0/",
    "imageUrl": "https://escape.id/platform0/images/ogp_pf0.jpg",
    "ongoing": false,
    "prefecture": "東京都",
@@ -4765,8 +4765,8 @@
     "イマーシブ"
    ],
    "id": 12,
-   "imagePageUrl": "http://tokyoimmersivedining.com",
-   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/1dfa3544-4fb8-437d-a5d6-960e76751f39",
+   "imagePageUrl": "https://tokyoimmersivedining.com/InformationTicket",
+   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/7d642169-e594-4dd5-905c-ffaffa7a5688",
    "ongoing": false,
    "prefecture": "東京都",
    "priceText": "国内在住者 平日23,000円、金夜・土日祝・12/30〜1/3 25,000円、スペシャルデー27,000円（税込）。当日券は+1,000円",
@@ -10859,8 +10859,8 @@
     "展示"
    ],
    "id": 10,
-   "imagePageUrl": "https://meipam.net/",
-   "imageUrl": "https://meipam.net/assets/images/ogp.png",
+   "imagePageUrl": "https://yokaimuseum.on-the-trip.com",
+   "imageUrl": "https://yokaimuseum.on-the-trip.com/images/ogp.jpg",
    "ongoing": true,
    "prefecture": "香川県",
    "priceText": "大人2,500円／中高生1,250円（ローソンチケット掲載価格）",
@@ -11270,8 +11270,8 @@
     "イマーシブ"
    ],
    "id": 5,
-   "imagePageUrl": "https://pt-kikaku.jimdofree.com/%E6%AC%A1%E5%9B%9E%E5%85%AC%E6%BC%94%E6%83%85%E5%A0%B1/",
-   "imageUrl": "https://image.jimcdn.com/app/cms/image/transf/none/path/s8f3898f25582e93b/image/i2e8fa590cec53672/version/1566493876/image.jpg",
+   "imagePageUrl": "https://pt-kikaku.jimdofree.com",
+   "imageUrl": "https://image.jimcdn.com/app/cms/image/transf/none/path/s8f3898f25582e93b/image/i10efb67cf5169beb/version/1774168212/image.jpg",
    "ongoing": false,
    "prefecture": "大阪府",
    "priceText": "ランチまたはディナー 6,000円／オードブル＆デザート 5,500円",
