@@ -5538,7 +5538,7 @@
   },
   {
    "category": "onsite",
-   "datesNote": "予約は箱根仙石原プリンスホテルの宿泊プランとしてプリンスホテルズ公式予約から（2026年12月1日12:00受付開始）。予約にはSeibu Prince Global Rewards（SEIBU PRINCE CLUB）への入会が必須で、一般（非会員）向け販売はなし",
+   "datesNote": "予約は箱根仙石原プリンスホテルの宿泊プランとしてプリンスホテルズ公式予約から（2026年12月1日12:00受付開始）。予約にはSeibu Prince Global Rewards（SEIBU PRINCE CLUB）への入会が必須で、一般（非会員）向け販売はなし。2027年4月以降の販売開始は3月下旬頃以降を予定。一部除外日あり。",
    "description": "予約受付は2026-12-01 12:00開始、SEIBU PRINCE CLUB会員限定。一部除外日あり。",
    "endDate": "2027-07-19",
    "eventUrl": "https://liminalstay.s3.ap-northeast-1.amazonaws.com/hakone2027/lp/index.html",
@@ -5552,11 +5552,11 @@
    "imageUrl": null,
    "ongoing": false,
    "prefecture": "神奈川県",
-   "priceText": "1名あたり（2名1室）1泊朝食付き19,500円～／1泊2食付き26,900円～。入湯税150円別途",
+   "priceText": "1名あたり（2名1室）1泊朝食付き19,500円～／1泊2食付き（グリル）26,900円～／1泊2食付き（フレンチコース）32,200円～。入湯税150円別途",
    "region": "関東",
    "runs": [
     {
-     "datesNote": "予約は箱根仙石原プリンスホテルの宿泊プランとしてプリンスホテルズ公式予約から（2026年12月1日12:00受付開始）。予約にはSeibu Prince Global Rewards（SEIBU PRINCE CLUB）への入会が必須で、一般（非会員）向け販売はなし",
+     "datesNote": "予約は箱根仙石原プリンスホテルの宿泊プランとしてプリンスホテルズ公式予約から（2026年12月1日12:00受付開始）。予約にはSeibu Prince Global Rewards（SEIBU PRINCE CLUB）への入会が必須で、一般（非会員）向け販売はなし。2027年4月以降の販売開始は3月下旬頃以降を予定。一部除外日あり。",
      "endDate": "2027-07-19",
      "prefecture": "神奈川県",
      "startDate": "2027-01-14",
