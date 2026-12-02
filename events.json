@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-02",
- "count": 299,
+ "count": 295,
  "events": [
   {
    "category": "onsite",
@@ -1739,8 +1739,8 @@
   },
   {
    "category": "onsite",
-   "datesNote": "チケットはスクチケ（スクラップチケット）で販売（FC先行2026年10月3日〜、一般販売2026年10月10日12:00〜）。ひらかたパーク会場は入園券とのセット券をアソビュー！でも販売",
-   "description": "名探偵プリキュアたちと協力し、消えた宝箱の謎を解き明かす。制限時間なし、所要約60分。",
+   "datesNote": "ひらかたパーク休園日は開催なし。受付はウィザードヴィレッジ。ひらかたパーク入園券が別途必要（入園セット券はアソビューで販売）。制限時間はなく、クリアできなかった場合は翌日以降に続きをプレイ可能（入園券は再度必要）。チケットはスクチケ（スクラップチケット）で販売（FC先行2026年10月3日〜、一般販売2026年10月10日12:00〜）、ひらかたパーク入園券とのセット券はアソビュー！で販売",
+   "description": "SCRAPと『名探偵プリキュア！』の初コラボによる親子で楽しめるリアル脱出ゲーム。謎解きイベントに参加した参加者が、キュアット探偵事務所の仲間たちとチームを組み、最後の宝箱が消えた事件の調査に巻き込まれる。会場内を探索して手がかりを集め、時には連絡を取り合いながら怪盗団ファントムを追い、宝箱を取り戻すことを目指す。謎解きキットとWEBサイトを使い、所要時間は約60分、制限時間なし・人数制限なし・随時スタート。スマートフォンが必須。ヒント付きのファミリーキットがあるファミリーチケット（小学生以下の子1名と保護者1名）も用意されている。東京・吉祥寺店でも2026年11月27日〜2027年1月31日に開催。",
    "endDate": "2027-01-31",
    "eventUrl": "https://realdgame.jp/s/star-detective-precure/",
    "genres": [
@@ -1763,14 +1763,7 @@
      "venue": "リアル脱出ゲーム吉祥寺店"
     },
     {
-     "datesNote": "チケットはスクチケ（スクラップチケット）で販売（FC先行2026年10月3日〜、一般販売2026年10月10日12:00〜）。ひらかたパーク会場は入園券とのセット券をアソビュー！でも販売",
-     "endDate": "2027-01-11",
-     "prefecture": "大阪府",
-     "startDate": "2026-12-05",
-     "venue": "ひらかたパーク"
-    },
-    {
-     "datesNote": null,
+     "datesNote": "ひらかたパーク休園日は開催なし。受付はウィザードヴィレッジ。ひらかたパーク入園券が別途必要（入園セット券はアソビューで販売）。制限時間はなく、クリアできなかった場合は翌日以降に続きをプレイ可能（入園券は再度必要）。チケットのみの購入はスクチケ（スクラップチケット）、ひらかたパーク入園券とのセット券はアソビュー！で販売",
      "endDate": "2027-01-11",
      "prefecture": "大阪府",
      "startDate": "2026-12-05",
@@ -4170,48 +4163,6 @@
    "ticketUrl": null,
    "title": "ATC DreamCore CHRISTMAS 記憶の手帳",
    "venue": "ATC（アジア太平洋トレードセンター、スタート：ITM棟2階のクリスマスツリー）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "ひらかたパーク休園日は開催なし。受付はウィザードヴィレッジ。ひらかたパーク入園券が別途必要（入園セット券はアソビューで販売）。制限時間はなく、クリアできなかった場合は翌日以降に続きをプレイ可能（入園券は再度必要）。チケットのみの購入はスクチケ（スクラップチケット）、ひらかたパーク入園券とのセット券はアソビュー！で販売",
-   "description": "SCRAPと『名探偵プリキュア！』の初コラボによる親子で楽しめるリアル脱出ゲーム。謎解きイベントに参加した参加者が、キュアット探偵事務所の仲間たちとチームを組み、最後の宝箱が消えた事件の調査に巻き込まれる。会場内を探索して手がかりを集め、時には連絡を取り合いながら怪盗団ファントムを追い、宝箱を取り戻すことを目指す。謎解きキットとWEBサイトを使い、所要時間は約60分、制限時間なし・人数制限なし・随時スタート。スマートフォンが必須。ヒント付きのファミリーキットがあるファミリーチケット（小学生以下の子1名と保護者1名）も用意されている。東京・吉祥寺店でも2026年11月27日〜2027年1月31日に開催。",
-   "endDate": "2027-01-11",
-   "eventUrl": "https://realdgame.jp/s/star-detective-precure/",
-   "genres": [
-    "脱出ゲーム",
-    "謎解き"
-   ],
-   "id": 43,
-   "imagePageUrl": "https://realdgame.jp/s/star-detective-precure/",
-   "imageUrl": "https://realdgame.jp/s/star-detective-precure/img/og.jpg",
-   "ongoing": false,
-   "prefecture": "大阪府",
-   "priceText": "前売 一般 平日2,400円／土日祝・ハイシーズン2,700円、ファミリーチケット（子1名＋保護者1名）平日2,400円／土日祝2,700円、子ども追加1,200円〜（別途ひらかたパーク入園券が必要）",
-   "region": "関西",
-   "runs": [
-    {
-     "datesNote": "ひらかたパーク休園日は開催なし。受付はウィザードヴィレッジ。ひらかたパーク入園券が別途必要（入園セット券はアソビューで販売）。制限時間はなく、クリアできなかった場合は翌日以降に続きをプレイ可能（入園券は再度必要）。チケットのみの購入はスクチケ（スクラップチケット）、ひらかたパーク入園券とのセット券はアソビュー！で販売",
-     "endDate": "2027-01-11",
-     "prefecture": "大阪府",
-     "startDate": "2026-12-05",
-     "venue": "ひらかたパーク"
-    },
-    {
-     "datesNote": "ひらかたパーク休園日は開催なし。受付はウィザードヴィレッジ。ひらかたパーク入園券が別途必要（入園セット券はアソビューで販売）。制限時間はなく、クリアできなかった場合は翌日以降に続きをプレイ可能（入園券は再度必要）",
-     "endDate": "2027-01-11",
-     "prefecture": "大阪府",
-     "startDate": "2026-12-05",
-     "venue": "ひらかたパーク（大阪府枚方市枚方公園町1-1）"
-    }
-   ],
-   "sourceName": "SCRAP リアル脱出ゲーム公式特設サイト",
-   "startDate": "2026-12-05",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "リアル脱出ゲーム×名探偵プリキュア！『宝箱が消えちゃった!? 怪盗団ファントムからのナゾ』（ひらかたパーク）",
-   "venue": "ひらかたパーク",
    "venueType": "limited"
   },
   {
@@ -9113,6 +9064,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": "常設店舗。営業時間10:00〜23:00。住所は非公開で、予約完了後に案内される。完全キャッシュレス（現金不可）・事前決済制",
+   "description": "2026年4月にオープンしたマーダーミステリー専門店（東京・三田）。「観客のない劇場」をコンセプトに、360°没入空間の円形シアターでプロジェクションマッピングや8.1chサラウンドの演出とともに物語を体験する。運営は株式会社Sallyとマーダーミステリー制作チーム「週末倶楽部」によるレーベルLe Tsubo。実際に遊んで厳選した9作品（定員5〜8人、所要3〜6時間）を上演し、公演料金にはワンドリンクチケット500円分を含む。貸切ではプレイ映像を録画する「シネマティックログ」も購入可能",
+   "endDate": null,
+   "eventUrl": "https://mymy.letsubo.com/",
+   "genres": [
+    "マーダーミステリー",
+    "イマーシブ"
+   ],
+   "id": 322,
+   "imagePageUrl": "https://mymy.letsubo.com/",
+   "imageUrl": "https://mymy.letsubo.com/_astro/OGP.CSLBLiy3.png",
+   "ongoing": true,
+   "prefecture": "東京都",
+   "priceText": "作品により異なる（『鬼哭館の殺人事件』6,000円〜／人・休日7,500円など）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "常設店舗。営業時間10:00〜23:00。住所は非公開で、予約完了後に案内される。完全キャッシュレス（現金不可）・事前決済制",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "マダミスシアターMyMy（東京都港区三田・住所非公開、都営三田駅徒歩4分／JR田町駅徒歩7分）"
+    }
+   ],
+   "sourceName": "マダミスシアターMyMy公式サイト／マダミス.jp",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": "https://mdms.jp/shops/LeTsubo",
+   "title": "マダミスシアターMyMy",
+   "venue": "マダミスシアターMyMy（東京都港区三田・住所非公開、都営三田駅徒歩4分／JR田町駅徒歩7分）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
    "datesNote": "ルーム型（1〜4人）。土日祝のみ開催。所要約90分。終了日未定（常時開催）。制作：Escape GOAT × NANICA",
    "description": "NANICA下北沢店のルーム型謎解き。",
    "endDate": null,
@@ -9274,7 +9260,7 @@
      "venue": "リアル脱出ゲーム札幌店"
     },
     {
-     "datesNote": null,
+     "datesNote": "岡山追加開催：少年探偵SCRAP団先行2026-10-17〜10-23、一般販売2026-10-24 12:00〜",
      "endDate": "2027-02-14",
      "prefecture": "岡山県",
      "startDate": "2027-01-08",
@@ -9288,40 +9274,6 @@
    "ticketUrl": "https://realdgame.jp/s/zombie-homecenter/#market",
    "title": "リアル脱出ゲーム『ゾンビに囲まれたホームセンターからの脱出』",
    "venue": "リアル脱出ゲーム札幌店",
-   "venueType": "permanent"
-  },
-  {
-   "category": "onsite",
-   "datesNote": null,
-   "description": "SCRAP×サバンナ高橋茂雄 共同制作第5弾の岡山追加開催。少年探偵SCRAP団先行2026-10-17～10-23、一般販売2026-10-24 12:00～。チケットは公式特設サイトのチケット購入導線から購入する形式。",
-   "endDate": "2027-02-14",
-   "eventUrl": "https://realdgame.jp/s/zombie-homecenter/",
-   "genres": [
-    "脱出ゲーム"
-   ],
-   "id": 129,
-   "imagePageUrl": "https://realdgame.jp/s/zombie-homecenter/",
-   "imageUrl": "https://realdgame.jp/s/zombie-homecenter/assets/img/ogp_img.jpg",
-   "ongoing": false,
-   "prefecture": "岡山県",
-   "priceText": "前売：一般 平日3,700円／土日祝・ハイシーズン4,000円、グループチケット（1～4人）平日3,400円／人・土日祝等3,700円／人。当日券あり（2026-11-11料金改定後）",
-   "region": "中国・四国",
-   "runs": [
-    {
-     "datesNote": null,
-     "endDate": "2027-02-14",
-     "prefecture": "岡山県",
-     "startDate": "2027-01-08",
-     "venue": "リアル脱出ゲーム岡山店"
-    }
-   ],
-   "sourceName": "SCRAP公式特設サイト／J-CASTニュース（プレスリリース）",
-   "startDate": "2027-01-08",
-   "status": "permanent",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "リアル脱出ゲーム『ゾンビに囲まれたホームセンターからの脱出』（岡山）",
-   "venue": "リアル脱出ゲーム岡山店",
    "venueType": "permanent"
   },
   {
@@ -9479,41 +9431,6 @@
    "ticketUrl": null,
    "title": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』",
    "venue": "リアル脱出ゲーム大阪南堀江店",
-   "venueType": "permanent"
-  },
-  {
-   "category": "onsite",
-   "datesNote": null,
-   "description": "夜間警備員として宇宙博物館に閉じ込められ、動き出す展示物を調査しながら脱出を目指すSCRAPのリアル脱出ゲーム。1チーム最大4人、制限時間60分（所要約110分）。",
-   "endDate": "2027-02-28",
-   "eventUrl": "https://realdgame.jp/s/space-museum/",
-   "genres": [
-    "脱出ゲーム",
-    "謎解き"
-   ],
-   "id": 128,
-   "imagePageUrl": "https://realdgame.jp/s/space-museum/",
-   "imageUrl": "https://realdgame.jp/s/space-museum/img/og.jpg",
-   "ongoing": false,
-   "prefecture": "愛知県",
-   "priceText": "前売 一般 平日 4,000円・土日祝 4,300円（当日は各+300円、グループ割・年齢割引あり）",
-   "region": "中部・東海",
-   "runs": [
-    {
-     "datesNote": null,
-     "endDate": "2027-02-28",
-     "prefecture": "愛知県",
-     "startDate": "2027-01-07",
-     "venue": "リアル脱出ゲーム名古屋店"
-    }
-   ],
-   "sourceName": "SCRAP公式サイト",
-   "startDate": "2027-01-07",
-   "status": "permanent",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "リアル脱出ゲーム『真夜中の宇宙博物館からの脱出』（名古屋）",
-   "venue": "リアル脱出ゲーム名古屋店",
    "venueType": "permanent"
   },
   {
@@ -9862,8 +9779,8 @@
   },
   {
    "category": "onsite",
-   "datesNote": "仙台会場の会期は未確認",
-   "description": "TVアニメ『葬送のフリーレン』コラボ第2弾の福岡公演。フリーレンたちと協力し、村に潜む魔族を探し出す体験型ゲーム。",
+   "datesNote": "原宿店（2026年9月10日〜12月6日）、大阪心斎橋店（2026年10月16日〜2027年1月11日）、名古屋店（2026年10月29日〜2027年1月31日）、仙台・イベントホール松栄（2027年1月23日・24日）、福岡・西鉄ホール（2027年1月27日〜31日）で開催",
+   "description": "TVアニメ『葬送のフリーレン』とリアル脱出ゲームのコラボ。フリーレンたちと協力し、魔族に支配された村と勇者ヒンメルを救う体験型ゲーム（制限時間60分、所要約120分）。東京・原宿会場はシリーズ最初の開催地。録り下ろしボイスで物語が進行する。",
    "endDate": "2027-01-31",
    "eventUrl": "https://realdgame.jp/s/frieren2/",
    "genres": [
@@ -9874,7 +9791,7 @@
    "imageUrl": "https://realdgame.jp/s/frieren2/common/images/ogp2.webp",
    "ongoing": false,
    "prefecture": "東京都・大阪府・愛知県・宮城県・福岡県",
-   "priceText": "前売 平日 一般3,700円／for kids 1,850円、土日祝 4,000円／2,000円。当日 平日4,000円、土日祝4,300円",
+   "priceText": "前売 一般 平日3,700円／土日祝・ハイシーズン4,000円（小学生以下は半額のfor kids割あり）。当日 平日4,000円／土日祝4,300円。特典付きチケットは+3,500円",
    "region": "中部・東海",
    "runs": [
     {
@@ -9899,7 +9816,7 @@
      "venue": "リアル脱出ゲーム名古屋店"
     },
     {
-     "datesNote": "仙台会場の会期は未確認",
+     "datesNote": null,
      "endDate": "2027-01-24",
      "prefecture": "宮城県",
      "startDate": "2027-01-23",
@@ -9920,117 +9837,6 @@
    "ticketUrl": "https://realdgame.jp/ajito/harajuku/2026/06/frieren2.html",
    "title": "リアル脱出ゲーム×葬送のフリーレン『魔族潜む村からの脱出』",
    "venue": "リアル脱出ゲーム大阪心斎橋店",
-   "venueType": "permanent"
-  },
-  {
-   "category": "onsite",
-   "datesNote": null,
-   "description": "名古屋・福岡・仙台・東京へ巡回。",
-   "endDate": "2027-01-11",
-   "eventUrl": "https://realdgame.jp/s/frieren2/",
-   "genres": [
-    "脱出ゲーム"
-   ],
-   "id": 42,
-   "imagePageUrl": "https://realdgame.jp/s/frieren2/",
-   "imageUrl": "https://realdgame.jp/s/frieren2/common/images/ogp2.webp",
-   "ongoing": false,
-   "prefecture": "大阪府",
-   "priceText": "3,700〜4,300円",
-   "region": "関西",
-   "runs": [
-    {
-     "datesNote": null,
-     "endDate": "2027-01-11",
-     "prefecture": "大阪府",
-     "startDate": "2026-10-16",
-     "venue": "リアル脱出ゲーム大阪心斎橋店"
-    }
-   ],
-   "sourceName": "SCRAP公式",
-   "startDate": "2026-10-16",
-   "status": "permanent",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "リアル脱出ゲーム×葬送のフリーレン『魔族潜む村からの脱出』（大阪）",
-   "venue": "リアル脱出ゲーム大阪心斎橋店",
-   "venueType": "permanent"
-  },
-  {
-   "category": "onsite",
-   "datesNote": null,
-   "description": "TVアニメ『葬送のフリーレン』とリアル脱出ゲームのコラボ。フリーレンたちと協力し、魔族に支配された村と勇者ヒンメルを救う体験型ゲーム（制限時間60分、所要約120分）。東京・原宿会場はシリーズ最初の開催地。録り下ろしボイスで物語が進行する。",
-   "endDate": "2026-12-06",
-   "eventUrl": "https://realdgame.jp/s/frieren2/",
-   "genres": [
-    "脱出ゲーム",
-    "謎解き"
-   ],
-   "id": 143,
-   "imagePageUrl": "https://realdgame.jp/s/frieren2/",
-   "imageUrl": "https://realdgame.jp/s/frieren2/common/images/ogp2.webp",
-   "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": "前売 一般 平日3,700円／土日祝・ハイシーズン4,000円（当日4,000円／4,300円）。特典付きは+3,500円",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": null,
-     "endDate": "2026-12-06",
-     "prefecture": "東京都",
-     "startDate": "2026-09-10",
-     "venue": "リアル脱出ゲーム原宿店"
-    }
-   ],
-   "sourceName": "SCRAP公式サイト",
-   "startDate": "2026-09-10",
-   "status": "permanent",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "リアル脱出ゲーム×葬送のフリーレン『魔族潜む村からの脱出』（東京）",
-   "venue": "リアル脱出ゲーム原宿店",
-   "venueType": "permanent"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "名古屋店の開催期間は公式特設ページで確認（2026年10月29日〜2027年1月31日）。ほかに原宿店（2026年9月10日〜12月6日）、大阪心斎橋店（2026年10月16日〜2027年1月11日）、仙台・イベントホール松栄（2027年1月23日・24日）、福岡・西鉄ホール（2027年1月27日〜31日）でも開催",
-   "description": "TVアニメ『葬送のフリーレン』とSCRAPのコラボ最新作。勇者ヒンメルが魔王を討伐する前の物語で、魔族の「仲を引き裂く魔法」に支配され村人同士が憎しみ合う村グラウベンを舞台に、罠にはめられたヒンメルが完全に魔法の支配下に陥るまでの60分で、村人に紛れた魔族を探し出して倒すことが目的。プレイヤーは「誰とでも仲良くできる魔法」の使い手としてフリーレンたちと協力し、物語は登場キャラクターの録り下ろしボイスで進行する。1人でも、家族や友人とでも参加できる。",
-   "endDate": "2027-01-31",
-   "eventUrl": "https://realdgame.jp/s/frieren2/",
-   "genres": [
-    "脱出ゲーム",
-    "謎解き"
-   ],
-   "id": 61,
-   "imagePageUrl": "https://realdgame.jp/s/frieren2/",
-   "imageUrl": "https://realdgame.jp/s/frieren2/common/images/ogp2.webp",
-   "ongoing": false,
-   "prefecture": "愛知県",
-   "priceText": "前売 一般 平日3,700円／土日祝・ハイシーズン4,000円（小学生以下は半額のfor kids割あり、特典付きチケットは＋3,500円）。当日券は別料金",
-   "region": "中部・東海",
-   "runs": [
-    {
-     "datesNote": null,
-     "endDate": "2027-01-31",
-     "prefecture": "愛知県",
-     "startDate": "2026-10-29",
-     "venue": "リアル脱出ゲーム名古屋店"
-    },
-    {
-     "datesNote": "名古屋店の開催期間は公式特設ページで確認（2026年10月29日〜2027年1月31日）。ほかに原宿店（2026年9月10日〜12月6日）、大阪心斎橋店（2026年10月16日〜2027年1月11日）、仙台・イベントホール松栄（2027年1月23日・24日）、福岡・西鉄ホール（2027年1月27日〜31日）でも開催",
-     "endDate": "2027-01-31",
-     "prefecture": "愛知県",
-     "startDate": "2026-10-29",
-     "venue": "リアル脱出ゲーム名古屋店（愛知県名古屋市中区大須4-1-71 矢場町中駒ビル）"
-    }
-   ],
-   "sourceName": "SCRAP リアル脱出ゲーム公式特設サイト",
-   "startDate": "2026-10-29",
-   "status": "permanent",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "リアル脱出ゲーム×葬送のフリーレン『魔族潜む村からの脱出』（名古屋）",
-   "venue": "リアル脱出ゲーム名古屋店",
    "venueType": "permanent"
   },
   {
@@ -10434,6 +10240,41 @@
    "ticketUrl": null,
    "title": "現場捜査ゲーム『演じすぎた男』",
    "venue": "名古屋",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "常設店舗（貸切公演専門・完全予約制）。1名での参加は不可で、代表者が必要人数を集めて申し込む。支払いは当日現金。予約は公式サイトから",
+   "description": "ライブ・キャスト・レーベル「黒ねこ座」の専用スタジオ（東京・千駄ヶ谷）。座長の和井みずき、三葉彩夏、亀田理紗、高地真吾らプロのGM／キャストが、マーダーミステリーやストーリープレイングを貸切公演で届ける。中国発の大型作品『立方館』（約7時間）や学園ものストーリープレイング『告別詩』、協力型マーダーミステリー『Lost/Remembrance』など、長編で濃厚な作品が中心",
+   "endDate": null,
+   "eventUrl": "https://www.kuronekoza.jp/",
+   "genres": [
+    "マーダーミステリー",
+    "イマーシブ"
+   ],
+   "id": 321,
+   "imagePageUrl": "https://www.kuronekoza.jp/",
+   "imageUrl": "https://www.kuronekoza.jp/banner.jpg",
+   "ongoing": true,
+   "prefecture": "東京都",
+   "priceText": "作品により異なる（『立方館』12,000〜13,500円／人、『Lost/Remembrance』8,000円／人など）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "常設店舗（貸切公演専門・完全予約制）。1名での参加は不可で、代表者が必要人数を集めて申し込む。支払いは当日現金。予約は公式サイトから",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "黒ねこ座スタジオ（東京都渋谷区千駄ケ谷1-28-8 407号室）"
+    }
+   ],
+   "sourceName": "黒ねこ座公式サイト",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "黒ねこ座",
+   "venue": "黒ねこ座スタジオ（東京都渋谷区千駄ケ谷1-28-8 407号室）",
    "venueType": "permanent"
   },
   {
