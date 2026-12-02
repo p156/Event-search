@@ -392,8 +392,11 @@ function chainHits(e){
       hit = {key:"brand:リアル脱出ゲーム", name:"リアル脱出ゲーム", label:m[1], full:"リアル脱出ゲーム"+m[1]+"店"};
     else if ((m = s.match(/探偵キャンプ[\s　]*(.+?店)/)))
       hit = {key:"brand:探偵キャンプ", name:"探偵キャンプ", label:m[1].replace(/店$/,"").replace(/^劇場[\s　]*/,"").trim(), full:"探偵キャンプ"+m[1]};
-    else if (s.includes("クインズワルツ"))
-      hit = {key:"store:クインズワルツ大塚店", name:"クインズワルツ大塚店", label:"大塚", full:"クインズワルツ大塚店"};
+    else if (s.includes("クインズワルツ")){
+      const qm = s.match(/クインズワルツ[\s　]*(フォレスト[①②１２12]|.+?店)/);
+      const qlab = qm ? qm[1].replace(/店$/,"") : "大塚";
+      hit = {key:"brand:クインズワルツ", name:"クインズワルツ", label:qlab, full:"クインズワルツ"+(qm?qm[1]:"大塚店")};
+    }
     else if (s.includes("ジョルディーノ")){
       if (s.includes("ザナティブ")) hit = {key:"store:ジョルディーノ／ザナティブ", name:"ジョルディーノ／ザナティブ", label:"ザナティブ", full:"ジョルディーノ／ザナティブ"};
       else if (s.includes("立川") || s.includes("吉祥寺")) hit = {key:"store:ジョルディーノ立川・吉祥寺", name:"ジョルディーノ立川・吉祥寺", label:"立川・吉祥寺", full:"ジョルディーノ立川・吉祥寺"};
@@ -429,7 +432,7 @@ function isHouse(e, cardName, storeFull){
     if (t === cand) return true;
     if (t.startsWith(cand) && /^(＝.*|公演|レギュラー公演|オープン公演|店舗公演|マーダーミステリー公演)$/.test(t.slice(cand.length))) return true;
   }
-  if ((cardName === "探偵キャンプ" || cardName === "イマーシブジャーニー") && nospace(e.title).startsWith(nospace(cardName)) && !(e.title||"").includes("『") && !(e.title||"").includes("からの脱出")) return true;
+  if ((cardName === "探偵キャンプ" || cardName === "イマーシブジャーニー" || cardName === "クインズワルツ") && nospace(e.title).startsWith(nospace(cardName)) && !(e.title||"").includes("『") && !(e.title||"").includes("からの脱出")) return true;
   return false;
 }
 function buildCards(){

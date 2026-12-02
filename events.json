@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-02",
- "count": 294,
+ "count": 299,
  "events": [
   {
    "category": "onsite",
@@ -3826,15 +3826,15 @@
    "datesNote": "2026年10月より定期開催。開催日は予約サイトのカレンダーに準じる",
    "description": "多久市とイマーシブ・ラボ共同主催の宿泊周遊型マーダーミステリー。オカルト掲示板で知り合った参加者たちが多久市に伝わる「七不思議」の噂を追い、老舗旅館・富亀和旅館（6名1組貸切・1人1部屋）とまちを巡る1泊2日。15歳以上対象。",
    "endDate": null,
-   "eventUrl": null,
+   "eventUrl": "https://immersivelab.jp/megurisama/",
    "genres": [
     "マーダーミステリー",
     "宿泊型",
     "周遊型"
    ],
    "id": 298,
-   "imagePageUrl": null,
-   "imageUrl": null,
+   "imagePageUrl": "https://immersivelab.jp/megurisama/",
+   "imageUrl": "https://immersivelab.jp/megurisama/assets/ogp.jpg",
    "ongoing": false,
    "prefecture": "佐賀県",
    "priceText": "29,800円/人（1泊2日・夕食コース付き）",
@@ -4065,6 +4065,41 @@
    "ticketUrl": null,
    "title": "『ユメウツシ ―記憶の箱と、消えた君―』",
    "venue": "山形県北村山郡大石田町（集合：KOE no KURA、宿泊：アトリエ×ゲストハウス KURUTO）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "キットは尼子騒兵衛漫画ギャラリーで販売（平日10:00〜17:00／土日祝10:00〜18:00）。一年生編は月曜日（祝日の場合は翌日）と年末年始（12/29〜1/2）は一部施設が休館し一部プレイ不可。制限時間なし・日をまたいでの参加可",
+   "description": "落第忍者乱太郎のキャラクターと共に尼崎の名所を巡る周遊型リアル謎解き。参加キットを購入し、LINEアプリとWebを使って謎を解き進める。一年生編（阪神尼崎駅周辺）と上級生編（広範囲）の2コースがあり、両方をクリアすると追加コースにも挑戦できる。ARでキャラクターと記念撮影も可能",
+   "endDate": "2027-06-30",
+   "eventUrl": "https://asobu-promotion.com/lp/rantaro/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 316,
+   "imagePageUrl": "https://asobu-promotion.com/lp/rantaro/",
+   "imageUrl": "https://asobu-promotion.com/lp/rantaro/assets/img/ogp.png",
+   "ongoing": false,
+   "prefecture": "兵庫県",
+   "priceText": "一年生編2,600円（尼子騒兵衛漫画ギャラリー入場料・尼崎城入城料込み）／上級生編2,800円",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "キットは尼子騒兵衛漫画ギャラリーで販売（平日10:00〜17:00／土日祝10:00〜18:00）。一年生編は月曜日（祝日の場合は翌日）と年末年始（12/29〜1/2）は一部施設が休館し一部プレイ不可。制限時間なし・日をまたいでの参加可",
+     "endDate": "2027-06-30",
+     "prefecture": "兵庫県",
+     "startDate": "2026-12-03",
+     "venue": "尼崎市内（キット販売：尼子騒兵衛漫画ギャラリー）"
+    }
+   ],
+   "sourceName": "落第忍者 なぞとき街巡り公式サイト（あそぶカンパニー）",
+   "startDate": "2026-12-03",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『落第忍者 なぞとき街巡り』",
+   "venue": "尼崎市内（キット販売：尼子騒兵衛漫画ギャラリー）",
    "venueType": "limited"
   },
   {
@@ -5462,7 +5497,7 @@
   },
   {
    "category": "onsite",
-   "datesNote": "2027年1月9日〜3月28日の土日祝に開催、1日4回公演。1月公演分のチケットは販売開始済み。料金は未確認",
+   "datesNote": "2027年1月9日〜3月28日の土日祝に開催、1日4回公演。集合・スタート地点は三省堂書店 神田神保町本店。チケットはPeatixで販売（各開催日のページ。当日は空席がある場合のみ受付で現金販売）",
    "description": "UNROUTE Inc.によるストーリーウォーク。骨伝導ヘッドホンで音声と音楽を聴きながら神保町の書店・カフェ・神社を巡る、約90分の物語体験。冬の神保町を舞台に、疎遠になった父の失踪と「人が消えるカフェ」の噂を追い、参加者自身が主人公として街を歩く。小学館の文芸誌「GOAT」が編集協力。1人参加も可能。",
    "endDate": "2027-03-28",
    "eventUrl": "https://unrouteinc.com/",
@@ -5475,7 +5510,7 @@
    "imageUrl": null,
    "ongoing": false,
    "prefecture": "東京都",
-   "priceText": null,
+   "priceText": "7,700円（税込）",
    "region": "関東",
    "runs": [
     {
@@ -6591,6 +6626,75 @@
   },
   {
    "category": "onsite",
+   "datesNote": "イマーシブジャーニー大阪は2026年12月19日開業（国内3店舗目）。営業時間10:00〜20:00（最終入場19:00）。チケットは2026年11月20日より公式サイトで販売開始",
+   "description": "フランスのExcurio制作の没入型探検VR『Horizon of Khufu ホライゾン・オブ・クフ 古代エジプトへの旅』。ヘッドマウントディスプレイを着けて広い空間を歩き回り、4500年前の古代エジプトへ。ギザ台地の上空飛行、クフ王のピラミッド頂上への登頂、大ピラミッド内部の通路と埋葬室、ナイル川でのクフ王の葬儀などを体験する。所要約60分。イマーシブジャーニー大阪の開業第1弾作品（常設）",
+   "endDate": null,
+   "eventUrl": "https://immersivejourney.jp/locations/osaka/",
+   "genres": [
+    "イマーシブ"
+   ],
+   "id": 317,
+   "imagePageUrl": "https://immersivejourney.jp/locations/osaka/",
+   "imageUrl": "https://images.microcms-assets.io/assets/1e04d31448074437968f10130b69119e/0344278d93a1498f9ecb7edaaebd94e5/45020-58-7f74c7b35d0351142b1e23e182358ff1-3900x2601.jpg",
+   "ongoing": false,
+   "prefecture": "大阪府",
+   "priceText": "一般（3名まで）平日4,000円／土休日5,000円、グループ（4名以上）平日3,800円／土休日4,500円（いずれも1名あたり・税込）",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "イマーシブジャーニー大阪は2026年12月19日開業（国内3店舗目）。営業時間10:00〜20:00（最終入場19:00）。チケットは2026年11月20日より公式サイトで販売開始",
+     "endDate": null,
+     "prefecture": "大阪府",
+     "startDate": "2026-12-19",
+     "venue": "イマーシブジャーニー大阪（ヒルトンプラザ イースト 8F）"
+    }
+   ],
+   "sourceName": "関西テレビ放送プレスリリース／イマーシブジャーニー公式サイト",
+   "startDate": "2026-12-19",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『ホライゾン・オブ・クフ』",
+   "venue": "イマーシブジャーニー大阪（ヒルトンプラザ イースト 8F）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2027年5月1日開始（終了日・料金は未確認）。ストーリープレイングシアターの常設シリーズ公演",
+   "description": "12星座を題材にした12名用ストーリープレイングシリーズ『ASTRA-星葬-』の牡牛座編。舞台のオーディションに集まった12人の役者として参加し、演出家の指示で声を重ね、身体を動かすうちに物語と現実が交錯していく。迷宮の怪物ミノタウロスをめぐる、演技と身体表現を取り入れた没入型体験。シリーズは月替わりで作家が交代する全12話構成で、各話単体でも楽しめる",
+   "endDate": null,
+   "eventUrl": "https://stpl.jp/contents/astra/",
+   "genres": [
+    "マーダーミステリー",
+    "イマーシブ"
+   ],
+   "id": 318,
+   "imagePageUrl": "https://stpl.jp/contents/astra/",
+   "imageUrl": "https://stpl.jp/wp-content/uploads/2026/04/ogp.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": null,
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "2027年5月1日開始（終了日・料金は未確認）。ストーリープレイングシアターの常設シリーズ公演",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2027-05-01",
+     "venue": "ストーリープレイングシアター（東中野）"
+    }
+   ],
+   "sourceName": "ストーリープレイングシアター公式サイト",
+   "startDate": "2027-05-01",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『ミノタウロスの狂鳴-Taurus-【ASTRA-星葬-】』",
+   "venue": "ストーリープレイングシアター（東中野）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
    "datesNote": "店舗の料金帯は平日2,700〜3,000円／土日祝3,000〜3,300円（公演別料金は未確認）",
    "description": "中国発の最難関脱出ゲームの日本上陸作。難易度4.5、70分、2〜6名。完全貸切制。",
    "endDate": null,
@@ -7182,7 +7286,7 @@
   },
   {
    "category": "onsite",
-   "datesNote": "店内周遊型。所要120〜150分。常時開催（開始日・終了日の公表なし）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
+   "datesNote": "店内周遊型。所要120〜150分。2026年12月3日開幕（ナゾヒロバでは2027年1月31日までの開催として掲載。常設コンテンツのため終了日は未設定）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
    "description": "NANICA-NAGOYA-の店内周遊型コンテンツ。",
    "endDate": null,
    "eventUrl": "https://nanica-nagoya.jp/event/",
@@ -7198,15 +7302,15 @@
    "region": "中部",
    "runs": [
     {
-     "datesNote": "店内周遊型。所要120〜150分。常時開催（開始日・終了日の公表なし）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
+     "datesNote": "店内周遊型。所要120〜150分。2026年12月3日開幕（ナゾヒロバでは2027年1月31日までの開催として掲載。常設コンテンツのため終了日は未設定）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
      "endDate": null,
      "prefecture": "愛知県",
-     "startDate": null,
+     "startDate": "2026-12-03",
      "venue": "NANICA-NAGOYA-"
     }
    ],
    "sourceName": "NANICA-NAGOYA-公式",
-   "startDate": null,
+   "startDate": "2026-12-03",
    "status": "permanent",
    "ticketDeadline": null,
    "ticketUrl": "https://escape.id/nanicanagoya-org/",
@@ -8184,8 +8288,42 @@
   },
   {
    "category": "onsite",
+   "datesNote": "常設店舗（貸切予約専用）。通常公演はなく、予約した公演の日時・時間に合わせて営業する。不定休",
+   "description": "ロストプロダクトが運営するマーダーミステリー貸切予約専用店。西中島南方駅・阪急南方駅から徒歩3分（新大阪駅から徒歩10分）。友人同士やサークル、社内の仲間だけで物語を楽しめる。貸切条件は作品の定員で決まり、7名・8名・9名・10名以上定員の作品は1公演、5名・6名定員の作品は連続した2公演で貸切可能。開催できる作品・料金は問い合わせ時に案内される",
+   "endDate": null,
+   "eventUrl": "https://www.lostproduct.jp/osaka/",
+   "genres": [
+    "マーダーミステリー"
+   ],
+   "id": 320,
+   "imagePageUrl": "https://www.lostproduct.jp/osaka/",
+   "imageUrl": "https://www.lostproduct.jp/wpLP/wp-content/uploads/2021/05/osaka_sec01_01.png",
+   "ongoing": true,
+   "prefecture": "大阪府",
+   "priceText": null,
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "常設店舗（貸切予約専用）。通常公演はなく、予約した公演の日時・時間に合わせて営業する。不定休",
+     "endDate": null,
+     "prefecture": "大阪府",
+     "startDate": null,
+     "venue": "オオサカジンチ（大阪市淀川区西中島4-8-26 タイビル3階）"
+    }
+   ],
+   "sourceName": "ロストプロダクト公式サイト",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "オオサカジンチ",
+   "venue": "オオサカジンチ（大阪市淀川区西中島4-8-26 タイビル3階）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
    "datesNote": "常設店舗。公演スケジュールに合わせて開場し、固定営業時間はない。不定休",
-   "description": "新宿御苑前駅徒歩3分のマーダーミステリー専用劇場。作品ごとに内装・小道具・音響・照明を作り込んだ空間で衣装を着て登場人物として過ごす「劇的マーダーミステリー」を常設上演し、1名参加も可能。",
+   "description": "ロストプロダクトが運営するマーダーミステリー専用劇場（新宿御苑前駅徒歩3分）。作品ごとに内装・小道具・音響・照明を作り込んだ空間で、衣装を着て登場人物として過ごす「劇的マーダーミステリー」を常設上演し、1名参加も可能。現在は『放課後のバリアブル』（柳生ビル2階201号）『BASILICA ‒バシリカ‒』（4階401号）『FELICIE』（4階402号）の3作品を上演中",
    "endDate": null,
    "eventUrl": "https://www.lostproduct.jp/gyoen/",
    "genres": [
@@ -8229,6 +8367,40 @@
    "ticketUrl": "https://mdms.jp/shops/lostproduct",
    "title": "ギョエンジンチ＝劇的マーダーミステリー",
    "venue": "ギョエンジンチ（東京都新宿区新宿1-15-12 柳生ビル2階・4階）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "常設店舗。営業時間9:00〜23:00・年中無休。公演ごとに開催店舗が異なるため、予約時に会場を確認",
+   "description": "東京・埼玉に6店舗を構えるマーダーミステリー専門店。100種類以上のシナリオから人数・所要時間・好みに合わせて選べ、お一人から参加可能で、進行はゲームマスターが担当する。都内の店舗はすべて山手線沿線（高田馬場・大久保・大塚）で、ほかに埼玉大宮店、フォレスト①・フォレスト②がある",
+   "endDate": null,
+   "eventUrl": "https://queenswaltz.jp/",
+   "genres": [
+    "マーダーミステリー"
+   ],
+   "id": 319,
+   "imagePageUrl": "https://queenswaltz.jp/",
+   "imageUrl": null,
+   "ongoing": true,
+   "prefecture": "東京都",
+   "priceText": null,
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "常設店舗。営業時間9:00〜23:00・年中無休。公演ごとに開催店舗が異なるため、予約時に会場を確認",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "クインズワルツ大塚店（豊島区北大塚2-9-9 吉田ビル2F）"
+    }
+   ],
+   "sourceName": "クインズワルツ公式サイト／MMQ",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": "https://mmq.game/queens-waltz",
+   "title": "クインズワルツ",
+   "venue": "クインズワルツ大塚店（豊島区北大塚2-9-9 吉田ビル2F）",
    "venueType": "permanent"
   },
   {
