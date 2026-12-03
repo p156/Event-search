@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-02",
- "count": 295,
+ "generatedAt": "2026-12-03",
+ "count": 301,
  "events": [
   {
    "category": "onsite",
@@ -264,6 +264,77 @@
    "ticketUrl": "https://fqrvmgw88bknonu5qbvv.stores.jp/",
    "title": "足助新聞 謎めぐり2026「時をこえる恋文」",
    "venue": "豊田市 足助の町並み一帯",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "日時指定制。チケットはESCAPE.IDとチケットぴあで販売（2026年9月18日発売）。13歳以上推奨、小学生以下は18歳以上の保護者同伴",
+   "description": "PARCO GAMESと体験型ナゾトキブランド「タンブルウィード」が手がける調査型展示。記録が途絶えた架空の国「パンジャ王国」の未知の言語「パンジャ語」や、発見された品々・記録資料を読み解く展覧会と、上野・御徒町エリアを実際に歩いて王国の痕跡を探す周遊が一体になった調査体験。展覧会パート約60分＋周遊パート約60分",
+   "endDate": "2026-12-06",
+   "eventUrl": "https://parco.jp/page/panja/",
+   "genres": [
+    "展示",
+    "周遊型",
+    "謎解き"
+   ],
+   "id": 327,
+   "imagePageUrl": "https://parco.jp/page/panja/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "展覧会＋周遊チケット 3,520円（税込）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "日時指定制。チケットはESCAPE.IDとチケットぴあで販売（2026年9月18日発売）。13歳以上推奨、小学生以下は18歳以上の保護者同伴",
+     "endDate": "2026-12-06",
+     "prefecture": "東京都",
+     "startDate": "2026-10-09",
+     "venue": "PARCO_ya 上野 4F イベントスペース（東京都台東区上野3-24-6）＋上野・御徒町エリア"
+    }
+   ],
+   "sourceName": "PARCO GAMES公式ニュース／PR TIMES",
+   "startDate": "2026-10-09",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://escape.id/parcogames-org/e-panja-kingdom/",
+   "title": "調査型展示『地図にない国 パンジャ王国展』",
+   "venue": "PARCO_ya 上野 4F イベントスペース（東京都台東区上野3-24-6）＋上野・御徒町エリア",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2026年11月27日〜12月6日の10日間・全24公演。チケットはPeatixで販売（12月6日18:30まで、変更・キャンセル・払戻不可）。受付・開場は開演30分前、開演時刻を過ぎると演出の都合上入場不可。大きな音・暗転・一部ショッキングな演出あり",
+   "description": "虚構界隈による、ARGを軸とするイマーシブ演劇。ルポライターのイベントに参加したはずが不思議な出来事に巻き込まれ、様々な資料を調べながら真相に迫っていく。物語は参加者自身の選択で紡がれていく構成で、リピートするほど発見がある。上演時間約70分",
+   "endDate": "2026-12-06",
+   "eventUrl": "https://kyokoukaiwai-theater.com",
+   "genres": [
+    "イマーシブ",
+    "ARG・オンライン"
+   ],
+   "id": 328,
+   "imagePageUrl": "https://kyokoukaiwai-theater.com",
+   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/1d4d4290-d029-448d-88e0-498d010fdcf5",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "6,000円（全公演一律）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "2026年11月27日〜12月6日の10日間・全24公演。チケットはPeatixで販売（12月6日18:30まで、変更・キャンセル・払戻不可）。受付・開場は開演30分前、開演時刻を過ぎると演出の都合上入場不可。大きな音・暗転・一部ショッキングな演出あり",
+     "endDate": "2026-12-06",
+     "prefecture": "東京都",
+     "startDate": "2026-11-27",
+     "venue": "RouteTheater（東京都豊島区長崎5丁目1-32 城北日専連ビル地下1階、西武池袋線 東長崎駅徒歩1分）"
+    }
+   ],
+   "sourceName": "虚構界隈シアター公式サイト／Peatix",
+   "startDate": "2026-11-27",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://peatix.com/event/5123488",
+   "title": "『廻結（めぐりゆい）』",
+   "venue": "RouteTheater（東京都豊島区長崎5丁目1-32 城北日専連ビル地下1階、西武池袋線 東長崎駅徒歩1分）",
    "venueType": "limited"
   },
   {
@@ -2193,6 +2264,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": "終了日（2027年2月28日）は予定。当日券は在庫がある場合のみ会場で販売。15歳以下は保護者同伴必須",
+   "description": "史料に基づく歴史体験VR。水深3,800メートルの深海に眠る船体から1912年の船上へ時を越え、船の専属フォトグラファーの視点で、一等船室や機関室、大階段などを自分の足で歩いて巡る。最大30名が同じ空間を共有するソーシャルVRで、コントローラーを使わないハンドトラッキング操作。体験時間30分（受付・説明等を含む所要時間は約45分）。フランス海洋博物館やNOAAの資料に基づき、2年におよぶ調査で船内を再現",
+   "endDate": "2027-02-28",
+   "eventUrl": "https://wahhhp.com/titanic",
+   "genres": [
+    "イマーシブ",
+    "展示"
+   ],
+   "id": 326,
+   "imagePageUrl": "https://wahhhp.com/titanic",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "一般 平日3,300円／土日祝3,800円、U18 1,900円、障がい者1,900円（介助者1名まで同額）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "終了日（2027年2月28日）は予定。当日券は在庫がある場合のみ会場で販売。15歳以下は保護者同伴必須",
+     "endDate": "2027-02-28",
+     "prefecture": "東京都",
+     "startDate": "2026-10-23",
+     "venue": "Storydive Theater WAHHHP 新宿西口店（東京都新宿区西新宿1-10-1 ヨドバシ新宿西口駅前ビル10F）"
+    }
+   ],
+   "sourceName": "WAHHHP公式サイト",
+   "startDate": "2026-10-23",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://www.asoview.com/item/ticket/ticket0000057332/",
+   "title": "『タイタニック 〜時を越えた残響〜』",
+   "venue": "Storydive Theater WAHHHP 新宿西口店（東京都新宿区西新宿1-10-1 ヨドバシ新宿西口駅前ビル10F）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": null,
    "description": "オーロラをテーマにしたワンダリア横浜の冬イベント。LEDトンネルでのオーロラ特別演出、生き物のカードを集める冬ミッション、季節限定カフェメニューを実施。",
    "endDate": "2027-03-01",
@@ -2595,6 +2701,41 @@
    "ticketUrl": null,
    "title": "川越ナゾトキまち散歩",
    "venue": "川越市内（コエトコ周辺・大正浪漫夢通り・立門前通りほか）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "夜コースは指定日のみ開催。チケットはESCAPE.IDでのオンライン販売のみ。キット受取場所はキャプション by Hyatt 兜町 東京（東京都中央区日本橋兜町12-1）。日をまたいでのプレイも可能",
+   "description": "オズモール30周年と謎解きブランド「よだかのレコード」が手がける街歩き謎解き。魔女が落としてしまった大切なレシピブックを探し出し、魔法の国へ返すため、日本橋・兜町エリアの街や店を巡りながら手がかりを集める。昼コースはお土産付きで約2〜3時間、夜コースは謎を解いて導き出したレストランでのディナー付き（謎解き約2〜3時間＋ディナー約2時間）。謎解きの問題は両コース共通",
+   "endDate": "2027-03-31",
+   "eventUrl": "https://ozmall.co.jp/campaign/30th/46705/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 325,
+   "imagePageUrl": "https://ozmall.co.jp/campaign/30th/46705/",
+   "imageUrl": "https://www.ozmall.co.jp/Content/upload/images/74UXCMHZSRZMOFM3PABON6TKPA.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "昼コース3,000円（税込・ドリンク代＋お土産代込み）／夜コース9,000円（税込・ドリンク代＋ディナーコース料金込み、指定日のみ・2〜4名・18歳以上）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "夜コースは指定日のみ開催。チケットはESCAPE.IDでのオンライン販売のみ。キット受取場所はキャプション by Hyatt 兜町 東京（東京都中央区日本橋兜町12-1）。日をまたいでのプレイも可能",
+     "endDate": "2027-03-31",
+     "prefecture": "東京都",
+     "startDate": "2026-10-10",
+     "venue": "日本橋・兜町エリア（受付：キャプション by Hyatt 兜町 東京）"
+    }
+   ],
+   "sourceName": "OZmall公式サイト",
+   "startDate": "2026-10-10",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『オズの魔法と消えたレシピブック』",
+   "venue": "日本橋・兜町エリア（受付：キャプション by Hyatt 兜町 東京）",
    "venueType": "limited"
   },
   {
@@ -3226,6 +3367,41 @@
    "ticketUrl": null,
    "title": "信玄の秘宝と百年の宿",
    "venue": "蓼科グランドホテル滝の湯",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "キットは尼子騒兵衛漫画ギャラリーで販売（平日10:00〜17:00／土日祝10:00〜18:00）。一年生編は月曜日（祝日の場合は翌日）と年末年始（12/29〜1/2）は一部施設が休館し一部プレイ不可。制限時間なし・日をまたいでの参加可",
+   "description": "落第忍者乱太郎のキャラクターと共に尼崎の名所を巡る周遊型リアル謎解き。参加キットを購入し、LINEアプリとWebを使って謎を解き進める。一年生編（阪神尼崎駅周辺）と上級生編（広範囲）の2コースがあり、両方をクリアすると追加コースにも挑戦できる。ARでキャラクターと記念撮影も可能",
+   "endDate": "2027-06-30",
+   "eventUrl": "https://asobu-promotion.com/lp/rantaro/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 316,
+   "imagePageUrl": "https://asobu-promotion.com/lp/rantaro/",
+   "imageUrl": "https://asobu-promotion.com/lp/rantaro/assets/img/ogp.png",
+   "ongoing": false,
+   "prefecture": "兵庫県",
+   "priceText": "一年生編2,600円（尼子騒兵衛漫画ギャラリー入場料・尼崎城入城料込み）／上級生編2,800円",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "キットは尼子騒兵衛漫画ギャラリーで販売（平日10:00〜17:00／土日祝10:00〜18:00）。一年生編は月曜日（祝日の場合は翌日）と年末年始（12/29〜1/2）は一部施設が休館し一部プレイ不可。制限時間なし・日をまたいでの参加可",
+     "endDate": "2027-06-30",
+     "prefecture": "兵庫県",
+     "startDate": "2026-12-03",
+     "venue": "尼崎市内（キット販売：尼子騒兵衛漫画ギャラリー）"
+    }
+   ],
+   "sourceName": "落第忍者 なぞとき街巡り公式サイト（あそぶカンパニー）",
+   "startDate": "2026-12-03",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『落第忍者 なぞとき街巡り』",
+   "venue": "尼崎市内（キット販売：尼子騒兵衛漫画ギャラリー）",
    "venueType": "limited"
   },
   {
@@ -4062,41 +4238,6 @@
   },
   {
    "category": "onsite",
-   "datesNote": "キットは尼子騒兵衛漫画ギャラリーで販売（平日10:00〜17:00／土日祝10:00〜18:00）。一年生編は月曜日（祝日の場合は翌日）と年末年始（12/29〜1/2）は一部施設が休館し一部プレイ不可。制限時間なし・日をまたいでの参加可",
-   "description": "落第忍者乱太郎のキャラクターと共に尼崎の名所を巡る周遊型リアル謎解き。参加キットを購入し、LINEアプリとWebを使って謎を解き進める。一年生編（阪神尼崎駅周辺）と上級生編（広範囲）の2コースがあり、両方をクリアすると追加コースにも挑戦できる。ARでキャラクターと記念撮影も可能",
-   "endDate": "2027-06-30",
-   "eventUrl": "https://asobu-promotion.com/lp/rantaro/",
-   "genres": [
-    "謎解き",
-    "周遊型"
-   ],
-   "id": 316,
-   "imagePageUrl": "https://asobu-promotion.com/lp/rantaro/",
-   "imageUrl": "https://asobu-promotion.com/lp/rantaro/assets/img/ogp.png",
-   "ongoing": false,
-   "prefecture": "兵庫県",
-   "priceText": "一年生編2,600円（尼子騒兵衛漫画ギャラリー入場料・尼崎城入城料込み）／上級生編2,800円",
-   "region": "関西",
-   "runs": [
-    {
-     "datesNote": "キットは尼子騒兵衛漫画ギャラリーで販売（平日10:00〜17:00／土日祝10:00〜18:00）。一年生編は月曜日（祝日の場合は翌日）と年末年始（12/29〜1/2）は一部施設が休館し一部プレイ不可。制限時間なし・日をまたいでの参加可",
-     "endDate": "2027-06-30",
-     "prefecture": "兵庫県",
-     "startDate": "2026-12-03",
-     "venue": "尼崎市内（キット販売：尼子騒兵衛漫画ギャラリー）"
-    }
-   ],
-   "sourceName": "落第忍者 なぞとき街巡り公式サイト（あそぶカンパニー）",
-   "startDate": "2026-12-03",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "『落第忍者 なぞとき街巡り』",
-   "venue": "尼崎市内（キット販売：尼子騒兵衛漫画ギャラリー）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
    "datesNote": "チケットはカンフェティで受付予定と案内されているが、公式サイトで確認できた範囲では個別の予約URLは未掲載",
    "description": "カンヌ国際映画祭などで発表された革新的なイマーシブ作品と、東京大学やフランス国立科学研究センターなどの研究成果を紹介する国内最大級のイマーシブ映画祭。",
    "endDate": "2026-12-06",
@@ -4163,6 +4304,41 @@
    "ticketUrl": null,
    "title": "ATC DreamCore CHRISTMAS 記憶の手帳",
    "venue": "ATC（アジア太平洋トレードセンター、スタート：ITM棟2階のクリスマスツリー）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2026年12月4日提供開始、終了日は未発表。アトラクション体験料は宿泊料金に含まれる。対象年齢13歳以上。宿泊は最大7名までの一棟貸切で、予約はAirbnb／Booking.comから",
+   "description": "株式会社Redefine Artsの宿泊型MRエンターテインメント「ImmersiveStay」第一弾。伊勢志摩の岬に建つ敷地約600坪の一棟貸し洋館「Pine house in nemu Iseshima」に泊まり、Meta Quest 3Sを装着して洋館そのものを舞台に冒険する協力型MRアトラクション（体験時間約60分）。不思議な力を宿す仮面に選ばれた魔法使い《ヴェイル》となり、火・氷・風・雷・水・岩・森・星の8種類の仮面から操る魔法を選び、手で魔法陣を描いて呪文を唱え、館に隠された謎を解きながら潜む怪異に仲間と協力して立ち向かう。コントローラーを使わないハンドトラッキングで進行し、機材は館内で貸し出される",
+   "endDate": null,
+   "eventUrl": "https://prtimes.jp/main/html/rd/p/000000009.000100952.html",
+   "genres": [
+    "イマーシブ",
+    "宿泊型"
+   ],
+   "id": 323,
+   "imagePageUrl": "https://prtimes.jp/main/html/rd/p/000000009.000100952.html",
+   "imageUrl": "https://prcdn.freetls.fastly.net/release_image/100952/9/100952-9-427881230cc9fdd0176e5fd30489b4b8-2400x1792.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260",
+   "ongoing": false,
+   "prefecture": "三重県",
+   "priceText": "アトラクション体験料は宿泊料金に含まれる（宿泊料金は日程・予約サイトにより異なる）",
+   "region": "中部・東海",
+   "runs": [
+    {
+     "datesNote": "2026年12月4日提供開始、終了日は未発表。アトラクション体験料は宿泊料金に含まれる。対象年齢13歳以上。宿泊は最大7名までの一棟貸切で、予約はAirbnb／Booking.comから",
+     "endDate": null,
+     "prefecture": "三重県",
+     "startDate": "2026-12-04",
+     "venue": "Pine house in nemu Iseshima（三重県・伊勢志摩、賢島から約3.7km、一棟貸し洋館）"
+    }
+   ],
+   "sourceName": "株式会社Redefine Arts プレスリリース（PR TIMES）",
+   "startDate": "2026-12-04",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": "https://www.airbnb.jp/rooms/1792490116425914840",
+   "title": "『シジル・ベアラー 〜印を託されし者たち〜』",
+   "venue": "Pine house in nemu Iseshima（三重県・伊勢志摩、賢島から約3.7km、一棟貸し洋館）",
    "venueType": "limited"
   },
   {
@@ -4743,6 +4919,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": "2026年12月17日開始、終了日は未発表。参加キットは紀伊國屋書店mozoワンダーシティ店とNANICA-NAGOYA-で販売。事前予約不要、プレイにはLINEが必要",
+   "description": "NANICA（タカラッシュ）制作の館内周遊型謎解き。魔法生物の生物学者となり、1冊の魔法生物図鑑を読み解きながらmozoワンダーシティ館内に隠れた魔法生物を探し出し、依頼掲示板に集まる不思議な依頼の解決に挑む。所要時間120〜180分（ほかに、どこでも解けるEX謎45〜90分）。制限時間なし、開催期間中は途中から何度でも再開できる",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/promo/mozomozo/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 324,
+   "imagePageUrl": "https://nanica-nagoya.jp/promo/mozomozo/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "2,800円（参加キット、1人につき1キット）",
+   "region": "中部・東海",
+   "runs": [
+    {
+     "datesNote": "2026年12月17日開始、終了日は未発表。参加キットは紀伊國屋書店mozoワンダーシティ店とNANICA-NAGOYA-で販売。事前予約不要、プレイにはLINEが必要",
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2026-12-17",
+     "venue": "mozoワンダーシティ（愛知県名古屋市西区二方町40）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式サイト",
+   "startDate": "2026-12-17",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『モゾガメの上のmozo』",
+   "venue": "mozoワンダーシティ（愛知県名古屋市西区二方町40）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": null,
    "description": "竣工から百年を迎える九段ハウスを舞台に、観客が晩餐の招待客として館内をめぐるDAZZLEのイマーシブシアター。ダンスと「記憶の皿」で東京の百年をたどる。所要約90分、開場は開演30分前。1月4日・5日休演。チケットはチケットぴあで各開場時刻まで販売。",
    "endDate": "2027-01-16",
@@ -5264,6 +5475,42 @@
    "ticketUrl": "https://escape.id/zeromonogatari-org/e-1/",
    "title": "『零物語』",
    "venue": "Layover（東京都新宿区大久保1-11-1 大森ビル5F）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2027年1月2日〜1月10日は2026年8月初演の再演。一般発売は2026年12月1日10:00から（チケットぴあほか。公式サイトの一般発売の年表記には揺れがあるが、曜日と発売状況から2026年と判断）。営業時間11:00〜18:00（最終受付17:30）、日時指定制",
+   "description": "月刊『ムー』監修の超能力研究所を舞台にした、映像センター Presentsのイマーシブ周遊型謎解き『人類覚醒計画』。謎解き監修・ストーリー制作はピントクル。チケットは、謎解きミッション（約90〜120分、キット・展示閲覧・超能力体験・スプーン曲げ体験・特別認定証つき）と、展示閲覧・超能力体験のみ（約40〜60分）の2種",
+   "endDate": "2027-01-10",
+   "eventUrl": "https://mu-psychic-lab.jp/",
+   "genres": [
+    "謎解き",
+    "周遊型",
+    "イマーシブ"
+   ],
+   "id": 231,
+   "imagePageUrl": "https://mu-psychic-lab.jp/",
+   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/15a89c31-f898-4a7a-a03b-09e1d368ca96",
+   "ongoing": false,
+   "prefecture": "神奈川県",
+   "priceText": "周遊型謎解きミッション4,300円／展示閲覧・超能力体験2,800円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "2027年1月2日〜1月10日は2026年8月初演の再演。一般発売は2026年12月1日10:00から（チケットぴあほか。公式サイトの一般発売の年表記には揺れがあるが、曜日と発売状況から2026年と判断）。営業時間11:00〜18:00（最終受付17:30）、日時指定制",
+     "endDate": "2027-01-10",
+     "prefecture": "神奈川県",
+     "startDate": "2027-01-02",
+     "venue": "SUPERNOVA KAWASAKI"
+    }
+   ],
+   "sourceName": "MU PSYCHIC LAB公式サイト",
+   "startDate": "2027-01-02",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": "https://w.pia.jp/t/mu-psychic-lab/",
+   "title": "映像センター Presents ムー超能力研究所 イマーシブ謎解き ～人類覚醒計画～ MU PSYCHIC LAB",
+   "venue": "SUPERNOVA KAWASAKI",
    "venueType": "limited"
   },
   {
@@ -7203,12 +7450,13 @@
   },
   {
    "category": "onsite",
-   "datesNote": "店内周遊型。所要90〜120分。常時開催（開始日・終了日の公表なし）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
-   "description": "NANICA-NAGOYA-の店内周遊型コンテンツ。",
+   "datesNote": "店内周遊型。所要90〜120分。2026年12月3日開始（ドラキュラ城エリアの新コンテンツとして開幕）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
+   "description": "NANICA-NAGOYA-の店内周遊型コンテンツ。ドラキュラ城を舞台に、ランタンを手に暗い城へ入り、自分の腕輪にかけられた呪いを解く秘宝を探す。光に隠された手がかりをたどり、3つの試練を乗り越えて封じられた宝へ迫る物語体験。参加人数1〜3人（推奨）、体験時間約90〜120分",
    "endDate": null,
-   "eventUrl": "https://nanica-nagoya.jp/event/",
+   "eventUrl": "https://nanica-nagoya.jp/event/luminous.html",
    "genres": [
-    "謎解き"
+    "謎解き",
+    "周遊型"
    ],
    "id": 255,
    "imagePageUrl": "https://nanica-nagoya.jp/event/",
@@ -7216,18 +7464,18 @@
    "ongoing": false,
    "prefecture": "愛知県",
    "priceText": "2,900円〜／1名",
-   "region": "中部",
+   "region": "中部・東海",
    "runs": [
     {
-     "datesNote": "店内周遊型。所要90〜120分。常時開催（開始日・終了日の公表なし）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
+     "datesNote": "店内周遊型。所要90〜120分。2026年12月3日開始（ドラキュラ城エリアの新コンテンツとして開幕）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
      "endDate": null,
      "prefecture": "愛知県",
-     "startDate": null,
+     "startDate": "2026-12-03",
      "venue": "NANICA-NAGOYA-"
     }
    ],
-   "sourceName": "NANICA-NAGOYA-公式",
-   "startDate": null,
+   "sourceName": "NANICA-NAGOYA-公式サイト",
+   "startDate": "2026-12-03",
    "status": "permanent",
    "ticketDeadline": null,
    "ticketUrl": "https://escape.id/nanicanagoya-org/",
@@ -11520,41 +11768,6 @@
    "ticketUrl": "https://escape.id/maniana-org/e-usonotour-nihonbashi/",
    "title": "嘘のツアー",
    "venue": "浅草エリア／日本橋エリア（東京）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "チケットぴあで2026-12-01 10:00より一般発売予定。2026年8月初演の再演（内容同一）",
-   "description": "月刊「ムー」監修の超能力研究所を舞台にしたイマーシブ周遊型謎解きの再演。謎解き監修・ストーリー制作はピントクル。",
-   "endDate": "2026-08-28",
-   "eventUrl": "https://mu-psychic-lab.jp/",
-   "genres": [
-    "謎解き",
-    "イマーシブ"
-   ],
-   "id": 231,
-   "imagePageUrl": "https://mu-psychic-lab.jp/",
-   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/15a89c31-f898-4a7a-a03b-09e1d368ca96",
-   "ongoing": false,
-   "prefecture": "神奈川県",
-   "priceText": "一般体験者2,800円、超常現象調査ミッション3,800円",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": "チケットぴあで2026-12-01 10:00より一般発売予定。2026年8月初演の再演（内容同一）",
-     "endDate": "2026-08-28",
-     "prefecture": "神奈川県",
-     "startDate": "2026-08-18",
-     "venue": "SUPERNOVA KAWASAKI"
-    }
-   ],
-   "sourceName": "SUPERNOVA KAWASAKI運営事務局（PR TIMES）",
-   "startDate": "2026-08-18",
-   "status": "ended",
-   "ticketDeadline": null,
-   "ticketUrl": "https://w.pia.jp/t/mu-psychic-lab/",
-   "title": "映像センター Presents ムー超能力研究所 イマーシブ謎解き ～人類覚醒計画～ MU PSYCHIC LAB",
-   "venue": "SUPERNOVA KAWASAKI",
    "venueType": "limited"
   },
   {
