@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03",
+ "generatedAt": "2026-12-04",
  "count": 301,
  "events": [
   {
@@ -222,6 +222,41 @@
    "ticketUrl": "https://w.pia.jp/t/hitonodenwaten/",
    "title": "050-5893-5336展（ひとのでんわ展）名古屋会場",
    "venue": "名古屋PARCO 南館9F PARCO HALL",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "チケットはカンフェティで受付予定と案内されているが、公式サイトで確認できた範囲では個別の予約URLは未掲載",
+   "description": "カンヌ国際映画祭などで発表された革新的なイマーシブ作品と、東京大学やフランス国立科学研究センターなどの研究成果を紹介する国内最大級のイマーシブ映画祭。",
+   "endDate": "2026-12-06",
+   "eventUrl": "https://tokyoimmersive.com/",
+   "genres": [
+    "イマーシブ",
+    "その他"
+   ],
+   "id": 107,
+   "imagePageUrl": "https://tokyoimmersive.com/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "無料（事前予約制）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "チケットはカンフェティで受付予定と案内されているが、公式サイトで確認できた範囲では個別の予約URLは未掲載",
+     "endDate": "2026-12-06",
+     "prefecture": "東京都",
+     "startDate": "2026-12-04",
+     "venue": "東京大学 生産技術研究所 S棟ホール・ギャラリー"
+    }
+   ],
+   "sourceName": "東京大学",
+   "startDate": "2026-12-04",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "http://confetti-web.com/@/TIFF2026",
+   "title": "Tokyo Immersive Film Festival 2026",
+   "venue": "東京大学 生産技術研究所 S棟ホール・ギャラリー",
    "venueType": "limited"
   },
   {
@@ -3992,6 +4027,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": null,
+   "description": "LINEで遊ぶ館内周遊謎解き。館内で見つけた言葉をLINEに送ると次の行き先が届く。所要時間は約30〜45分。",
+   "endDate": null,
+   "eventUrl": "https://www.atc-co.com/blog/atc-dreamcore-christmas-line-nazotoki-2026/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 289,
+   "imagePageUrl": "https://www.atc-co.com/blog/atc-dreamcore-christmas-line-nazotoki-2026/",
+   "imageUrl": "https://www.atc-co.com/assets/img/common/og-default.jpg",
+   "ongoing": false,
+   "prefecture": "大阪府",
+   "priceText": "無料（ゴールした方にATCで使える200円クーポン）",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "大阪府",
+     "startDate": "2026-12-04",
+     "venue": "ATC（アジア太平洋トレードセンター、スタート：ITM棟2階のクリスマスツリー）"
+    }
+   ],
+   "sourceName": "ATC公式ブログ",
+   "startDate": "2026-12-04",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "ATC DreamCore CHRISTMAS 記憶の手帳",
+   "venue": "ATC（アジア太平洋トレードセンター、スタート：ITM棟2階のクリスマスツリー）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "2026年10月より定期開催。開催日は予約サイトのカレンダーに準じる",
    "description": "多久市とイマーシブ・ラボ共同主催の宿泊周遊型マーダーミステリー。オカルト掲示板で知り合った参加者たちが多久市に伝わる「七不思議」の噂を追い、老舗旅館・富亀和旅館（6名1組貸切・1人1部屋）とまちを巡る1泊2日。15歳以上対象。",
    "endDate": null,
@@ -4238,76 +4308,6 @@
   },
   {
    "category": "onsite",
-   "datesNote": "チケットはカンフェティで受付予定と案内されているが、公式サイトで確認できた範囲では個別の予約URLは未掲載",
-   "description": "カンヌ国際映画祭などで発表された革新的なイマーシブ作品と、東京大学やフランス国立科学研究センターなどの研究成果を紹介する国内最大級のイマーシブ映画祭。",
-   "endDate": "2026-12-06",
-   "eventUrl": "https://tokyoimmersive.com/",
-   "genres": [
-    "イマーシブ",
-    "その他"
-   ],
-   "id": 107,
-   "imagePageUrl": "https://tokyoimmersive.com/",
-   "imageUrl": null,
-   "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": "無料（事前予約制）",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": "チケットはカンフェティで受付予定と案内されているが、公式サイトで確認できた範囲では個別の予約URLは未掲載",
-     "endDate": "2026-12-06",
-     "prefecture": "東京都",
-     "startDate": "2026-12-04",
-     "venue": "東京大学 生産技術研究所 S棟ホール・ギャラリー"
-    }
-   ],
-   "sourceName": "東京大学",
-   "startDate": "2026-12-04",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": "http://confetti-web.com/@/TIFF2026",
-   "title": "Tokyo Immersive Film Festival 2026",
-   "venue": "東京大学 生産技術研究所 S棟ホール・ギャラリー",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": null,
-   "description": "LINEで遊ぶ館内周遊謎解き。館内で見つけた言葉をLINEに送ると次の行き先が届く。所要時間は約30〜45分。",
-   "endDate": null,
-   "eventUrl": "https://www.atc-co.com/blog/atc-dreamcore-christmas-line-nazotoki-2026/",
-   "genres": [
-    "謎解き",
-    "周遊型"
-   ],
-   "id": 289,
-   "imagePageUrl": "https://www.atc-co.com/blog/atc-dreamcore-christmas-line-nazotoki-2026/",
-   "imageUrl": "https://www.atc-co.com/assets/img/common/og-default.jpg",
-   "ongoing": false,
-   "prefecture": "大阪府",
-   "priceText": "無料（ゴールした方にATCで使える200円クーポン）",
-   "region": "関西",
-   "runs": [
-    {
-     "datesNote": null,
-     "endDate": null,
-     "prefecture": "大阪府",
-     "startDate": "2026-12-04",
-     "venue": "ATC（アジア太平洋トレードセンター、スタート：ITM棟2階のクリスマスツリー）"
-    }
-   ],
-   "sourceName": "ATC公式ブログ",
-   "startDate": "2026-12-04",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "ATC DreamCore CHRISTMAS 記憶の手帳",
-   "venue": "ATC（アジア太平洋トレードセンター、スタート：ITM棟2階のクリスマスツリー）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
    "datesNote": "2026年12月4日提供開始、終了日は未発表。アトラクション体験料は宿泊料金に含まれる。対象年齢13歳以上。宿泊は最大7名までの一棟貸切で、予約はAirbnb／Booking.comから",
    "description": "株式会社Redefine Artsの宿泊型MRエンターテインメント「ImmersiveStay」第一弾。伊勢志摩の岬に建つ敷地約600坪の一棟貸し洋館「Pine house in nemu Iseshima」に泊まり、Meta Quest 3Sを装着して洋館そのものを舞台に冒険する協力型MRアトラクション（体験時間約60分）。不思議な力を宿す仮面に選ばれた魔法使い《ヴェイル》となり、火・氷・風・雷・水・岩・森・星の8種類の仮面から操る魔法を選び、手で魔法陣を描いて呪文を唱え、館に隠された謎を解きながら潜む怪異に仲間と協力して立ち向かう。コントローラーを使わないハンドトラッキングで進行し、機材は館内で貸し出される",
    "endDate": null,
@@ -4334,7 +4334,7 @@
    ],
    "sourceName": "株式会社Redefine Arts プレスリリース（PR TIMES）",
    "startDate": "2026-12-04",
-   "status": "upcoming",
+   "status": "now",
    "ticketDeadline": null,
    "ticketUrl": "https://www.airbnb.jp/rooms/1792490116425914840",
    "title": "『シジル・ベアラー 〜印を託されし者たち〜』",
@@ -5496,6 +5496,13 @@
    "priceText": "周遊型謎解きミッション4,300円／展示閲覧・超能力体験2,800円",
    "region": "関東",
    "runs": [
+    {
+     "datesNote": null,
+     "endDate": "2026-08-28",
+     "prefecture": "神奈川県",
+     "startDate": "2026-08-18",
+     "venue": "SUPERNOVA KAWASAKI"
+    },
     {
      "datesNote": "2027年1月2日〜1月10日は2026年8月初演の再演。一般発売は2026年12月1日10:00から（チケットぴあほか。公式サイトの一般発売の年表記には揺れがあるが、曜日と発売状況から2026年と判断）。営業時間11:00〜18:00（最終受付17:30）、日時指定制",
      "endDate": "2027-01-10",
