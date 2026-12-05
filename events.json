@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04",
- "count": 297,
+ "generatedAt": "2026-12-05",
+ "count": 303,
  "events": [
   {
    "category": "onsite",
@@ -299,6 +299,41 @@
    "ticketUrl": "https://fqrvmgw88bknonu5qbvv.stores.jp/",
    "title": "足助新聞 謎めぐり2026「時をこえる恋文」",
    "venue": "豊田市 足助の町並み一帯",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "サンタからの手紙で始まる、館内を巡る全7問の周遊型謎解き。クリスマスツリーや装飾、各所のパネルを手がかりに謎を解く。",
+   "endDate": "2026-12-06",
+   "eventUrl": "https://hashimoto.ario.jp/event/2400015778/",
+   "genres": [
+    "周遊型",
+    "謎解き"
+   ],
+   "id": 288,
+   "imagePageUrl": "https://hashimoto.ario.jp/event/2400015778/",
+   "imageUrl": "https://hashimoto.ario.jp/app/24/img/event/2400015778/img_3sev2x5tps2sc.png",
+   "ongoing": false,
+   "prefecture": "神奈川県",
+   "priceText": "無料",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": "2026-12-06",
+     "prefecture": "神奈川県",
+     "startDate": "2026-12-05",
+     "venue": "アリオ橋本（神奈川県相模原市緑区大山町1-22 1Fグランドガーデン）"
+    }
+   ],
+   "sourceName": "PR TIMES（IKUSA）",
+   "startDate": "2026-12-05",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "周遊型謎解きゲーム 未完成のクリスマスツリー",
+   "venue": "アリオ橋本（神奈川県相模原市緑区大山町1-22 1Fグランドガーデン）",
    "venueType": "limited"
   },
   {
@@ -1301,6 +1336,48 @@
   },
   {
    "category": "onsite",
+   "datesNote": "名古屋会場の日程。15歳以上推奨",
+   "description": "100年後の「すべてがうまくいく未来の世界」を舞台に、専用デバイス〈レコーダー〉を手に未来人〈チャル〉と対話しながら正解のない問いに答え、自分の価値観と向き合う約70分の没入体験型展示。脚本はTRPG『カタシロ』のディズム、〈ジリス〉の声はにじさんじの健屋花那が担当。",
+   "endDate": "2026-12-30",
+   "eventUrl": "https://shikoujikkenten.com/",
+   "genres": [
+    "イマーシブ",
+    "展示"
+   ],
+   "id": 95,
+   "imagePageUrl": "https://shikoujikkenten.com/",
+   "imageUrl": "https://shikoujikkenten.com/002-nagoya/assets/og/ogp.png",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "平日4,600円／休日4,800円（税込）、平日限定ペア割8,200円／2人",
+   "region": "中部・東海",
+   "runs": [
+    {
+     "datesNote": "名古屋会場の日程。15歳以上推奨",
+     "endDate": "2026-12-30",
+     "prefecture": "愛知県",
+     "startDate": "2026-12-05",
+     "venue": "第1アメ横ビル 4F（名古屋・大須）"
+    },
+    {
+     "datesNote": null,
+     "endDate": "2026-12-30",
+     "prefecture": "愛知県",
+     "startDate": "2026-12-05",
+     "venue": "第1アメ横ビル 4F"
+    }
+   ],
+   "sourceName": "思考実験展公式サイト",
+   "startDate": "2026-12-05",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://ticketdive.com/event/shikoujikkenten002_nagoya",
+   "title": "思考実験展 JIKKEN CODE #002 ーすべてがうまくいく未来の世界ー",
+   "venue": "第1アメ横ビル 4F（名古屋・大須）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "夜営業18:30〜22:00（最終入店21:00）限定提供",
    "description": "謎を解かないと底まで食べられない夜営業限定の謎解き夜パフェ。ある深さから先はスプーンが届かず、底まで届く長いスプーンは鍵のかかった小箱の中にある。",
    "endDate": "2026-12-31",
@@ -1602,6 +1679,54 @@
   },
   {
    "category": "onsite",
+   "datesNote": "心斎橋会場は全日程で会場当日券のみの販売（公式ページ記載）のため、オンラインのチケット販売URLはない。",
+   "description": "「恐怖心展」などを手がけた株式会社闇とパルコによる、“音”の恐怖をテーマにした展覧会。6つの実験室を通じて、音がいかに人間の感情を書き換えるかを体験する。ナビゲーターは尾崎世界観。池袋・名古屋を巡回し心斎橋へ。",
+   "endDate": "2027-01-17",
+   "eventUrl": "https://art.parco.jp/eventhall/detail/?id=2029",
+   "genres": [
+    "展示"
+   ],
+   "id": 49,
+   "imagePageUrl": "https://art.parco.jp/eventhall/detail/?id=2029",
+   "imageUrl": "https://art.parco.jp/img/hq/store/storage/w750xh750/cname_20261109190316.jpg",
+   "ongoing": false,
+   "prefecture": "大阪府",
+   "priceText": "1,500円（税込）、小学生以下無料",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "公式イベントページの個別URLは未確認のためeventUrlは未登録のまま。チケットはすべての日程で会場にて当日券を販売（入場料1,500円、小学生以下無料）。オンラインでの前売販売はなし",
+     "endDate": "2027-01-17",
+     "prefecture": "大阪府",
+     "startDate": "2026-12-05",
+     "venue": "心斎橋PARCO"
+    },
+    {
+     "datesNote": "心斎橋会場は全日程で会場当日券のみの販売（公式ページ記載）のため、オンラインのチケット販売URLはない。",
+     "endDate": "2027-01-17",
+     "prefecture": "大阪府",
+     "startDate": "2026-12-05",
+     "venue": "心斎橋PARCO 14F PARCO HALL"
+    },
+    {
+     "datesNote": null,
+     "endDate": "2027-01-17",
+     "prefecture": "大阪府",
+     "startDate": "2026-12-05",
+     "venue": "心斎橋PARCO 14F PARCO HALL（大阪市中央区心斎橋筋1-8-3）"
+    }
+   ],
+   "sourceName": "PARCO ART公式",
+   "startDate": "2026-12-05",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "残響シ念展 -音と感情の実験室-",
+   "venue": "心斎橋PARCO",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": null,
    "description": "品川区としながわ観光協会主催のリアル謎解きゲーム。区内3商店街を巡りながら物語を進め、しながわ観光協会公式キャラ「しなにゃん」とともに各商店街マスコットからの挑戦状を受け、商店街に潜む謎を解く。冊子キットを駅・観光協会等で入手して参加。",
    "endDate": "2027-01-17",
@@ -1633,6 +1758,41 @@
    "ticketUrl": null,
    "title": "リアル謎解きゲーム in しながわ『探偵しなにゃん ザ・ファーストミッション ～商店街からの挑戦状～』",
    "venue": "中延商店街・戸越銀座商店街・武蔵小山商店街パルム",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "キット販売場所はAlpen 名古屋（ナディアパーク ビジネスセンタービル）。所要時間3〜5時間、スマートフォンとLINE必須。2026年内の購入・応募で、1月16日開催予定のマスコット特別グリーティング抽選権あり",
+   "description": "りそなグループ Bリーグオールスター2027と連動した街歩き謎解きゲーム。Bリーグのマスコットたちと名古屋の街（IGアリーナ周辺・名古屋駅周辺・栄・久屋大通周辺）を巡り、前夜祭の準備にまつわるマスコットたちの困りごとを解決する。キットには描き下ろしイラストのオリジナル巾着とアクリルフォトプロップスが付く",
+   "endDate": "2027-01-17",
+   "eventUrl": "https://www.bleague.jp/all-stargame2027/nazotoki_mascot/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 333,
+   "imagePageUrl": "https://www.bleague.jp/all-stargame2027/nazotoki_mascot/",
+   "imageUrl": "https://www.bleague.jp/files/user/_/nazotoki_mascot/assets/nazotoki_ogp.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "キット3,500円（税別）",
+   "region": "中部・東海",
+   "runs": [
+    {
+     "datesNote": "キット販売場所はAlpen 名古屋（ナディアパーク ビジネスセンタービル）。所要時間3〜5時間、スマートフォンとLINE必須。2026年内の購入・応募で、1月16日開催予定のマスコット特別グリーティング抽選権あり",
+     "endDate": "2027-01-17",
+     "prefecture": "愛知県",
+     "startDate": "2026-12-02",
+     "venue": "名古屋駅・栄・久屋大通・IGアリーナ周辺"
+    }
+   ],
+   "sourceName": "Bリーグ公式サイト（オールスター2027街歩き謎解き）",
+   "startDate": "2026-12-02",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『マスコットオールスター 前夜祭ミッション！』",
+   "venue": "名古屋駅・栄・久屋大通・IGアリーナ周辺",
    "venueType": "limited"
   },
   {
@@ -2001,6 +2161,41 @@
    "ticketUrl": null,
    "title": "南大阪リアル謎解きゲーム ～きくなーれのなぞとき大冒険～【後編】",
    "venue": "南大阪地域（泉州・泉北・南河内）の農業スポット／農産物直売所",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "1月1日は休み。受付時間10:00〜19:00（平日は11:00〜、12月31日は17:00まで）。先着5,000名に200円のお買物券をプレゼント",
+   "description": "日本橋北詰商店会の「よりみち灯フェア」内で開催される周遊型謎解き。小道探偵と一緒に日本橋の街中にあふれる謎に立ち向かう。LINEアプリがあれば誰でも参加できる無料イベントで、受付は日本橋案内所（コレド室町1地下）。謎解き企画は株式会社オールスマイルズ",
+   "endDate": "2027-01-31",
+   "eventUrl": "https://nihonbashi-kita.jp/yorimichi-akari-fair/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 332,
+   "imagePageUrl": "https://nihonbashi-kita.jp/yorimichi-akari-fair/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "無料",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "1月1日は休み。受付時間10:00〜19:00（平日は11:00〜、12月31日は17:00まで）。先着5,000名に200円のお買物券をプレゼント",
+     "endDate": "2027-01-31",
+     "prefecture": "東京都",
+     "startDate": "2026-12-01",
+     "venue": "日本橋周辺（受付：日本橋案内所 コレド室町1地下）"
+    }
+   ],
+   "sourceName": "日本橋北詰商店会「よりみち灯フェア」公式ページ",
+   "startDate": "2026-12-01",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『小道探偵と謎解き問答 日本橋』",
+   "venue": "日本橋周辺（受付：日本橋案内所 コレド室町1地下）",
    "venueType": "limited"
   },
   {
@@ -3860,6 +4055,111 @@
   },
   {
    "category": "onsite",
+   "datesNote": "2026年12月5日発売開始。キットの価格と販売場所は公式未発表",
+   "description": "スクウェア・エニックスの観光周遊型リアル謎解きゲーム「Catrip」シリーズ新作（パラノマサイトコラボ第2弾）。約1,300年前から伝わる足立姫の伝承を織り込み、千住の寺社や史跡を巡りながら謎を解き明かすイマーシブミステリーウォーク。足立姫フェス2026の一環として開催。",
+   "endDate": null,
+   "eventUrl": "https://adachihime.jp/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 103,
+   "imagePageUrl": "https://www.jp.square-enix.com/catrip/",
+   "imageUrl": "https://www.jp.square-enix.com/catrip/static/img/OGP.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": null,
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "2026年12月5日発売開始。キットの価格と販売場所は公式未発表",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-12-05",
+     "venue": "千住エリア（足立区）"
+    },
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-12-05",
+     "venue": "千住エリア"
+    },
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-12-05",
+     "venue": "千住エリア（東京都）"
+    },
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-12-05",
+     "venue": "千住エリア（北千住周辺の寺社・史跡）"
+    },
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-12-05",
+     "venue": "北千住・千住エリア（東京都足立区）"
+    }
+   ],
+   "sourceName": "足立姫フェス2026公式サイト",
+   "startDate": "2026-12-05",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "パラノマサイト Alt FILE25 足立姫と千住にゃにゃ不思議",
+   "venue": "千住エリア（足立区）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2026年12月5日開始、以降毎週土曜日に開催（1泊2日）。終了日は未発表。予約は宿泊日の8日前23:59まで",
+   "description": "雪深い長野の山奥のペンション「ライムライト」を舞台に、9人の宿泊客が登場人物となり、脅迫文と遺体発見から始まる事件の真相を追う1泊2日の宿泊型マーダーミステリー。毎週土曜日開催、1回9名、約5時間、高校生以上対象。",
+   "endDate": null,
+   "eventUrl": "https://hoshimeguru.com/endless_night",
+   "genres": [
+    "マーダーミステリー",
+    "宿泊型"
+   ],
+   "id": 150,
+   "imagePageUrl": "https://hoshimeguru.com/endless_night",
+   "imageUrl": "https://hoshimeguru.com/wp-content/uploads/2026/10/ogp_image.jpg",
+   "ongoing": false,
+   "prefecture": "長野県",
+   "priceText": "33,000円（税込）／1名、夕食・朝食付き（1名1室）",
+   "region": "中部・東海",
+   "runs": [
+    {
+     "datesNote": "2026年12月5日開始、以降毎週土曜日に開催（1泊2日）。終了日は未発表。予約は宿泊日の8日前23:59まで",
+     "endDate": null,
+     "prefecture": "長野県",
+     "startDate": "2026-12-05",
+     "venue": "星めぐる高原の劇場ライムライト（茅野市・車山高原）"
+    },
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "長野県",
+     "startDate": "2026-12-05",
+     "venue": "星めぐる高原の劇場ライムライト"
+    }
+   ],
+   "sourceName": "WooHoo企画（株式会社CHAMPION）／秋山クリエイト",
+   "startDate": "2026-12-05",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://hoshimeguru.com/endless_night",
+   "title": "宿泊型マーダーミステリー『星廻る夜は終わらない』",
+   "venue": "星めぐる高原の劇場ライムライト（茅野市・車山高原）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "終了日は公式ページに記載なし",
    "description": "SCRAPのナゾトキ街歩きゲーム。所要時間約2〜3時間、制限時間なし、予約不要。推奨年齢12歳以上。事前販売はSCRAPチケット経由のキット引換券、当日販売はリアル脱出ゲーム岡山店・Book Cafe Her Story Maupassantで直接購入。終了日は未発表。",
    "endDate": null,
@@ -4308,6 +4608,40 @@
   },
   {
    "category": "onsite",
+   "datesNote": "12月の開催日は5・6・12・13・19・20・26・27日（1日4回 10:00／12:30／15:00／17:30、各回約2時間）。2027年1月以降は土日祝中心に開催予定で、期間延長の場合あり",
+   "description": "奇妙区×YASUMI WORKSのイマーシブ体験。参加者は物語の中で起きた失踪事件の調査員となり、約2時間で世界にひとつだけのぬいぐるみを自分の手で縫い上げる。完成した1体はそのまま持ち帰れる。暗転や不気味な演出を含む。主催・運営はYASUMI WORKS、企画・演出は奇妙区。8歳以上推奨（18歳未満は保護者の同意が必要）。",
+   "endDate": null,
+   "eventUrl": "https://kimyo-ku.studio.site/nuinuinui",
+   "genres": [
+    "イマーシブ"
+   ],
+   "id": 307,
+   "imagePageUrl": "https://kimyo-ku.studio.site/nuinuinui",
+   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/e6dc297b-7af4-4db5-9161-6f88205ed278",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "7,800円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "12月の開催日は5・6・12・13・19・20・26・27日（1日4回 10:00／12:30／15:00／17:30、各回約2時間）。2027年1月以降は土日祝中心に開催予定で、期間延長の場合あり",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-12-05",
+     "venue": "Y!Y! Hands 新宿店（東京都渋谷区代々木2-18-5 昭和ビル402）"
+    }
+   ],
+   "sourceName": null,
+   "startDate": "2026-12-05",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://yasumiworks.stores.jp/reserve/nuinuinui/1789452",
+   "title": "『ぬいぬいぬい』",
+   "venue": "Y!Y! Hands 新宿店（東京都渋谷区代々木2-18-5 昭和ビル402）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "2026年12月4日提供開始、終了日は未発表。アトラクション体験料は宿泊料金に含まれる。対象年齢13歳以上。宿泊は最大7名までの一棟貸切で、予約はAirbnb／Booking.comから",
    "description": "株式会社Redefine Artsの宿泊型MRエンターテインメント「ImmersiveStay」第一弾。伊勢志摩の岬に建つ敷地約600坪の一棟貸し洋館「Pine house in nemu Iseshima」に泊まり、Meta Quest 3Sを装着して洋館そのものを舞台に冒険する協力型MRアトラクション（体験時間約60分）。不思議な力を宿す仮面に選ばれた魔法使い《ヴェイル》となり、火・氷・風・雷・水・岩・森・星の8種類の仮面から操る魔法を選び、手で魔法陣を描いて呪文を唱え、館に隠された謎を解きながら潜む怪異に仲間と協力して立ち向かう。コントローラーを使わないハンドトラッキングで進行し、機材は館内で貸し出される",
    "endDate": null,
@@ -4339,270 +4673,6 @@
    "ticketUrl": "https://www.airbnb.jp/rooms/1792490116425914840",
    "title": "『シジル・ベアラー 〜印を託されし者たち〜』",
    "venue": "Pine house in nemu Iseshima（三重県・伊勢志摩、賢島から約3.7km、一棟貸し洋館）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "心斎橋会場は全日程で会場当日券のみの販売（公式ページ記載）のため、オンラインのチケット販売URLはない。",
-   "description": "「恐怖心展」などを手がけた株式会社闇とパルコによる、“音”の恐怖をテーマにした展覧会。6つの実験室を通じて、音がいかに人間の感情を書き換えるかを体験する。ナビゲーターは尾崎世界観。池袋・名古屋を巡回し心斎橋へ。",
-   "endDate": "2027-01-17",
-   "eventUrl": "https://art.parco.jp/eventhall/detail/?id=2029",
-   "genres": [
-    "展示"
-   ],
-   "id": 49,
-   "imagePageUrl": "https://art.parco.jp/eventhall/detail/?id=2029",
-   "imageUrl": "https://art.parco.jp/img/hq/store/storage/w750xh750/cname_20261109190316.jpg",
-   "ongoing": false,
-   "prefecture": "大阪府",
-   "priceText": "1,500円（税込）、小学生以下無料",
-   "region": "関西",
-   "runs": [
-    {
-     "datesNote": "公式イベントページの個別URLは未確認のためeventUrlは未登録のまま。チケットはすべての日程で会場にて当日券を販売（入場料1,500円、小学生以下無料）。オンラインでの前売販売はなし",
-     "endDate": "2027-01-17",
-     "prefecture": "大阪府",
-     "startDate": "2026-12-05",
-     "venue": "心斎橋PARCO"
-    },
-    {
-     "datesNote": "心斎橋会場は全日程で会場当日券のみの販売（公式ページ記載）のため、オンラインのチケット販売URLはない。",
-     "endDate": "2027-01-17",
-     "prefecture": "大阪府",
-     "startDate": "2026-12-05",
-     "venue": "心斎橋PARCO 14F PARCO HALL"
-    },
-    {
-     "datesNote": null,
-     "endDate": "2027-01-17",
-     "prefecture": "大阪府",
-     "startDate": "2026-12-05",
-     "venue": "心斎橋PARCO 14F PARCO HALL（大阪市中央区心斎橋筋1-8-3）"
-    }
-   ],
-   "sourceName": "PARCO ART公式",
-   "startDate": "2026-12-05",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "残響シ念展 -音と感情の実験室-",
-   "venue": "心斎橋PARCO",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "名古屋会場の日程。15歳以上推奨",
-   "description": "100年後の「すべてがうまくいく未来の世界」を舞台に、専用デバイス〈レコーダー〉を手に未来人〈チャル〉と対話しながら正解のない問いに答え、自分の価値観と向き合う約70分の没入体験型展示。脚本はTRPG『カタシロ』のディズム、〈ジリス〉の声はにじさんじの健屋花那が担当。",
-   "endDate": "2026-12-30",
-   "eventUrl": "https://shikoujikkenten.com/",
-   "genres": [
-    "イマーシブ",
-    "展示"
-   ],
-   "id": 95,
-   "imagePageUrl": "https://shikoujikkenten.com/",
-   "imageUrl": "https://shikoujikkenten.com/002-nagoya/assets/og/ogp.png",
-   "ongoing": false,
-   "prefecture": "愛知県",
-   "priceText": "平日4,600円／休日4,800円（税込）、平日限定ペア割8,200円／2人",
-   "region": "中部・東海",
-   "runs": [
-    {
-     "datesNote": "名古屋会場の日程。15歳以上推奨",
-     "endDate": "2026-12-30",
-     "prefecture": "愛知県",
-     "startDate": "2026-12-05",
-     "venue": "第1アメ横ビル 4F（名古屋・大須）"
-    },
-    {
-     "datesNote": null,
-     "endDate": "2026-12-30",
-     "prefecture": "愛知県",
-     "startDate": "2026-12-05",
-     "venue": "第1アメ横ビル 4F"
-    }
-   ],
-   "sourceName": "思考実験展公式サイト",
-   "startDate": "2026-12-05",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": "https://ticketdive.com/event/shikoujikkenten002_nagoya",
-   "title": "思考実験展 JIKKEN CODE #002 ーすべてがうまくいく未来の世界ー",
-   "venue": "第1アメ横ビル 4F（名古屋・大須）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "2026年12月5日発売開始。キットの価格と販売場所は公式未発表",
-   "description": "スクウェア・エニックスの観光周遊型リアル謎解きゲーム「Catrip」シリーズ新作（パラノマサイトコラボ第2弾）。約1,300年前から伝わる足立姫の伝承を織り込み、千住の寺社や史跡を巡りながら謎を解き明かすイマーシブミステリーウォーク。足立姫フェス2026の一環として開催。",
-   "endDate": null,
-   "eventUrl": "https://adachihime.jp/",
-   "genres": [
-    "謎解き",
-    "周遊型"
-   ],
-   "id": 103,
-   "imagePageUrl": "https://www.jp.square-enix.com/catrip/",
-   "imageUrl": "https://www.jp.square-enix.com/catrip/static/img/OGP.jpg",
-   "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": null,
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": "2026年12月5日発売開始。キットの価格と販売場所は公式未発表",
-     "endDate": null,
-     "prefecture": "東京都",
-     "startDate": "2026-12-05",
-     "venue": "千住エリア（足立区）"
-    },
-    {
-     "datesNote": null,
-     "endDate": null,
-     "prefecture": "東京都",
-     "startDate": "2026-12-05",
-     "venue": "千住エリア"
-    },
-    {
-     "datesNote": null,
-     "endDate": null,
-     "prefecture": "東京都",
-     "startDate": "2026-12-05",
-     "venue": "千住エリア（東京都）"
-    },
-    {
-     "datesNote": null,
-     "endDate": null,
-     "prefecture": "東京都",
-     "startDate": "2026-12-05",
-     "venue": "千住エリア（北千住周辺の寺社・史跡）"
-    },
-    {
-     "datesNote": null,
-     "endDate": null,
-     "prefecture": "東京都",
-     "startDate": "2026-12-05",
-     "venue": "北千住・千住エリア（東京都足立区）"
-    }
-   ],
-   "sourceName": "足立姫フェス2026公式サイト",
-   "startDate": "2026-12-05",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "パラノマサイト Alt FILE25 足立姫と千住にゃにゃ不思議",
-   "venue": "千住エリア（足立区）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "2026年12月5日開始、以降毎週土曜日に開催（1泊2日）。終了日は未発表。予約は宿泊日の8日前23:59まで",
-   "description": "雪深い長野の山奥のペンション「ライムライト」を舞台に、9人の宿泊客が登場人物となり、脅迫文と遺体発見から始まる事件の真相を追う1泊2日の宿泊型マーダーミステリー。毎週土曜日開催、1回9名、約5時間、高校生以上対象。",
-   "endDate": null,
-   "eventUrl": "https://hoshimeguru.com/endless_night",
-   "genres": [
-    "マーダーミステリー",
-    "宿泊型"
-   ],
-   "id": 150,
-   "imagePageUrl": "https://hoshimeguru.com/endless_night",
-   "imageUrl": "https://hoshimeguru.com/wp-content/uploads/2026/10/ogp_image.jpg",
-   "ongoing": false,
-   "prefecture": "長野県",
-   "priceText": "33,000円（税込）／1名、夕食・朝食付き（1名1室）",
-   "region": "中部・東海",
-   "runs": [
-    {
-     "datesNote": "2026年12月5日開始、以降毎週土曜日に開催（1泊2日）。終了日は未発表。予約は宿泊日の8日前23:59まで",
-     "endDate": null,
-     "prefecture": "長野県",
-     "startDate": "2026-12-05",
-     "venue": "星めぐる高原の劇場ライムライト（茅野市・車山高原）"
-    },
-    {
-     "datesNote": null,
-     "endDate": null,
-     "prefecture": "長野県",
-     "startDate": "2026-12-05",
-     "venue": "星めぐる高原の劇場ライムライト"
-    }
-   ],
-   "sourceName": "WooHoo企画（株式会社CHAMPION）／秋山クリエイト",
-   "startDate": "2026-12-05",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": "https://hoshimeguru.com/endless_night",
-   "title": "宿泊型マーダーミステリー『星廻る夜は終わらない』",
-   "venue": "星めぐる高原の劇場ライムライト（茅野市・車山高原）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": null,
-   "description": "サンタからの手紙で始まる、館内を巡る全7問の周遊型謎解き。クリスマスツリーや装飾、各所のパネルを手がかりに謎を解く。",
-   "endDate": "2026-12-06",
-   "eventUrl": "https://hashimoto.ario.jp/event/2400015778/",
-   "genres": [
-    "周遊型",
-    "謎解き"
-   ],
-   "id": 288,
-   "imagePageUrl": "https://hashimoto.ario.jp/event/2400015778/",
-   "imageUrl": "https://hashimoto.ario.jp/app/24/img/event/2400015778/img_3sev2x5tps2sc.png",
-   "ongoing": false,
-   "prefecture": "神奈川県",
-   "priceText": "無料",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": null,
-     "endDate": "2026-12-06",
-     "prefecture": "神奈川県",
-     "startDate": "2026-12-05",
-     "venue": "アリオ橋本（神奈川県相模原市緑区大山町1-22 1Fグランドガーデン）"
-    }
-   ],
-   "sourceName": "PR TIMES（IKUSA）",
-   "startDate": "2026-12-05",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "周遊型謎解きゲーム 未完成のクリスマスツリー",
-   "venue": "アリオ橋本（神奈川県相模原市緑区大山町1-22 1Fグランドガーデン）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "12月の開催日は5・6・12・13・19・20・26・27日（1日4回 10:00／12:30／15:00／17:30、各回約2時間）。2027年1月以降は土日祝中心に開催予定で、期間延長の場合あり",
-   "description": "奇妙区×YASUMI WORKSのイマーシブ体験。参加者は物語の中で起きた失踪事件の調査員となり、約2時間で世界にひとつだけのぬいぐるみを自分の手で縫い上げる。完成した1体はそのまま持ち帰れる。暗転や不気味な演出を含む。主催・運営はYASUMI WORKS、企画・演出は奇妙区。8歳以上推奨（18歳未満は保護者の同意が必要）。",
-   "endDate": null,
-   "eventUrl": "https://kimyo-ku.studio.site/nuinuinui",
-   "genres": [
-    "イマーシブ"
-   ],
-   "id": 307,
-   "imagePageUrl": "https://kimyo-ku.studio.site/nuinuinui",
-   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/e6dc297b-7af4-4db5-9161-6f88205ed278",
-   "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": "7,800円",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": "12月の開催日は5・6・12・13・19・20・26・27日（1日4回 10:00／12:30／15:00／17:30、各回約2時間）。2027年1月以降は土日祝中心に開催予定で、期間延長の場合あり",
-     "endDate": null,
-     "prefecture": "東京都",
-     "startDate": "2026-12-05",
-     "venue": "Y!Y! Hands 新宿店（東京都渋谷区代々木2-18-5 昭和ビル402）"
-    }
-   ],
-   "sourceName": null,
-   "startDate": "2026-12-05",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": "https://yasumiworks.stores.jp/reserve/nuinuinui/1789452",
-   "title": "『ぬいぬいぬい』",
-   "venue": "Y!Y! Hands 新宿店（東京都渋谷区代々木2-18-5 昭和ビル402）",
    "venueType": "limited"
   },
   {
@@ -4733,6 +4803,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": "終了日は未発表（キットは数量限定で、なくなり次第終了）。キット販売場所はKITTE丸の内 1F インターメディアテクとB1F 丸の内郵便局",
+   "description": "株式会社ハンターズヴィレッジ主催の、KITTE丸の内館内を巡る周遊型の体験型謎解き。参加者は人の想いを届ける不思議な郵便局「おもかげ郵便局」の配達員となり、局長に頼まれて3通の手紙を届ける。本物の手紙を手に館内を巡り、かつて郵便局に務めていた「緑川」の想いを辿る物語。所要時間は約60分、1人から参加可能（1人1キット）",
+   "endDate": null,
+   "eventUrl": "https://huntersvillage.jp/promo/kittemarunouchi/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 336,
+   "imagePageUrl": "https://huntersvillage.jp/promo/kittemarunouchi/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "謎解きキット1,000円（税込）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "終了日は未発表（キットは数量限定で、なくなり次第終了）。キット販売場所はKITTE丸の内 1F インターメディアテクとB1F 丸の内郵便局",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-12-11",
+     "venue": "KITTE丸の内"
+    }
+   ],
+   "sourceName": "ハンターズヴィレッジ公式プロモーションページ",
+   "startDate": "2026-12-11",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "『おもかげ郵便局 あなたが解く、想いのモノガタリ』",
+   "venue": "KITTE丸の内",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "チケットは提携劇場THEATRE E9 KYOTO（アーツシード京都）のチケットページで取り扱い。前売 一般3,000円／学生1,500円",
    "description": "THEATRE E9 KYOTOの2026年度提携公演として上演される、REFUGIAによる演劇公演。",
    "endDate": "2026-12-13",
@@ -4798,6 +4903,41 @@
    "ticketUrl": "https://ticketdive.com/event/devilslovetypequiz_nagoya",
    "title": "悪魔の恋愛診断展",
    "venue": "PARCO GALLERY（名古屋PARCO 西館6F）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。Xの紹介投稿では12月20日・ベルサール飯田橋ファーストとされていたが、公式特設ページの記載（12月12日・13日／東京国際フォーラム）を正とした",
+   "description": "東京こころフェス2026の体験型謎解きアトラクション。参加者自身が物語の主人公となり、会場を巡りながら3つの「感情の扉」を開く全4章の周遊型謎解き（制限時間60分）。「自分の気持ちがわからなくなる」心のモヤモヤの原因や無理をしてしまう背景に、心理学の視点から触れられる。謎解き制作は「なぞのデザイナー」、監修は精神科医・ゆうきゆう（ゆうメンタルクリニック）。主催はこころフェス実行委員会",
+   "endDate": "2026-12-13",
+   "eventUrl": "https://556fes.com/challenge",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 335,
+   "imagePageUrl": "https://556fes.com/challenge",
+   "imageUrl": "https://556fes.com/wp-content/uploads/cropped-%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3.png",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "謎解き券2,000円（税込・フェス入場券付き）。フェス入場券のみは500円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。Xの紹介投稿では12月20日・ベルサール飯田橋ファーストとされていたが、公式特設ページの記載（12月12日・13日／東京国際フォーラム）を正とした",
+     "endDate": "2026-12-13",
+     "prefecture": "東京都",
+     "startDate": "2026-12-12",
+     "venue": "東京国際フォーラム"
+    }
+   ],
+   "sourceName": "東京こころフェス2026公式サイト（556fes.com）",
+   "startDate": "2026-12-12",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": "https://556fes.com/tokyo2026",
+   "title": "『閉ざされた心からの脱出』",
+   "venue": "東京国際フォーラム",
    "venueType": "limited"
   },
   {
@@ -9284,6 +9424,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": null,
+   "description": "「謎解きはコーヒーと共に」を掲げる、日本初の自家焙煎ミステリーカフェ（「ミステリーカフェ」は同店の商標）。コーヒーを注文すると店内の「謎解き本」を使った謎解きに挑戦できるほか、毎月20日に更新される「今月の真相当てクイズ」（正解者は名探偵ブレンドの注文権と100円引き券）、店内で体験できる密室脱出ゲーム「RIDDROOM」、謎解き付きの手紙「ミステリーレター」などのコンテンツがある。ミステリー小説の販売も行う。店舗は全4店：金沢本店（金沢市安江町19-6、金沢駅から徒歩6分）、文京根津店（東京都文京区根津1-27-1）、金沢杜の里店（金沢市田上さくら3-11）、川越店（埼玉県川越市松江町1-16-4、2026年7月オープン）",
+   "endDate": null,
+   "eventUrl": "https://nazoyacafe.jp/",
+   "genres": [
+    "謎解き",
+    "脱出ゲーム"
+   ],
+   "id": 337,
+   "imagePageUrl": "https://nazoyacafe.jp/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "石川県",
+   "priceText": "コーヒー620円〜（注文で店内の謎解きに挑戦可）",
+   "region": "中部・東海",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "石川県",
+     "startDate": null,
+     "venue": "金沢本店（金沢市安江町19-6）ほか全4店舗"
+    }
+   ],
+   "sourceName": "謎屋珈琲店 公式サイト",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "ミステリーカフェ 謎屋珈琲店",
+   "venue": "金沢本店（金沢市安江町19-6）ほか全4店舗",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
    "datesNote": "ルーム型（1〜4人）。土日祝のみ開催。所要約90分。終了日未定（常時開催）。制作：Escape GOAT × NANICA",
    "description": "NANICA下北沢店のルーム型謎解き。",
    "endDate": null,
@@ -10837,6 +11012,40 @@
    "ticketUrl": null,
    "title": "謎まみれX",
    "venue": "タンブルウィード ヒラメカ下北沢",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "マーダーミステリーカフェ「探偵キャンプ」の姉妹店で、株式会社エクスペリフルが運営する謎解きカフェ。制限時間なしでドリンク片手に自分のペースで楽しめる「カフェ謎」が看板で、鍵のかかった宝箱や仕掛けの施されたアイテムを駆使する完全オリジナルの体験型謎解き。予約不要で1人からふらっと立ち寄れる（予約も可）。謎は30〜60分程度の手軽なものが中心。店舗は全10店：東京銀座店・東京新宿店・東京池袋店・横浜駅前店・大阪梅田店・大阪なんば店・神戸三宮店・仙台一番町店・名古屋栄店（2026年12月1日オープン）・福岡天神店。謎メニューの例：『ハテナモンスターと呪われた木箱』『はてなだらけの宇宙旅行』『中学校落第危機からの脱出』『怪盗ハテナからの挑戦状』『鏡の国のアリク』など。プレイにはLINEを使用",
+   "endDate": null,
+   "eventUrl": "https://hatenacoffee.experiful.jp/",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 334,
+   "imagePageUrl": "https://hatenacoffee.experiful.jp/",
+   "imageUrl": "https://hatenacoffee.experiful.jp/wp-content/uploads/2025/03/cropped-fe884415d63b25ac41e35d99dcdd39aa.png",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "謎解き代1,650円＋ドリンク550円（税込・1作品目はワンドリンク制）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "東京銀座店（銀座中公ビル4階）ほか全国10店舗"
+    }
+   ],
+   "sourceName": "謎解きカフェ はてな珈琲店 公式サイト",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": "https://hatenacoffee.experiful.jp/",
+   "title": "謎解きカフェ はてな珈琲店",
+   "venue": "東京銀座店（銀座中公ビル4階）ほか全国10店舗",
    "venueType": "permanent"
   },
   {
