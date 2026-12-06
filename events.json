@@ -9673,19 +9673,19 @@
   },
   {
    "category": "onsite",
-   "datesNote": "2027年1月15日〜2月14日の期間内開催。火曜・木曜は休演、日によって開催時間が異なる。",
-   "description": "世界中のセレブを虜にする仕立て屋シャルロッテの工房見学に招待された参加者が、不思議で不気味で哀しい物語に巻き込まれるリアル脱出ゲーム。仙台公演（終了）。",
+   "datesNote": "2027年1月15日〜2月14日の期間内開催。火曜・木曜は休演（ただし2月11日（木・祝）は11:00／14:30／17:30の公演あり）、日によって開催時間が異なる。",
+   "description": "世界中のセレブを虜にする仕立て屋シャルロッテの工房見学に招待された参加者が、不思議で不気味で哀しい物語に巻き込まれるリアル脱出ゲーム。2026年10〜11月の仙台公演（終了）を経て、2027年1〜2月に札幌店でリバイバル開催。",
    "endDate": "2027-02-14",
-   "eventUrl": "https://realdgame.jp/ajito/sendai/event/charlotte.html",
+   "eventUrl": "https://realdgame.jp/ajito/sapporo/event/charlotte.html",
    "genres": [
     "脱出ゲーム"
    ],
    "id": 338,
-   "imagePageUrl": "https://realdgame.jp/ajito/sendai/event/charlotte.html",
-   "imageUrl": "https://realdgame.jp/ogimg.png",
+   "imagePageUrl": "https://realdgame.jp/ajito/sapporo/event/charlotte.html",
+   "imageUrl": "http://realdgame.jp/ajito/sapporo/upload/%E4%BB%95%E7%AB%8B%E3%81%A6%E5%B1%8B%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%AD%E3%83%83%E3%83%86%E3%81%AE%E7%A7%98%E5%AF%86_MV.jpg",
    "ongoing": false,
    "prefecture": "宮城県・北海道",
-   "priceText": "前売 一般3,600円（当日は1人あたり+300円、土日祝は+300円）",
+   "priceText": "前売 一般 平日3,500円／土日祝・ハイシーズン3,800円、当日 平日3,800円／土日祝4,100円（グループチケット・年齢割引あり）",
    "region": "北海道・東北",
    "runs": [
     {
@@ -9696,7 +9696,7 @@
      "venue": "リアル脱出ゲーム仙台店"
     },
     {
-     "datesNote": "2027年1月15日〜2月14日の期間内開催。火曜・木曜は休演、日によって開催時間が異なる。",
+     "datesNote": "2027年1月15日〜2月14日の期間内開催。火曜・木曜は休演（ただし2月11日（木・祝）は11:00／14:30／17:30の公演あり）、日によって開催時間が異なる。",
      "endDate": "2027-02-14",
      "prefecture": "北海道",
      "startDate": "2027-01-15",
@@ -9707,7 +9707,7 @@
    "startDate": "2026-10-16",
    "status": "permanent",
    "ticketDeadline": null,
-   "ticketUrl": null,
+   "ticketUrl": "https://scrapticket.jp/events/?content_code=charlot_sa&shop_id=97",
    "title": "リアル脱出ゲーム『仕立て屋シャルロッテの秘密』",
    "venue": "リアル脱出ゲーム札幌店",
    "venueType": "permanent"
