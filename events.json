@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07",
-  "count": 317,
+  "count": 323,
   "events": [
     {
       "category": "onsite",
@@ -35,6 +35,41 @@
       "ticketUrl": null,
       "title": "南九州3県お宝発掘の旅！！！謎解きアドベンチャー！！！",
       "venue": "熊本県・宮崎県・鹿児島県の対象スポット",
+      "venueType": "limited"
+    },
+    {
+      "category": "onsite",
+      "datesNote": null,
+      "description": "ローラーコースターの定期点検・運休期間だけ入れるコース内の「お茶の間」で、コースターおじさんが隠し場所を忘れたへそくりを探す参加型宝探しゲーム。2026年6月開催の再開催。",
+      "endDate": "2026-12-09",
+      "eventUrl": "https://www.hanayashiki.net/events/event/ochanoma202612/",
+      "genres": [
+        "謎解き",
+        "その他"
+      ],
+      "id": 355,
+      "imagePageUrl": "https://www.hanayashiki.net/events/event/ochanoma202612/",
+      "imageUrl": "https://www.hanayashiki.net/assets_c/2026/05/65c9067daab44c4a4bd78f39e66813cd0e0a04c5-thumb-1000xauto-3484.jpg",
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": "500円（税込）またはのりもの券5枚（5歳から有料）",
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": null,
+          "endDate": "2026-12-09",
+          "prefecture": "東京都",
+          "startDate": "2026-12-05",
+          "venue": "浅草花やしき ローラーコースターコース内「お茶の間」（東京都台東区浅草2-28-1）"
+        }
+      ],
+      "sourceName": "浅草花やしき公式サイト",
+      "startDate": "2026-12-05",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "コースターおじさんのへそくり大捜索！",
+      "venue": "浅草花やしき ローラーコースターコース内「お茶の間」（東京都台東区浅草2-28-1）",
       "venueType": "limited"
     },
     {
@@ -1524,6 +1559,41 @@
     },
     {
       "category": "onsite",
+      "datesNote": null,
+      "description": "福岡城跡の石垣や木々を、人々の存在や風雨で変化するインタラクティブなアート空間に変える夜の野外アート展。7年ぶり3回目の開催。",
+      "endDate": "2027-01-11",
+      "eventUrl": "https://teamlab.art/jp/e/fukuoka-castle/",
+      "genres": [
+        "展示",
+        "イマーシブ"
+      ],
+      "id": 356,
+      "imagePageUrl": "https://teamlab.art/jp/e/fukuoka-castle/",
+      "imageUrl": "https://prtimes.jp/img/27592/491/resize/d27592-491-a957bf7c59a9d832b440-0.jpg",
+      "ongoing": false,
+      "prefecture": "福岡県",
+      "priceText": "平日 大人2,300円／中高生1,300円／小学生700円、土日祝および12/29～31 大人2,500円／中高生1,500円／小学生900円、未就学児無料（現地当日券は割増あり）",
+      "region": "九州・沖縄",
+      "runs": [
+        {
+          "datesNote": null,
+          "endDate": "2027-01-11",
+          "prefecture": "福岡県",
+          "startDate": "2026-10-30",
+          "venue": "舞鶴公園 福岡城跡（福岡市中央区城内）"
+        }
+      ],
+      "sourceName": "teamLab公式サイト",
+      "startDate": "2026-10-30",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "チームラボ 福岡城跡 光ノ祭 2026-2027",
+      "venue": "舞鶴公園 福岡城跡（福岡市中央区城内）",
+      "venueType": "limited"
+    },
+    {
+      "category": "onsite",
       "datesNote": "心斎橋会場は全日程で会場当日券のみの販売（公式ページ記載）のため、オンラインのチケット販売URLはない。",
       "description": "音と聴覚に訴えるイマーシブ展覧会。来場者は被験者として6つの実験室を巡り、音が感情を書き換える体験をする。",
       "endDate": "2027-01-17",
@@ -2350,12 +2420,12 @@
     {
       "category": "onsite",
       "datesNote": "真鶴駅改札で謎解きマップを受け取り、真鶴町のスポットを巡る。特典受取は真鶴駅改札、9:00〜19:00。全問解く場合の所要時間は約3時間。",
-      "description": "真鶴の町を歩き、町の見どころや歴史・文化をテーマにした謎を解いてキーワードを集める謎解きウォーク。集めたキーワードから3桁の数字を導き、駅の宝箱を開ける。",
+      "description": "真鶴駅までJR線を利用し、改札窓口で謎解きマップを受け取って真鶴の町を巡る謎解きウォーク。チケット販売はなく、マップ受取形式で参加する。",
       "endDate": "2027-02-28",
       "eventUrl": "https://media.jreast.co.jp/articles/6951",
       "genres": [
-        "周遊型",
-        "謎解き"
+        "謎解き",
+        "周遊型"
       ],
       "id": 294,
       "imagePageUrl": "https://media.jreast.co.jp/articles/6951",
@@ -2373,7 +2443,7 @@
           "venue": "神奈川・真鶴"
         }
       ],
-      "sourceName": "JREメディア（JR東日本）",
+      "sourceName": "JREメディア（JR東日本公式メディア）",
       "startDate": "2026-12-01",
       "status": "now",
       "ticketDeadline": null,
@@ -2972,18 +3042,19 @@
     {
       "category": "onsite",
       "datesNote": "大阪会場のチケット料金・販売詳細は公式未発表のため未確認",
-      "description": "TBSドラマ『VIVANT』の没入体感型イベント。乃木のゲルなど本物の劇中セットを間近で体感できるスタジオツアーと、専用アプリ「Auris」で音声指令を受けながら課題をクリアするミッションアトラクションが融合した体験で、ひらかたパークの入園なしで入場できる。",
+      "description": "TBSドラマ『VIVANT』の世界をMRアプリ「Auris」と劇中セットで体験する没入体感型イベントの大阪公演。東京公演に続き、ひらかたパーク イベントホールで開催される（ひらかたパークに入園しなくても入場可）。",
       "endDate": "2027-04-11",
       "eventUrl": "https://www.tbs.co.jp/VIVANT-immersive-mission/",
       "genres": [
-        "イマーシブ"
+        "イマーシブ",
+        "展示"
       ],
       "id": 130,
       "imagePageUrl": "https://www.tbs.co.jp/VIVANT-immersive-mission/",
       "imageUrl": "https://www.tbs.co.jp/VIVANT-immersive-mission/img/ogp.png",
       "ongoing": false,
       "prefecture": "東京都・大阪府",
-      "priceText": "一般・大学生：平日2,500円／土日祝2,800円、高校生：平日1,700円／土日祝2,000円、中学・小学生：平日900円／土日祝1,200円（未就学児無料）",
+      "priceText": "平日 一般・大学生2,500円／高校生1,700円／小・中学生900円、土日・祝休日 一般・大学生2,800円／高校生2,000円／小・中学生1,200円（未就学児無料）",
       "region": "関西",
       "runs": [
         {
@@ -3001,11 +3072,11 @@
           "venue": "ひらかたパーク イベントホール"
         }
       ],
-      "sourceName": "イマーシブナビ",
+      "sourceName": "TBSチケット公式",
       "startDate": "2026-09-16",
       "status": "now",
       "ticketDeadline": null,
-      "ticketUrl": "https://www.tbs.co.jp/VIVANT-immersive-mission/ticket/",
+      "ticketUrl": "https://tickets.tbs.co.jp/VIVANT-immersive-mission/",
       "title": "VIVANT IMMERSIVE MISSION",
       "venue": "ひらかたパーク イベントホール",
       "venueType": "limited"
@@ -3306,8 +3377,8 @@
     },
     {
       "category": "onsite",
-      "datesNote": "立ち寄り施設の休館日は参加できない日がある。公式サイトで参加可能日カレンダーを公開。",
-      "description": "地下鉄・市バスで京都市内を巡る周遊型リアル謎解きゲーム。「伝統産業」をテーマに、1日乗車券付きキットで物語を進める。所要時間約6時間。",
+      "datesNote": "キットは案内所・定期券発売所での窓口販売のみ（現金のみ）。オンライン販売なし",
+      "description": "京都市地下鉄・市バス沿線を巡るリアル謎解きゲーム。キット（1日券付き）は市バス・地下鉄案内所および定期券発売所での窓口販売のみで、オンライン販売はない。",
       "endDate": "2027-05-31",
       "eventUrl": "https://nazotoki-zepets.com/nazo-tabi-nikki2026/",
       "genres": [
@@ -3319,18 +3390,18 @@
       "imageUrl": "https://nazotoki-zepets.com/nazo/wp-content/uploads/2026/08/nazo-tabi-nikki2026_eyecatch-800x800.png",
       "ongoing": true,
       "prefecture": "京都府",
-      "priceText": "2,500円（税込、地下鉄・バス1日券付き）",
+      "priceText": "2,500円（税込、地下鉄・バス1日券（大人用）付き、現金のみ）",
       "region": "関西",
       "runs": [
         {
-          "datesNote": "立ち寄り施設の休館日は参加できない日がある。公式サイトで参加可能日カレンダーを公開。",
+          "datesNote": "キットは案内所・定期券発売所での窓口販売のみ（現金のみ）。オンライン販売なし",
           "endDate": "2027-05-31",
           "prefecture": "京都府",
           "startDate": "2026-09-11",
           "venue": "京都市内 地下鉄・市バス沿線"
         }
       ],
-      "sourceName": "京都市交通局",
+      "sourceName": "京都市交通局 報道発表資料／ナゾトキゼペッツ公式サイト",
       "startDate": "2026-09-11",
       "status": "now",
       "ticketDeadline": null,
@@ -5068,6 +5139,41 @@
     },
     {
       "category": "onsite",
+      "datesNote": "申込はTinderアプリ内「イベント」機能からのみ（Web販売ページなし）",
+      "description": "IMGAMEとTinderのコラボによる交流型イマーシブ脱出ゲーム。ダークエスケープ新宿歌舞伎町店の『始源の魔法院』『幻夢の国エフィラ』のいずれかをチームで体験する。18歳以上対象、申込はTinderアプリ内「イベント」機能から。",
+      "endDate": "2026-12-18",
+      "eventUrl": "https://imgame.jp/",
+      "genres": [
+        "脱出ゲーム",
+        "イマーシブ"
+      ],
+      "id": 354,
+      "imagePageUrl": "https://imgame.jp/",
+      "imageUrl": "https://imgame.jp/images/og-default.jpg",
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": "男女ともに5,500円（Tinderアプリ提示で5,000円）",
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": "申込はTinderアプリ内「イベント」機能からのみ（Web販売ページなし）",
+          "endDate": "2026-12-18",
+          "prefecture": "東京都",
+          "startDate": "2026-12-17",
+          "venue": "イマーシブ脱出ゲーム・ダークエスケープ新宿歌舞伎町店（東京都新宿区歌舞伎町2丁目46-8 新宿日章ビル9階）"
+        }
+      ],
+      "sourceName": "IMGAMEプレスリリース（朝日新聞デジタル＆／財経新聞）",
+      "startDate": "2026-12-17",
+      "status": "upcoming",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "イマーシブ脱出ゲーム交流会 in 新宿歌舞伎町",
+      "venue": "イマーシブ脱出ゲーム・ダークエスケープ新宿歌舞伎町店（東京都新宿区歌舞伎町2丁目46-8 新宿日章ビル9階）",
+      "venueType": "limited"
+    },
+    {
+      "category": "onsite",
       "datesNote": null,
       "description": "竣工から百年を迎える九段ハウスを舞台に、観客が晩餐の招待客として館内をめぐるDAZZLEのイマーシブシアター。ダンスと「記憶の皿」で東京の百年をたどる。所要約90分、開場は開演30分前。1月4日・5日休演。チケットはチケットぴあで各開場時刻まで販売。",
       "endDate": "2027-01-16",
@@ -5220,7 +5326,7 @@
     {
       "category": "onsite",
       "datesNote": "開催時間17:30〜21:00。休催日は2026年12月31日〜2027年1月3日。観覧無料で事前申込不要のためチケット販売はない。",
-      "description": "広島城の天守で史上初となるプロジェクションマッピングを実施し、表御門や石垣にも鯉城にちなんだ映像を投影する光のイベント。御門橋や本丸のライトアップも行う。",
+      "description": "広島城の冬季夜間イベント（17:30～21:00、2026年12月31日～2027年1月3日は休催）。観覧無料でチケット販売はない。",
       "endDate": "2027-01-11",
       "eventUrl": "https://hiroshimacastle.com",
       "genres": [
@@ -5249,7 +5355,7 @@
           "venue": "広島城"
         }
       ],
-      "sourceName": "広島城 宵めぐり 2026 公式サイト",
+      "sourceName": "広島城 宵めぐり 2026 公式ウェブサイト／広島市公式ウェブサイト",
       "startDate": "2026-12-18",
       "status": "upcoming",
       "ticketDeadline": null,
@@ -6144,25 +6250,25 @@
     },
     {
       "category": "onsite",
-      "datesNote": "開催は2日程のみ：2027年1月15日〜17日／1月30日〜2月1日（いずれも2泊3日）。予約締切は宿泊日7日前の12時まで。夕食時はセミフォーマルのドレスコードあり（男性はジャケット着用）",
-      "description": "英国のマナーハウスを再現したブリティッシュヒルズに2泊3日で滞在し、二夜連続で没入型ミステリーを体験する宿泊プラン。1泊目はCase #1「The Secret Beneath the Green」（夕食後・約90分、館に隠された秘密に挑む）、2泊目はCase #2「The Soldier's Last Retreat」（夕食後・約120分、容疑者となったワトソン医師を救うため証言と手掛かりを集める）。コナン・ドイルコレクションのアーカイブ見学などの特典付き。夕食・朝食付き、18歳以上限定。",
+      "datesNote": "開催は2027年1月15日～17日、1月30日～2月1日の2日程（各2泊3日）。予約は宿泊日7日前12時まで",
+      "description": "ブリティッシュヒルズに2泊し、Case #1とCase #2の2つの没入型ミステリーを二夜連続で体験する宿泊プラン。開催は2027年1月15日～17日と1月30日～2月1日の2日程のみ。予約受付は宿泊日7日前の12時まで。",
       "endDate": "2027-02-01",
       "eventUrl": "https://www.british-hills.co.jp/temporary/news/holmes-mystery/index.html",
       "genres": [
-        "宿泊型",
+        "謎解き",
         "イマーシブ",
-        "謎解き"
+        "宿泊型"
       ],
       "id": 351,
       "imagePageUrl": "https://www.british-hills.co.jp/temporary/news/holmes-mystery/index.html",
       "imageUrl": null,
       "ongoing": false,
       "prefecture": "福島県",
-      "priceText": "1泊あたり35,000円〜／人（2泊合計は3名利用時72,000円／人〜。部屋タイプ・利用人数で変動）",
-      "region": "東北",
+      "priceText": "大人1名あたり1泊35,000円～（室タイプ・利用人数により異なる、2泊3日プラン）",
+      "region": "北海道・東北",
       "runs": [
         {
-          "datesNote": "開催は2日程のみ：2027年1月15日〜17日／1月30日〜2月1日（いずれも2泊3日）。予約締切は宿泊日7日前の12時まで。夕食時はセミフォーマルのドレスコードあり（男性はジャケット着用）",
+          "datesNote": "開催は2027年1月15日～17日、1月30日～2月1日の2日程（各2泊3日）。予約は宿泊日7日前12時まで",
           "endDate": "2027-02-01",
           "prefecture": "福島県",
           "startDate": "2027-01-15",
@@ -6250,8 +6356,8 @@
     },
     {
       "category": "onsite",
-      "datesNote": "開催は2027年1月23日（土）と1月30日（土）の2日間のみ。17:30〜19:30（受付16:45〜17:20）。申込締切は各開催日の3日前23:59（1月23日分は1月20日、1月30日分は1月27日）。チケットは2026年11月18日10:00から販売開始。",
-      "description": "閉館後の竹島水族館を参加者限定で貸し切る70分の謎解きイベント。参加者は閉館後スタッフとなり、展示や生きものを手がかりに水族館に起きている「変」の正体に迫る。",
+      "datesNote": "開催は2027年1月23日・30日の2日間のみ。申込締切は各開催日の3日前23:59",
+      "description": "閉館後の竹島水族館で開催される謎解きイベント。開催は2027年1月23日（土）・30日（土）の2日間のみ（17:30～19:30）。申込締切は各開催日の3日前23:59。",
       "endDate": "2027-01-30",
       "eventUrl": "https://nankahen-heikango.pages.dev/",
       "genres": [
@@ -6262,18 +6368,18 @@
       "imageUrl": "https://nankahen-heikango.pages.dev/ogp.jpg",
       "ongoing": false,
       "prefecture": "愛知県",
-      "priceText": "最速先行割3,000円（数量限定）、早割3,300円（12月20日まで）、通常3,500円（税込・入館料・キット代込み）",
+      "priceText": "最速先行割3,000円（数量限定）／早割3,300円（12月20日まで）／通常3,500円（水族館入館料・謎解きキット代・税込、小学生以上同額、未就学児無料・キットなし）",
       "region": "中部・東海",
       "runs": [
         {
-          "datesNote": "開催は2027年1月23日（土）と1月30日（土）の2日間のみ。17:30〜19:30（受付16:45〜17:20）。申込締切は各開催日の3日前23:59（1月23日分は1月20日、1月30日分は1月27日）。チケットは2026年11月18日10:00から販売開始。",
+          "datesNote": "開催は2027年1月23日・30日の2日間のみ。申込締切は各開催日の3日前23:59",
           "endDate": "2027-01-30",
           "prefecture": "愛知県",
           "startDate": "2027-01-23",
           "venue": "竹島水族館（愛知県蒲郡市竹島町1-6）"
         }
       ],
-      "sourceName": "「この水族館、なんか変。─閉館後もやっぱり変─」公式サイト（ウィーケン×竹島水族館）",
+      "sourceName": "イベント公式サイト（株式会社ウィーケン×竹島水族館）",
       "startDate": "2027-01-23",
       "status": "upcoming",
       "ticketDeadline": null,
@@ -6437,12 +6543,11 @@
     {
       "category": "onsite",
       "datesNote": "2027年版のチケット情報は公式発表待ち。2026年版（2026年1月30日～6月30日）の料金は3,200円〜で、公式ページは現在404。",
-      "description": "USJ「名探偵コナン・ワールド」のリアル脱出ゲーム。ステージ18で開催。",
+      "description": "ユニバーサル・クールジャパン2026の『名探偵コナン・ザ・エスケープ ～ハイウェイへの序幕（プロローグ）～』。販売はUSJ WEBチケットストア、ローソンチケット（WEBのみ）、JTB等と発表された。",
       "endDate": "2027-06-30",
       "eventUrl": null,
       "genres": [
-        "脱出ゲーム",
-        "謎解き"
+        "脱出ゲーム"
       ],
       "id": 229,
       "imagePageUrl": null,
@@ -6460,7 +6565,7 @@
           "venue": "ユニバーサル・スタジオ・ジャパン（ステージ18）"
         }
       ],
-      "sourceName": "ユニバーサル・スタジオ・ジャパン",
+      "sourceName": "ユニバーサル・スタジオ・ジャパン PR TIMESリリース",
       "startDate": "2027-02-10",
       "status": "upcoming",
       "ticketDeadline": null,
@@ -6581,6 +6686,40 @@
     },
     {
       "category": "onsite",
+      "datesNote": null,
+      "description": "Web謎解きをクリアした人だけが応募できる、行先不明・20名限定の1日限りのミステリーバスツアー。Web謎解きは2026年12月7日から2027年2月（予定）まで特設サイトで公開され、ツアーは2027年2月20日に宮崎県内で開催される。",
+      "endDate": "2027-02-20",
+      "eventUrl": "https://mystery-miyazaki.com/",
+      "genres": [
+        "謎解き"
+      ],
+      "id": 352,
+      "imagePageUrl": "https://mystery-miyazaki.com/",
+      "imageUrl": null,
+      "ongoing": false,
+      "prefecture": "宮崎県",
+      "priceText": "Web謎解きは参加無料（宮崎空港までの交通費・宿泊費は自己負担）",
+      "region": "九州・沖縄",
+      "runs": [
+        {
+          "datesNote": null,
+          "endDate": "2027-02-20",
+          "prefecture": "宮崎県",
+          "startDate": "2027-02-20",
+          "venue": "宮崎県内（行先不明・人数限定ツアー）"
+        }
+      ],
+      "sourceName": "PR TIMES（宮崎県プレスリリース）",
+      "startDate": "2027-02-20",
+      "status": "upcoming",
+      "ticketDeadline": "2026-12-25",
+      "ticketUrl": null,
+      "title": "宮崎ミステリーバスツアー",
+      "venue": "宮崎県内（行先不明・人数限定ツアー）",
+      "venueType": "limited"
+    },
+    {
+      "category": "onsite",
       "datesNote": "入場料は未発表（2026年12月時点）。出展マニアの募集は2026年11月30日〜12月20日",
       "description": "「マニア」をテーマにした展示即売会。全国のマニアやコレクターが出展し、偏愛のコレクションや品々を展示・販売する。Vol.9は飯田橋の学校跡地（3F）を会場に2日間開催される",
       "endDate": "2027-02-28",
@@ -6659,7 +6798,7 @@
     {
       "category": "online",
       "datesNote": "復刻開催期間 2026年11月11日20:00〜2026年12月9日23:59。会場での開催ではなくLINEを使用するオンライン型。料金表記なし。FGO Fes. 2026 でLINE登録済みの場合は「リスタート」と入力して再プレイ可。",
-      "description": "FGO Fes. 2026 カルデア学園祭で実施したエルメロイⅡ世とアレキサンダーの学園7不思議を期間限定で復刻。LINEと謎解きキットで遊ぶ体験型ゲーム。",
+      "description": "スマートフォンアプリLINEと謎解きキットで遊ぶ期間限定復刻開催。復刻開催期間は2026年11月11日20:00～12月9日23:59。公式復刻ページに会場・料金・チケット販売の記載は確認できなかった。",
       "endDate": "2026-12-09",
       "eventUrl": "https://realdgame.jp/s/fgo2026/revival/",
       "genres": [
@@ -6674,7 +6813,7 @@
       "priceText": null,
       "region": "オンライン",
       "runs": [],
-      "sourceName": "realdgame.jp 公式ページ",
+      "sourceName": "SCRAP リアル脱出ゲーム公式サイト（realdgame.jp）",
       "startDate": "2026-11-11",
       "status": "online",
       "ticketDeadline": null,
@@ -6686,19 +6825,18 @@
     {
       "category": "online",
       "datesNote": "予約期間 2026-10-29〜2026-12-07、一般発売 2026-12-08〜。全国のリアル脱出ゲーム店舗・東京ミステリーサーカス・書店・ロフトでも販売。開催終了日は未定。",
-      "description": "絵本と捜査資料、専用WEBサイトを照らし合わせて爆弾のありかを突き止める、自宅で遊べる捜査ゲーム。制限時間なし、所要約2〜3時間、推奨1〜3人。",
+      "description": "SCRAPの自宅で遊ぶキット型リアル脱出ゲーム。一般発売は2026年12月8日、開催終了日は公式FAQで未定とされている。",
       "endDate": null,
       "eventUrl": "https://realdgame.jp/s/bombersbook/",
       "genres": [
-        "謎解き",
-        "ARG・オンライン"
+        "謎解き"
       ],
       "id": 295,
       "imagePageUrl": "https://realdgame.jp/s/bombersbook/",
       "imageUrl": "https://realdgame.jp/s/bombersbook/img/ogp.jpg?ver1",
       "ongoing": false,
       "prefecture": null,
-      "priceText": "3,960円（税込）。",
+      "priceText": "3,960円（税込）",
       "region": "オンライン",
       "runs": [
         {
@@ -6709,11 +6847,11 @@
           "venue": "自宅（キット）"
         }
       ],
-      "sourceName": "realdgame.jp 公式ページ",
+      "sourceName": "SCRAP公式サイト（realdgame.jp）",
       "startDate": "2026-12-08",
       "status": "online",
       "ticketDeadline": null,
-      "ticketUrl": null,
+      "ticketUrl": "https://link.amazon/B0hmaGaYL",
       "title": "『爆弾魔が描いた絵本』",
       "venue": "自宅（キット）",
       "venueType": "limited"
@@ -6922,7 +7060,7 @@
     {
       "category": "online",
       "datesNote": "受検開始可能日時：2026年11月25日12:00〜12月1日16:59。申込期間：9月30日17:00〜12月1日11:59。",
-      "description": "謎解き力を測るWEB検定試験。60分・50問のオンライン形式で、得点に応じて1級〜8級のクラス判定が行われる。",
+      "description": "SCRAP主催のオンライン謎解き能力検定。申込は謎検公式サイトからのインターネット申込のみ。",
       "endDate": "2026-12-01",
       "eventUrl": "https://www.nazoken.com/",
       "genres": [
@@ -6933,7 +7071,7 @@
       "imageUrl": "https://www.nazoken.com/assets/img/ogp.png",
       "ongoing": false,
       "prefecture": null,
-      "priceText": "基本受検料4,400円（税込）／参考書籍付き6,100円（税込・送料込）。初めての受検は3,300円。",
+      "priceText": "基本受検料4,400円（税込）／参考書籍付き6,100円（税込・送料込）、初受検割引3,300円ほか割引あり",
       "region": "オンライン",
       "runs": [
         {
@@ -6944,11 +7082,11 @@
           "venue": "オンライン"
         }
       ],
-      "sourceName": "謎解き能力検定公式サイト（SCRAP）",
+      "sourceName": "謎検公式サイト／SCRAPプレスリリース",
       "startDate": "2026-11-25",
       "status": "online",
       "ticketDeadline": "2026-12-01",
-      "ticketUrl": null,
+      "ticketUrl": "https://www.nazoken.com/",
       "title": "謎解き能力検定（謎検）2026秋",
       "venue": "オンライン",
       "venueType": "limited"
@@ -8137,6 +8275,40 @@
     },
     {
       "category": "onsite",
+      "datesNote": null,
+      "description": "完全貸切制のリアル体験脱出ゲーム「NoEscape」の関西初出店。2026年12月21日オープン、全9ルーム・5作品（異変回遊201「禁足倉庫」、分断された実験室からの脱出、不思議の国の女王からの脱出、ぼったくりな高級Barからの脱出、謎の研究施設からの脱出）。制限時間50分（一部20分）、予約開始日は公式サイト・公式Xで案内される。",
+      "endDate": null,
+      "eventUrl": "https://noescape.co.jp/",
+      "genres": [
+        "脱出ゲーム"
+      ],
+      "id": 353,
+      "imagePageUrl": "https://noescape.co.jp/",
+      "imageUrl": "https://noescape.co.jp/wp-content/uploads/2026/06/ogp.jpg",
+      "ongoing": true,
+      "prefecture": "大阪府",
+      "priceText": "1人3,000～3,500円（学割 2,700～3,200円）",
+      "region": "関西",
+      "runs": [
+        {
+          "datesNote": null,
+          "endDate": null,
+          "prefecture": "大阪府",
+          "startDate": "2026-12-21",
+          "venue": "NoEscape 大阪店（大阪市浪速区日本橋4丁目6-18）"
+        }
+      ],
+      "sourceName": "PR TIMES（株式会社ライズエンターテインメント）／時事ドットコム",
+      "startDate": "2026-12-21",
+      "status": "permanent",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "NoEscape 大阪店",
+      "venue": "NoEscape 大阪店（大阪市浪速区日本橋4丁目6-18）",
+      "venueType": "permanent"
+    },
+    {
+      "category": "onsite",
       "datesNote": "ホール型（1〜4人・一斉スタート）。所要約120分。別途ワンドリンク代500円、当日券は+300円。NANICA下北沢店（東京都世田谷区北沢2-19-2 月村光ビルB1F）",
       "description": "NANICA下北沢店のホール型謎解き公演。",
       "endDate": "2027-01-03",
@@ -8940,19 +9112,19 @@
     {
       "category": "onsite",
       "datesNote": "約50分。4人1組貸切専用で個別券はない。要予約（ESCAPE.ID）。体験中のスマホ操作・撮影・飲食は禁止。",
-      "description": "架空の4人家族・黒井家の追悼展示を案内人と巡る体験型写真展。家族の写真や遺品から裏に潜む出来事をたどる。",
+      "description": "クインズワルツ大塚店で開催される物語展示。約50分、1日6回（17:00／18:00／19:00／20:00／21:00／22:00）開催。チケットはESCAPE.IDで販売。",
       "endDate": "2026-12-23",
       "eventUrl": "https://kuroi-family-exhibition.vercel.app/",
       "genres": [
         "展示",
-        "ホラー"
+        "マーダーミステリー"
       ],
       "id": 31,
       "imagePageUrl": "https://kuroi-family-exhibition.vercel.app/",
       "imageUrl": "images/brand-kv.webp",
       "ongoing": true,
       "prefecture": "東京都",
-      "priceText": "1組16,000円〜（4名貸切・税込）",
+      "priceText": "1枠16,000円（4名貸切、1人あたり4,000円、代表者が4名分をまとめて購入）",
       "region": "関東",
       "runs": [
         {
@@ -8977,11 +9149,11 @@
           "venue": "クインズワルツ大塚店"
         }
       ],
-      "sourceName": "THE CAST「2026年12月におすすめの体験型エンタメ26選」（第三者ガイド記事）",
+      "sourceName": "公式サイト／ESCAPE.ID／THE CAST",
       "startDate": "2026-11-18",
       "status": "permanent",
       "ticketDeadline": null,
-      "ticketUrl": null,
+      "ticketUrl": "https://escape.id/queens-waltz-org/e-kuroike",
       "title": "クインズワルツ物語展示『黒井家告別写真展』",
       "venue": "大塚",
       "venueType": "permanent"
@@ -9231,6 +9403,41 @@
       "ticketUrl": "https://botanicalgarden.ticket.teamlab.art/",
       "title": "チームラボ ボタニカルガーデン 大阪",
       "venue": "長居植物園",
+      "venueType": "permanent"
+    },
+    {
+      "category": "onsite",
+      "datesNote": null,
+      "description": "御船山楽園ホテルのサウナ「らかんの湯」と、廃墟の湯屋などに点在するチームラボのアート群を組み合わせた常設展示。日帰り入浴＋アートのセット券と、作品のみの鑑賞券がある。",
+      "endDate": null,
+      "eventUrl": "https://www.teamlab.art/jp/e/mifuneyamarakuen-sauna/",
+      "genres": [
+        "展示",
+        "イマーシブ"
+      ],
+      "id": 357,
+      "imagePageUrl": "https://www.teamlab.art/jp/e/mifuneyamarakuen-sauna/",
+      "imageUrl": "https://teamlab-site.imagewave.pictures/b5EBo9Uo-OK6SM09ZTkEZQ/RRvppMFMbyg4AcH7X5G5wd/width=1200,format=jpeg",
+      "ongoing": true,
+      "prefecture": "佐賀県",
+      "priceText": "アート展のみ 中学生以上700円～、サウナ「らかんの湯」＋アート展セット 4,450円～（日により異なる）",
+      "region": "九州・沖縄",
+      "runs": [
+        {
+          "datesNote": null,
+          "endDate": null,
+          "prefecture": "佐賀県",
+          "startDate": null,
+          "venue": "御船山楽園ホテル（佐賀県武雄市武雄町大字武雄4100）"
+        }
+      ],
+      "sourceName": "teamLab公式サイト／イマーシブナビ",
+      "startDate": null,
+      "status": "permanent",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "チームラボ 廃墟と遺跡：淋汗茶の湯",
+      "venue": "御船山楽園ホテル（佐賀県武雄市武雄町大字武雄4100）",
       "venueType": "permanent"
     },
     {
@@ -9912,19 +10119,18 @@
     {
       "category": "onsite",
       "datesNote": "東京ミステリーサーカス 2F リアル脱出ボックスで開催。毎月第1土曜12:00に翌々月分を販売開始（最初の7日間は団員先行）。",
-      "description": "2人限定のリアル脱出ゲーム。体に巻かれたダイナマイトジャケットからの脱出を目指す。約60分（制限40分）、随時スタート。",
+      "description": "東京ミステリーサーカスで2026年6月25日開幕。終了日は公式ページで未表示。",
       "endDate": null,
       "eventUrl": "https://mysterycircus.jp/s/dynamitejacket/",
       "genres": [
-        "脱出ゲーム",
-        "謎解き"
+        "脱出ゲーム"
       ],
       "id": 175,
       "imagePageUrl": "https://mysterycircus.jp/s/dynamitejacket/",
       "imageUrl": "https://mysterycircus.jp/s/dynamitejacket/assets/img/ogp_img.jpg",
       "ongoing": true,
       "prefecture": "東京都",
-      "priceText": "前売 平日 ペアチケット2,500円／人（合計5,000円）、土日祝 2,800円／人（合計5,600円）。当日 平日2,800円／人、土日祝3,100円／人。",
+      "priceText": "前売 ペアチケット 平日2,500円／人／土日祝・ハイシーズン2,800円／人、当日 平日2,800円／人／土日祝3,100円／人",
       "region": "関東",
       "runs": [
         {
@@ -9949,7 +10155,7 @@
           "venue": "東京ミステリーサーカス 2階"
         }
       ],
-      "sourceName": "mysterycircus.jp 公式ページ",
+      "sourceName": "TOKYO MYSTERY CIRCUS公式（mysterycircus.jp）",
       "startDate": "2026-06-25",
       "status": "permanent",
       "ticketDeadline": null,
@@ -9961,19 +10167,18 @@
     {
       "category": "onsite",
       "datesNote": "一般販売 2026-11-16〜。終了日は公式ページに表記なし。",
-      "description": "数百年にわたり閉ざされていた古城を探索し、城内に隠された仕掛けを攻略しながら脱出を目指すリアル脱出ゲーム。最大7人、約70分（制限50分）、ルーム型。",
+      "description": "リアル脱出ゲーム池袋店で2026年12月10日開幕。一般販売は2026年11月16日開始。終了日は公式ページで未表示。",
       "endDate": null,
       "eventUrl": "https://realdgame.jp/s/oldcastle/",
       "genres": [
-        "脱出ゲーム",
-        "謎解き"
+        "脱出ゲーム"
       ],
       "id": 176,
       "imagePageUrl": "https://realdgame.jp/s/oldcastle/",
       "imageUrl": "https://realdgame.jp/s/oldcastle/common/images/ogp.webp",
       "ongoing": true,
       "prefecture": "東京都",
-      "priceText": "前売 平日 一般4,400円／グループ（2〜7人）4,100円・人、土日祝 一般4,700円／グループ4,400円・人。当日 平日 一般4,700円・グループ4,400円・人、土日祝 一般5,000円・グループ4,700円・人。",
+      "priceText": "前売 平日 一般4,400円／グループチケット（2～7人）4,100円／人、土日祝・ハイシーズン 一般4,700円／グループ4,400円／人、当日 平日4,700円／土日祝5,000円",
       "region": "関東",
       "runs": [
         {
@@ -9991,7 +10196,7 @@
           "venue": "リアル脱出ゲーム池袋店"
         }
       ],
-      "sourceName": "realdgame.jp 公式ページ",
+      "sourceName": "SCRAP公式（realdgame.jp）",
       "startDate": "2026-12-10",
       "status": "permanent",
       "ticketDeadline": null,
@@ -10121,19 +10326,18 @@
     {
       "category": "onsite",
       "datesNote": "東京ミステリーサーカス 4F PTGルームで開催。一般販売 2026-11-21〜。終了日は公式ページに表記なし。",
-      "description": "暴走する麻雀AIに挑むリアル脱出ゲーム。1チーム最大4人、約110分（制限60分）。",
+      "description": "東京ミステリーサーカス 4F PTGルームで2027年2月4日開幕。全自動麻雀卓を舞台に、麻雀の知識がなくても楽しめるリアル脱出ゲーム。終了日は公式ページで未表示。",
       "endDate": null,
       "eventUrl": "https://realdgame.jp/s/mahjong/",
       "genres": [
-        "脱出ゲーム",
-        "謎解き"
+        "脱出ゲーム"
       ],
       "id": 93,
       "imagePageUrl": "https://realdgame.jp/s/mahjong/",
       "imageUrl": "https://realdgame.jp/s/mahjong/assets/img/ogp_img.jpg",
       "ongoing": false,
       "prefecture": "東京都",
-      "priceText": "前売 平日 一般3,900円／グループ（1〜4人）3,600円・人、土日祝 一般4,200円／グループ3,900円・人。当日 平日 一般4,200円・グループ3,900円・人、土日祝 一般4,500円・グループ4,200円・人。",
+      "priceText": "前売 平日 一般3,900円／グループ3,600円／人、土日祝・ハイシーズン 一般4,200円／グループ3,900円／人、当日 平日4,200円／土日祝4,500円",
       "region": "関東",
       "runs": [
         {
@@ -10151,7 +10355,7 @@
           "venue": "東京ミステリーサーカス 4F PTGルーム"
         }
       ],
-      "sourceName": "realdgame.jp 公式ページ",
+      "sourceName": "SCRAP公式（realdgame.jp）",
       "startDate": "2027-02-04",
       "status": "permanent",
       "ticketDeadline": null,
@@ -10233,19 +10437,18 @@
     {
       "category": "onsite",
       "datesNote": "名古屋店 2027-01-29〜2027-04-04 でも開催。",
-      "description": "何度も死にながら魔王城の攻略を目指すリアル脱出ゲーム。1チーム1〜4人、約110分（制限60分）、随時スタート。",
+      "description": "吉祥寺店で開催中の同公演の名古屋公演。リアル脱出ゲーム名古屋店で2027年1月29日から開催される。",
       "endDate": "2027-04-04",
       "eventUrl": "https://realdgame.jp/s/retry-maoujo/",
       "genres": [
-        "脱出ゲーム",
-        "謎解き"
+        "脱出ゲーム"
       ],
       "id": 153,
       "imagePageUrl": "https://realdgame.jp/s/retry-maoujo/",
       "imageUrl": "https://realdgame.jp/s/retry-maoujo/img/og.jpg",
       "ongoing": true,
       "prefecture": "東京都・愛知県",
-      "priceText": "前売 平日 一般4,000円／グループ（1〜4人）3,700円・人、土日祝 一般4,300円／グループ4,000円・人。当日 平日 一般4,300円・グループ4,000円・人、土日祝 一般4,600円・グループ4,300円・人。",
+      "priceText": "前売 平日 一般4,000円／グループ3,700円／人、土日祝・ハイシーズン 一般4,300円／グループ4,000円／人、当日 平日4,300円／土日祝4,600円",
       "region": "中部・東海",
       "runs": [
         {
@@ -10263,7 +10466,7 @@
           "venue": "リアル脱出ゲーム名古屋店"
         }
       ],
-      "sourceName": "realdgame.jp 公式ページ",
+      "sourceName": "SCRAP公式（realdgame.jp）",
       "startDate": "2026-10-30",
       "status": "permanent",
       "ticketDeadline": null,
@@ -10279,15 +10482,14 @@
       "endDate": "2027-02-14",
       "eventUrl": "https://realdgame.jp/s/dollmansion/",
       "genres": [
-        "脱出ゲーム",
-        "謎解き"
+        "脱出ゲーム"
       ],
       "id": 17,
       "imagePageUrl": "https://realdgame.jp/s/dollmansion/",
       "imageUrl": "https://realdgame.jp/s/dollmansion/assets/img/ogp_img.jpg",
       "ongoing": true,
       "prefecture": "東京都",
-      "priceText": "前売 平日 グループチケット（1〜3人）3,600円／人、土日祝 3,900円／人。当日 平日3,900円／人、土日祝4,200円／人。",
+      "priceText": "前売 グループチケット（1～3人）平日3,600円／人／土日祝・ハイシーズン3,900円／人、当日 平日3,900円／人／土日祝4,200円／人",
       "region": "関東",
       "runs": [
         {
@@ -10305,7 +10507,7 @@
           "venue": "東京ミステリーサーカス ヒミツキチラボ（小ホール）"
         }
       ],
-      "sourceName": "realdgame.jp 公式ページ",
+      "sourceName": "SCRAP公式（realdgame.jp）",
       "startDate": "2026-11-12",
       "status": "permanent",
       "ticketDeadline": null,
@@ -10317,7 +10519,7 @@
     {
       "category": "onsite",
       "datesNote": "東京ミステリーサーカス ヒミツキチラボ（大ホール）2026-10-29〜2027-01-24。大阪心斎橋店 2027-01-29〜2027-03-22。東京一般販売 2026-09-19〜、大阪一般販売 2026-12-05〜。",
-      "description": "クトゥルフ神話を題材にしたリアル脱出ゲーム。教団に潜入し、這い寄る混沌の謎に挑む。約120分（制限60分）、人数制限なし、スマートフォン必須。ホラー要素あり（一部スキップ可）。",
+      "description": "クトゥルフ神話×リアル脱出ゲーム第2弾の大阪公演。東京公演に続きリアル脱出ゲーム大阪心斎橋店で開催、大阪公演の一般販売は2026年12月5日開始と発表された。",
       "endDate": "2027-03-22",
       "eventUrl": "https://realdgame.jp/s/cthulhu2/",
       "genres": [
@@ -10329,7 +10531,7 @@
       "imageUrl": "https://realdgame.jp/s/cthulhu2/common/images/ogp.jpg",
       "ongoing": true,
       "prefecture": "東京都・大阪府",
-      "priceText": "前売 平日 一般3,900円／配役付き3,900円／4人まとめ買い3,600円・人、土日祝 一般4,200円／配役付き4,200円／4人まとめ買い3,900円・人。当日 平日4,200円、土日祝4,500円。",
+      "priceText": "前売（平日）一般3,900円、配役付き3,900円、4人まとめ買い1人あたり3,600円（土日祝・当日は別料金）",
       "region": "関西",
       "runs": [
         {
@@ -10354,7 +10556,7 @@
           "venue": "リアル脱出ゲーム大阪心斎橋店"
         }
       ],
-      "sourceName": "realdgame.jp 公式ページ",
+      "sourceName": "SCRAPプレスリリース（@Press）",
       "startDate": "2026-10-29",
       "status": "permanent",
       "ticketDeadline": null,
@@ -10939,17 +11141,17 @@
     },
     {
       "category": "onsite",
-      "datesNote": null,
-      "description": "時解 TokiToki escape cafe の新作ROOM。12/11開始。",
+      "datesNote": "当日券は先着順（なんば店・当日受付）",
+      "description": "時解 TokiToki escape cafe なんば店の常設ルーム。公式サイトに当日券は先着順・当日受付との案内があり、オンラインのチケット販売URLは確認できなかった。",
       "endDate": null,
-      "eventUrl": "https://tokitokiescape.com/",
+      "eventUrl": "http://www.tokitokiescape.com/",
       "genres": [
         "脱出ゲーム"
       ],
       "id": 296,
-      "imagePageUrl": "https://tokitokiescape.com/",
+      "imagePageUrl": "http://www.tokitokiescape.com/",
       "imageUrl": null,
-      "ongoing": false,
+      "ongoing": true,
       "prefecture": "大阪府",
       "priceText": null,
       "region": "関西",
@@ -10960,9 +11162,16 @@
           "prefecture": "大阪府",
           "startDate": "2026-12-11",
           "venue": "時解 TokiToki escape cafe（大阪）"
+        },
+        {
+          "datesNote": "当日券は先着順（なんば店・当日受付）",
+          "endDate": null,
+          "prefecture": "大阪府",
+          "startDate": null,
+          "venue": "時解 TokiToki escape cafe なんば店"
         }
       ],
-      "sourceName": null,
+      "sourceName": "時解 TokiToki escape cafe 公式サイト",
       "startDate": "2026-12-11",
       "status": "permanent",
       "ticketDeadline": null,
@@ -12014,8 +12223,8 @@
     },
     {
       "category": "onsite",
-      "datesNote": "神戸市公式イベントサイトでの表記は「北野謎解きウォーク 〜ホームズからの手紙〜」。チケットのオンライン販売・事前申込はなく、開催期間中に一宮神社でキットを購入すれば当日から参加できる（現地窓口販売のみ）",
-      "description": "一宮神社を起点に北野の街を歩き、手帳に記された謎を解き明かす周遊型謎解き。すべての謎の先にホームズが遺した手紙が待つ。",
+      "datesNote": "キットは一宮神社等の窓口販売のみ（1,000円）。オンライン販売なし",
+      "description": "神戸・北野エリアを巡る周遊謎解き。公式サイトの正式タイトルは「北野謎解きウォーク 〜ホームズからの手紙〜」。キットは一宮神社などの取扱窓口での販売のみで、オンライン販売はない。",
       "endDate": "2026-11-30",
       "eventUrl": "https://kclc-kobe.com/mystery-walk/home.html",
       "genres": [
@@ -12027,11 +12236,11 @@
       "imageUrl": "https://image.event-kobe.work/v2/main/public%2Fitems%2F8dmR5PoDgeYFyDhjKGTd%2Fimagemain%2F%E3%83%AD%E3%82%B4%E7%94%BB%E5%83%8F%EF%BC%88%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%EF%BC%89.jpg",
       "ongoing": false,
       "prefecture": "兵庫県",
-      "priceText": "謎解きキット1,000円（税込）",
+      "priceText": "1,000円（税込・謎解きキット代）",
       "region": "関西",
       "runs": [
         {
-          "datesNote": "神戸市公式イベントサイトでの表記は「北野謎解きウォーク 〜ホームズからの手紙〜」。チケットのオンライン販売・事前申込はなく、開催期間中に一宮神社でキットを購入すれば当日から参加できる（現地窓口販売のみ）",
+          "datesNote": "キットは一宮神社等の窓口販売のみ（1,000円）。オンライン販売なし",
           "endDate": "2026-11-30",
           "prefecture": "兵庫県",
           "startDate": "2026-09-12",
