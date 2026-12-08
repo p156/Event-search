@@ -105,6 +105,11 @@
   .empty{color:var(--muted);text-align:center;padding:40px 0}
   .hl{outline:3px solid var(--red);outline-offset:2px;transition:outline-color .3s}
   footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:12px;line-height:1.7}
+  .contactline{margin-top:14px}
+  .cbtn{display:inline-block;background:#b3392e;color:#fff;font-size:13px;font-weight:700;padding:9px 18px;border-radius:999px;text-decoration:none}
+  .cbtn:hover{opacity:.88}
+  .pagefoot{max-width:1080px;margin:0 auto;padding:10px 16px 40px;color:var(--muted);font-size:12px;line-height:1.7}
+  .pagefoot a{color:#b3392e;font-weight:700}
   /* ===== intro ===== */
   #intro{position:fixed;inset:0;z-index:60;background:#fdfaf5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;cursor:pointer;
     background-image:linear-gradient(rgba(192,57,43,.07) 50%, transparent 50%),linear-gradient(90deg, rgba(192,57,43,.07) 50%, transparent 50%);background-size:34px 34px}
@@ -165,6 +170,7 @@
   <footer>
     <p>掲載情報は各公式ページに基づきます。日程・料金・販売方法は変更される場合があるため、参加前に公式ページでご確認ください。画像は各公式ページのものをリンク表示しています。</p>
     <p>このサイトは個人が制作・運営しています。情報収集にはAIを使用しているため、内容に間違いや漏れがある場合があります。更新・メンテナンスは不定期に行っています。</p>
+    <p class="contactline"><a class="cbtn" href="https://forms.gle/Za8mmpZ2gGCZLDsM7" target="_blank" rel="noopener">情報の修正・提供・お問い合わせ</a><br>掲載情報の間違いのご指摘や、新しいイベントの情報提供はこちらから（Googleフォームが開きます）。</p>
   </footer>
 </section>
 
@@ -189,6 +195,7 @@
     <div class="grid" id="grid"></div>
     <p class="empty" id="empty" style="display:none">条件に合うイベントがありません。</p>
   </main>
+  <p class="pagefoot">掲載情報の間違いのご指摘・新しいイベントの情報提供は <a href="https://forms.gle/Za8mmpZ2gGCZLDsM7" target="_blank" rel="noopener">こちらのフォーム</a> からお願いします。</p>
 </section>
 
 <section id="view-stores" style="display:none">
@@ -208,6 +215,7 @@
     <div class="grid" id="sgrid"></div>
     <p class="empty" id="sempty" style="display:none">条件に合う店舗がありません。</p>
   </main>
+  <p class="pagefoot">掲載情報の間違いのご指摘・新しいイベントの情報提供は <a href="https://forms.gle/Za8mmpZ2gGCZLDsM7" target="_blank" rel="noopener">こちらのフォーム</a> からお願いします。</p>
 </section>
 <script>
 const GENRES = ["謎解き","脱出ゲーム","イマーシブ","マーダーミステリー","ホラー","周遊型","展示","宿泊型","ARG・オンライン","その他"];
