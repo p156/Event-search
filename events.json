@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08",
- "count": 327,
+ "generatedAt": "2026-12-10",
+ "count": 337,
  "events": [
   {
    "category": "onsite",
@@ -39,37 +39,71 @@
   },
   {
    "category": "onsite",
-   "datesNote": null,
-   "description": "ローラーコースターの定期点検・運休期間だけ入れるコース内の「お茶の間」で、コースターおじさんが隠し場所を忘れたへそくりを探す参加型宝探しゲーム。2026年6月開催の再開催。",
-   "endDate": "2026-12-09",
-   "eventUrl": "https://www.hanayashiki.net/events/event/ochanoma202612/",
+   "datesNote": "10:00〜21:00（20:30最終受付）。「妖怪夜祭 -月姫ノ村-」と同会場・同主催の併催作品。",
+   "description": "生年月日から自分の妖怪を知り、前世カードを引き、宿に残る記憶をたどって、前世で大切にしていた人形を探し出す、少し怖くて切ない回遊型・体験型展示。役目を終えた無数の人形たちが暮らす古い宿が舞台。主催・企画・制作：キャレスインターナショナル、運営：DEAR FIELD。",
+   "endDate": "2026-12-10",
+   "eventUrl": "https://yokaiyomatsuri.com/",
    "genres": [
-    "謎解き",
-    "その他"
+    "展示",
+    "イマーシブ"
    ],
-   "id": 355,
-   "imagePageUrl": "https://www.hanayashiki.net/events/event/ochanoma202612/",
-   "imageUrl": "https://www.hanayashiki.net/assets_c/2026/05/65c9067daab44c4a4bd78f39e66813cd0e0a04c5-thumb-1000xauto-3484.jpg",
+   "id": 363,
+   "imagePageUrl": "https://yokaiyomatsuri.com/",
+   "imageUrl": "http://yokaiyomatsuri.com/assets/common/img/share/og.jpg",
    "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": "500円（税込）またはのりもの券5枚（5歳から有料）",
-   "region": "関東",
+   "prefecture": "大阪府",
+   "priceText": null,
+   "region": "関西",
    "runs": [
     {
-     "datesNote": null,
-     "endDate": "2026-12-09",
-     "prefecture": "東京都",
-     "startDate": "2026-12-05",
-     "venue": "浅草花やしき ローラーコースターコース内「お茶の間」（東京都台東区浅草2-28-1）"
+     "datesNote": "10:00〜21:00（20:30最終受付）。「妖怪夜祭 -月姫ノ村-」と同会場・同主催の併催作品。",
+     "endDate": "2026-12-10",
+     "prefecture": "大阪府",
+     "startDate": "2026-11-15",
+     "venue": "オスカードリーム 2F（大阪府大阪市住之江区新北島1-2-1）"
     }
    ],
-   "sourceName": "浅草花やしき公式サイト",
-   "startDate": "2026-12-05",
+   "sourceName": "公式サイト（妖怪夜祭 -月姫ノ村-｜座敷童の人形宿）",
+   "startDate": "2026-11-15",
    "status": "now",
    "ticketDeadline": null,
    "ticketUrl": null,
-   "title": "コースターおじさんのへそくり大捜索！",
-   "venue": "浅草花やしき ローラーコースターコース内「お茶の間」（東京都台東区浅草2-28-1）",
+   "title": "座敷童の人形宿 -私を思い出して-",
+   "venue": "オスカードリーム 2F（大阪府大阪市住之江区新北島1-2-1）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "開催日は12月9日（水）・12日（土）の2日間。各日8回（11:10〜22:00）、各回60分。集合場所からスタッフが会場のシェアハウスへ案内",
+   "description": "15人が実際に暮らすシェアハウスに上がり込み、生活感の残る部屋を覗き見る体験型展示。ベッドや机、並んだ本や日用品といった「誰かのいつもの暮らし」の中に、住人たち自身が『生活』をテーマにつくった作品が紛れ込んでいる。私物と作品の境界線を探りながら15通りの日常の裏側を覗く。",
+   "endDate": "2026-12-12",
+   "eventUrl": "https://peatix.com/event/5271625",
+   "genres": [
+    "展示"
+   ],
+   "id": 350,
+   "imagePageUrl": "https://peatix.com/event/5271625",
+   "imageUrl": "https://cdn.peatix.com/event/5271625/cover-NhvIo7U3NT1jSFAwEaHX08yfg7KvVUah.jpeg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "3,000円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "開催日は12月9日（水）・12日（土）の2日間。各日8回（11:10〜22:00）、各回60分。集合場所からスタッフが会場のシェアハウスへ案内",
+     "endDate": "2026-12-12",
+     "prefecture": "東京都",
+     "startDate": "2026-12-09",
+     "venue": "向丘一丁目遊び場（東京都文京区向丘1-16-25、集合場所）"
+    }
+   ],
+   "sourceName": "Peatix",
+   "startDate": "2026-12-09",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://peatix.com/event/5271625",
+   "title": "シェアハウス型体験展示「まだ、つくってる」",
+   "venue": "向丘一丁目遊び場（東京都文京区向丘1-16-25、集合場所）",
    "venueType": "limited"
   },
   {
@@ -613,6 +647,40 @@
    "ticketUrl": "https://escape.id/algo-org/e-unplanned/",
    "title": "『ゲンカイ・コウカイ・モモタロウ』",
    "venue": "ナゾニカ中野坂上",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "キットはe+での事前購入（コンビニ発券・現地引換）または受付場所4ヶ所での当日購入。受付9:00〜14:00、最終解答受付16:30。想定プレイ時間3〜4時間。主催：大和郡山市観光協会、企画制作：ハレガケ（NAZO×NAZO劇団）・株式会社マッシュ。",
+   "description": "豊臣秀吉の実弟・秀長が城主を務めた郡山城とその城下町を舞台に、謎解きキットを手にゆかりのスポットを巡る歴史リアル謎解きゲーム。秀長が郡山城に入城してからの晩年に焦点を当て、実際に施行した歴史的な制度が謎解きのカギになる仕掛けも。",
+   "endDate": "2026-12-20",
+   "eventUrl": "https://www.nazonoshiro.com/event/koriyama_hidenaga2/",
+   "genres": [
+    "周遊型"
+   ],
+   "id": 366,
+   "imagePageUrl": "https://www.nazonoshiro.com/event/koriyama_hidenaga2/",
+   "imageUrl": "https://rekishirealnazo.com/assets/img/common/ogp.png",
+   "ongoing": false,
+   "prefecture": "奈良県",
+   "priceText": "前売1,200円／当日1,500円（税込）",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "キットはe+での事前購入（コンビニ発券・現地引換）または受付場所4ヶ所での当日購入。受付9:00〜14:00、最終解答受付16:30。想定プレイ時間3〜4時間。主催：大和郡山市観光協会、企画制作：ハレガケ（NAZO×NAZO劇団）・株式会社マッシュ。",
+     "endDate": "2026-12-20",
+     "prefecture": "奈良県",
+     "startDate": "2026-08-01",
+     "venue": "郡山城および城下町エリア（奈良県大和郡山市）"
+    }
+   ],
+   "sourceName": "ハレガケ プレスリリース／イマーシブナビ",
+   "startDate": "2026-08-01",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://eplus.jp/sf/detail/4564370001-P0030001",
+   "title": "歴史リアル謎解きゲーム「謎の城」in郡山城「豊臣秀長 大和大納言と呼ばれた名君」",
+   "venue": "郡山城および城下町エリア（奈良県大和郡山市）",
    "venueType": "limited"
   },
   {
@@ -1594,6 +1662,48 @@
   },
   {
    "category": "onsite",
+   "datesNote": "再演。13:00〜22:30（最終入場20:40）、日時指定予約制。チケットはESCAPE.IDで販売（会場での当日券販売はなし）。",
+   "description": "直径およそ10キロメートルの小惑星の衝突が決まった世界で、人々が迎える「最後の一日」を切り取った10個の箱を巡り、箱の外側から立体音響と生演技を観察する展示型の観劇体験。参加者の姿や声は箱の中に届かず、登場人物に関わることもできない。ただ観察者として、誰かの時間を見届ける。所要約90分。企画：ウズプロダクション、主催：株式会社Sally。",
+   "endDate": "2027-01-13",
+   "eventUrl": "https://monitoring-box.uzu-app.com/",
+   "genres": [
+    "イマーシブ",
+    "展示"
+   ],
+   "id": 368,
+   "imagePageUrl": "https://monitoring-box.uzu-app.com/",
+   "imageUrl": "https://monitoring-box.uzu-app.com/ogp-2027.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "4,000円（税込）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "初演。10:00〜19:00（最終入場17:30）、日時指定予約制。",
+     "endDate": "2026-09-27",
+     "prefecture": "東京都",
+     "startDate": "2026-09-19",
+     "venue": "松坂屋上野店 6階催事場（東京都台東区上野3-29-5）"
+    },
+    {
+     "datesNote": "再演。13:00〜22:30（最終入場20:40）、日時指定予約制。チケットはESCAPE.IDで販売（会場での当日券販売はなし）。",
+     "endDate": "2027-01-13",
+     "prefecture": "東京都",
+     "startDate": "2027-01-04",
+     "venue": "五反田TOCビル 13階Hホール（東京都品川区西五反田7-22-17）"
+    }
+   ],
+   "sourceName": "公式サイト（人間観察BOX｜理想のおしまい）／株式会社Sally プレスリリース",
+   "startDate": "2026-09-19",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "人間観察BOX -理想のおしまい-",
+   "venue": "松坂屋上野店 6階催事場（東京都台東区上野3-29-5）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "心斎橋会場は全日程で会場当日券のみの販売（公式ページ記載）のため、オンラインのチケット販売URLはない。",
    "description": "音と聴覚に訴えるイマーシブ展覧会。来場者は被験者として6つの実験室を巡り、音が感情を書き換える体験をする。",
    "endDate": "2027-01-17",
@@ -2491,6 +2601,82 @@
    "ticketUrl": "https://www.asoview.com/item/ticket/ticket0000057332/",
    "title": "『タイタニック 〜時を越えた残響〜』",
    "venue": "Storydive Theater WAHHHP 新宿西口店（東京都新宿区西新宿1-10-1 ヨドバシ新宿西口駅前ビル10F）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "参加は市内の公共施設・観光施設などに掲示されたポスターの二次元コードから公式LINEを友だち登録して開始（事前予約不要）。所要時間約120分。クリア特典はオリジナルクリア画像。",
+   "description": "映画『ゴジラ-0.0』のロケ地となった舞鶴市を舞台にした周遊型謎解きゲーム。LINE上で出題される謎を手がかりに市内各所を巡り、暗号化されたゴジラの出現地点予測を解読する。現地を訪れることで答えが分かる仕掛けもある。主催：舞鶴市。",
+   "endDate": "2027-02-28",
+   "eventUrl": "https://www.city.maizuru.kyoto.jp/kankou/0000015789.html",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 365,
+   "imagePageUrl": "https://www.city.maizuru.kyoto.jp/kankou/0000015789.html",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "京都府",
+   "priceText": "無料",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "参加は市内の公共施設・観光施設などに掲示されたポスターの二次元コードから公式LINEを友だち登録して開始（事前予約不要）。所要時間約120分。クリア特典はオリジナルクリア画像。",
+     "endDate": "2027-02-28",
+     "prefecture": "京都府",
+     "startDate": "2026-11-21",
+     "venue": "舞鶴市内各所（京都府舞鶴市）"
+    }
+   ],
+   "sourceName": "舞鶴市公式ホームページ／PR TIMES（舞鶴市）",
+   "startDate": "2026-11-21",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "映画『ゴジラ-0.0』公開記念 リアル謎解き周遊ゲーム〜ゴジラの進路、予測不能につき〜",
+   "venue": "舞鶴市内各所（京都府舞鶴市）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "特別編（再演）。チケット先行抽選は2026年12月10日21:00〜12月20日23:59、一般販売は12月26日10:00〜（主催公式Instagram）。",
+   "description": "言葉を一切使わないノンバーバル×イマーシブ舞台。観客自身が空間を移動し、自らの足で物語を進めていく。人ならざる者たちが暮らす村「月姫ノ村」で、年に一度の祭り「妖怪夜祭」が始まろうとしている。実力派ダンサーから能楽師まで、“表現”のプロフェッショナルたちがダンス・音楽・身体表現で紡ぐ舞台体験。主催・企画・制作：キャレスインターナショナル、運営：DEAR FIELD。",
+   "endDate": "2027-02-28",
+   "eventUrl": "https://yokaiyomatsuri.com/",
+   "genres": [
+    "イマーシブ"
+   ],
+   "id": 369,
+   "imagePageUrl": "https://yokaiyomatsuri.com/",
+   "imageUrl": "http://yokaiyomatsuri.com/assets/common/img/share/og.jpg",
+   "ongoing": false,
+   "prefecture": "大阪府",
+   "priceText": null,
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "初演。昼の部（12:30〜／15:00〜）・夜の部（18:00〜／19:45〜）、各回約60分。小学生以上チケット必要、未就学児入場不可。",
+     "endDate": "2026-11-11",
+     "prefecture": "大阪府",
+     "startDate": "2026-10-16",
+     "venue": "オスカードリーム 2F（大阪府大阪市住之江区新北島1-2-1）"
+    },
+    {
+     "datesNote": "特別編（再演）。チケット先行抽選は2026年12月10日21:00〜12月20日23:59、一般販売は12月26日10:00〜（主催公式Instagram）。",
+     "endDate": "2027-02-28",
+     "prefecture": "大阪府",
+     "startDate": "2027-02-27",
+     "venue": "CALESS ENTERTAINMENT LABO（大阪市・JR桜宮駅近く）"
+    }
+   ],
+   "sourceName": "公式サイト（妖怪夜祭 -月姫ノ村-）／主催公式Instagram",
+   "startDate": "2026-10-16",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "妖怪夜祭 -月姫ノ村-",
+   "venue": "オスカードリーム 2F（大阪府大阪市住之江区新北島1-2-1）",
    "venueType": "limited"
   },
   {
@@ -4723,40 +4909,6 @@
   },
   {
    "category": "onsite",
-   "datesNote": "開催日は12月9日（水）・12日（土）の2日間。各日8回（11:10〜22:00）、各回60分。集合場所からスタッフが会場のシェアハウスへ案内",
-   "description": "15人が実際に暮らすシェアハウスに上がり込み、生活感の残る部屋を覗き見る体験型展示。ベッドや机、並んだ本や日用品といった「誰かのいつもの暮らし」の中に、住人たち自身が『生活』をテーマにつくった作品が紛れ込んでいる。私物と作品の境界線を探りながら15通りの日常の裏側を覗く。",
-   "endDate": "2026-12-12",
-   "eventUrl": "https://peatix.com/event/5271625",
-   "genres": [
-    "展示"
-   ],
-   "id": 350,
-   "imagePageUrl": "https://peatix.com/event/5271625",
-   "imageUrl": "https://cdn.peatix.com/event/5271625/cover-NhvIo7U3NT1jSFAwEaHX08yfg7KvVUah.jpeg",
-   "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": "3,000円",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": "開催日は12月9日（水）・12日（土）の2日間。各日8回（11:10〜22:00）、各回60分。集合場所からスタッフが会場のシェアハウスへ案内",
-     "endDate": "2026-12-12",
-     "prefecture": "東京都",
-     "startDate": "2026-12-09",
-     "venue": "向丘一丁目遊び場（東京都文京区向丘1-16-25、集合場所）"
-    }
-   ],
-   "sourceName": "Peatix",
-   "startDate": "2026-12-09",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": "https://peatix.com/event/5271625",
-   "title": "シェアハウス型体験展示「まだ、つくってる」",
-   "venue": "向丘一丁目遊び場（東京都文京区向丘1-16-25、集合場所）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
    "datesNote": "全15日間・火曜・水曜休演（最終日12月29日は開催）",
    "description": "12/11〜12/29の15日間、1日6公演、火・水曜休演（最終日12/29のみ開催）、約80分・各回6名。参加者が刑事となり自首してきた男を取り調べる体験型ミステリー。",
    "endDate": "2026-12-29",
@@ -6159,6 +6311,40 @@
   },
   {
    "category": "onsite",
+   "datesNote": "11:00〜20:00（最終入場は閉場30分前、最終日は18:00まで）。チケットは2026年12月9日11:00より販売開始。",
+   "description": "誰もが経験したことがあるのに名前のない日常の“あるある”に、ユーモアあふれる名前をつける共感型アート展の最新作。テーマは「恋愛」で、「好き耳を立てる」「時差ップル」「手すリア充」など恋愛のあるあるを集めた展示。キューピッドの矢のフォトスポットや巨大なラブレターも。シリーズ累計3.7万人動員。主催：あの現象に名前を展 製作委員会。",
+   "endDate": "2027-02-11",
+   "eventUrl": "https://laughgaki-store.com/pages/anogen-love",
+   "genres": [
+    "展示"
+   ],
+   "id": 362,
+   "imagePageUrl": "https://laughgaki-store.com/pages/anogen-love",
+   "imageUrl": "https://laughgaki-store.com/cdn/shop/t/1/assets/anogen-love-ogp.jpg?v=112954241601368791361792082999",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "平日1,980円／土日・祝日2,200円（税込）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "11:00〜20:00（最終入場は閉場30分前、最終日は18:00まで）。チケットは2026年12月9日11:00より販売開始。",
+     "endDate": "2027-02-11",
+     "prefecture": "東京都",
+     "startDate": "2027-01-09",
+     "venue": "SHIBUYA SACS（東京都渋谷区桜丘町16-12 桜丘フロントビル1F）"
+    }
+   ],
+   "sourceName": "あの現象に名前を展 製作委員会 公式ページ／PR TIMES",
+   "startDate": "2027-01-09",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": "https://laughgaki-store.com/pages/anogen-love",
+   "title": "あの現象に名前を展 〜恋愛編〜",
+   "venue": "SHIBUYA SACS（東京都渋谷区桜丘町16-12 桜丘フロントビル1F）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "料金は公式発表なし。チケットには入場（終日入退場自由）、ゲームブック、ミッションクリア特典のオリジナルトートバッグを含む。",
    "description": "マーダーミステリーの即売と体験を組み合わせた参加型イベント。入場時に付喪神の種族を選び、依頼（ミッション）を解決して投票券を集める。パッケージ作品の購入もでき、18時30分のエンディングは参加者の投票で変わる。",
    "endDate": "2027-01-10",
@@ -7107,6 +7293,40 @@
   },
   {
    "category": "online",
+   "datesNote": "第四境界「ARG Shop」で無料公開中。PCのWebブラウザでのプレイを強く推奨。",
+   "description": "架空の町「羽崎町」を舞台にしたブラウザ型ミステリー・サスペンスARG。検索サイトや町の公式サイト、掲示板、ブログ、公文書などを横断し、断片的な情報と記録の食い違いから、町が葬った真実を明らかにする。本編クリア後には高難度の追加調査も用意。想定プレイ時間は慣れた人で12時間〜。推奨プレイ人数2〜4人（1人でも可）。制作者：ランゲルハンス島に移住したい。",
+   "endDate": null,
+   "eventUrl": "https://shop.daiyonkyokai.net/en/products/26112701",
+   "genres": [
+    "ARG・オンライン"
+   ],
+   "id": 367,
+   "imagePageUrl": "https://shop.daiyonkyokai.net/en/products/26112701",
+   "imageUrl": "http://shop.daiyonkyokai.net/cdn/shop/files/guestarg-261127-renuciation.png?v=1795760924",
+   "ongoing": true,
+   "prefecture": null,
+   "priceText": "無料",
+   "region": "オンライン",
+   "runs": [
+    {
+     "datesNote": "第四境界「ARG Shop」で無料公開中。PCのWebブラウザでのプレイを強く推奨。",
+     "endDate": null,
+     "prefecture": null,
+     "startDate": null,
+     "venue": "オンライン（PCブラウザ）"
+    }
+   ],
+   "sourceName": "第四境界 ARG Shop",
+   "startDate": null,
+   "status": "online",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "Renunciation.exe ~葬られた罪を辿って~",
+   "venue": "オンライン（PCブラウザ）",
+   "venueType": "limited"
+  },
+  {
+   "category": "online",
    "datesNote": "購入はオンラインショップ（STORES）等で、個別購入URLは公式ページ内のボタン経由のためticketUrlは未登録。購入は主催OBAKENのオンラインショップ（STORES）で2026年12月4日販売開始。店頭ではcafeジュジュでも販売",
    "description": "ホラー体験施設オバケン初の体験型ARG。フリマアプリで購入した無名カセットテープの音声を頼りに、WebやSNSで調べ、出品者とやり取りしながら真相を追う。クリア目安約3時間、推奨15歳以上。一部、東京23区内の実在の場所での現地調査が必要。販売期間は2026年12月4日〜2027年11月1日、体験は2027年11月30日まで。",
    "endDate": "2027-11-30",
@@ -7790,6 +8010,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": "チケットは2026年12月13日21:00よりESCAPE.IDで発売。所要約120分。RIDDLER×C-lock-rowのコラボレーション。",
+   "description": "リドラの謎解きスタジオ（池袋）の新作謎解き公演。RIDDLERとC-lock-rowのコラボレーション作品で、キャッチコピーは「――その船は、絶望を運ぶ」。コンテナ船を舞台にした物語が展開する。",
+   "endDate": "2027-04-04",
+   "eventUrl": "https://st.riddler.co.jp/",
+   "genres": [
+    "謎解き",
+    "脱出ゲーム"
+   ],
+   "id": 364,
+   "imagePageUrl": "https://st.riddler.co.jp/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "4,000〜4,300円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "チケットは2026年12月13日21:00よりESCAPE.IDで発売。所要約120分。RIDDLER×C-lock-rowのコラボレーション。",
+     "endDate": "2027-04-04",
+     "prefecture": "東京都",
+     "startDate": "2027-02-06",
+     "venue": "リドラの謎解きスタジオ（池袋）"
+    }
+   ],
+   "sourceName": "RIDDLER公式発表／ナゾヒロバ／THE CASTニュース",
+   "startDate": "2027-02-06",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "CARGO",
+   "venue": "リドラの謎解きスタジオ（池袋）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
    "datesNote": "店内周遊型。所要120〜150分。常時開催（開始日・終了日の公表なし）。NANICA-NAGOYA-（名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
    "description": "NANICA-NAGOYA-の店内周遊型コンテンツ。",
    "endDate": null,
@@ -8429,7 +8684,7 @@
   {
    "category": "onsite",
    "datesNote": null,
-   "description": "完全貸切制のリアル体験脱出ゲーム「NoEscape」の関西初出店。2026年12月21日オープン、全9ルーム・5作品（異変回遊201「禁足倉庫」、分断された実験室からの脱出、不思議の国の女王からの脱出、ぼったくりな高級Barからの脱出、謎の研究施設からの脱出）。制限時間50分（一部20分）、予約開始日は公式サイト・公式Xで案内される。",
+   "description": "完全貸切制のリアル体験脱出ゲーム「NoEscape」の関西初出店。2026年12月21日オープン、全9ルーム・5作品（異変回遊201「禁足倉庫」、分断された実験室からの脱出、不思議の国の女王からの脱出、ぼったくりな高級Barからの脱出、謎の研究施設からの脱出）。制限時間50分（一部20分）。2026年12月9日13:00より公式サイトで予約受付開始。",
    "endDate": null,
    "eventUrl": "https://noescape.co.jp/",
    "genres": [
@@ -8455,7 +8710,7 @@
    "startDate": "2026-12-21",
    "status": "permanent",
    "ticketDeadline": null,
-   "ticketUrl": null,
+   "ticketUrl": "https://noescape.co.jp/osaka/sp/reserve/",
    "title": "NoEscape 大阪店",
    "venue": "NoEscape 大阪店（大阪市浪速区日本橋4丁目6-18）",
    "venueType": "permanent"
@@ -10319,6 +10574,40 @@
   },
   {
    "category": "onsite",
+   "datesNote": "リバイバル公演（ホール型）。制限時間60分、1チーム最大6人、所要時間約100分、一斉スタート。",
+   "description": "SCRAPのリアル脱出ゲーム名古屋店で開催される『マッド博士の異常な遺言状』のリバイバル公演。2026年11月10日に開催決定が発表され、12月10日よりスタート。",
+   "endDate": "2027-01-24",
+   "eventUrl": "https://realdgame.jp/ajito/nagoya/",
+   "genres": [
+    "脱出ゲーム"
+   ],
+   "id": 371,
+   "imagePageUrl": "https://realdgame.jp/ajito/nagoya/",
+   "imageUrl": "https://realdgame.jp/shop/nagoya/common/img/ogp.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "前売3,500円〜",
+   "region": "中部・東海",
+   "runs": [
+    {
+     "datesNote": "リバイバル公演（ホール型）。制限時間60分、1チーム最大6人、所要時間約100分、一斉スタート。",
+     "endDate": "2027-01-24",
+     "prefecture": "愛知県",
+     "startDate": "2026-12-10",
+     "venue": "リアル脱出ゲーム名古屋店"
+    }
+   ],
+   "sourceName": "SCRAP公式（リアル脱出ゲーム名古屋店）",
+   "startDate": "2026-12-10",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "リアル脱出ゲーム『マッド博士の異常な遺言状』",
+   "venue": "リアル脱出ゲーム名古屋店",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
    "datesNote": "一般販売 2026-11-16〜。終了日は公式ページに表記なし。",
    "description": "リアル脱出ゲーム池袋店で2026年12月10日開幕。一般販売は2026年11月16日開始。終了日は公式ページで未表示。",
    "endDate": null,
@@ -11069,6 +11358,47 @@
    "ticketUrl": "https://www.darkescape.jp/services/all_appointment/",
    "title": "悪夢の深淵からの脱出",
    "venue": "ダークエスケープ 横浜店",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "常設コンテンツ（終了日未定）。横浜・名古屋の両店舗で公開中。所要約60分、定員1グループ4名まで。7歳以下は体験不可、12歳以下のみでの入場不可。",
+   "description": "VRヘッドセットを着けて他の参加者と会場内を歩き、1874年4月15日夜のパリで開かれた第1回印象派展の世界を体験するウォークスルー型VR作品。モネやルノワールらの声が登場し、オルセー美術館の学芸員の監修のもと、当時の街並みを3Dで再現している。主催：株式会社CinemaLeap。",
+   "endDate": null,
+   "eventUrl": "https://immersivejourney.jp/",
+   "genres": [
+    "イマーシブ"
+   ],
+   "id": 370,
+   "imagePageUrl": "https://immersivejourney.jp/",
+   "imageUrl": "https://immersivejourney.jp/ogp.jpg",
+   "ongoing": true,
+   "prefecture": "愛知県・神奈川県",
+   "priceText": "3,800円〜",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "常設コンテンツ（終了日未定）。横浜・名古屋の両店舗で公開中。所要約60分、定員1グループ4名まで。7歳以下は体験不可、12歳以下のみでの入場不可。",
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": null,
+     "venue": "イマーシブジャーニー名古屋"
+    },
+    {
+     "datesNote": "常設コンテンツ（終了日未定）。横浜・名古屋の両店舗で公開中。所要約60分、定員1グループ4名まで。7歳以下は体験不可、12歳以下のみでの入場不可。",
+     "endDate": null,
+     "prefecture": "神奈川県",
+     "startDate": null,
+     "venue": "イマーシブジャーニー横浜（アソビル）"
+    }
+   ],
+   "sourceName": "IMMERSIVE JOURNEY 公式サイト／イマーシブナビ",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "印象派画家と過ごす夜",
+   "venue": "イマーシブジャーニー名古屋",
    "venueType": "permanent"
   },
   {
@@ -11912,6 +12242,41 @@
    "title": "妖奇白書 -紅月に咲く宿-",
    "venue": "魔王の日曜日 池袋1号店",
    "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "ローラーコースターの定期点検・運休期間だけ入れるコース内の「お茶の間」で、コースターおじさんが隠し場所を忘れたへそくりを探す参加型宝探しゲーム。2026年6月開催の再開催。",
+   "endDate": "2026-12-09",
+   "eventUrl": "https://www.hanayashiki.net/events/event/ochanoma202612/",
+   "genres": [
+    "謎解き",
+    "その他"
+   ],
+   "id": 355,
+   "imagePageUrl": "https://www.hanayashiki.net/events/event/ochanoma202612/",
+   "imageUrl": "https://www.hanayashiki.net/assets_c/2026/05/65c9067daab44c4a4bd78f39e66813cd0e0a04c5-thumb-1000xauto-3484.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "500円（税込）またはのりもの券5枚（5歳から有料）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": "2026-12-09",
+     "prefecture": "東京都",
+     "startDate": "2026-12-05",
+     "venue": "浅草花やしき ローラーコースターコース内「お茶の間」（東京都台東区浅草2-28-1）"
+    }
+   ],
+   "sourceName": "浅草花やしき公式サイト",
+   "startDate": "2026-12-05",
+   "status": "ended",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "コースターおじさんのへそくり大捜索！",
+   "venue": "浅草花やしき ローラーコースターコース内「お茶の間」（東京都台東区浅草2-28-1）",
+   "venueType": "limited"
   },
   {
    "category": "onsite",
