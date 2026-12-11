@@ -7436,7 +7436,8 @@
    "ticketUrl": "https://bris-corp.com/careers",
    "title": "B.R.I.S.社 第1回採用試験",
    "venue": "オンライン（ブラウザ・B.R.I.S.社 採用サイト）",
-   "venueType": "limited"
+   "venueType": "limited",
+   "webOnly": true
   },
   {
    "category": "online",
@@ -7539,7 +7540,8 @@
    "ticketUrl": "https://shop.nijisanji.jp/TAG_999",
    "title": "PARALLEL CASE: 2434『CASE 02：ソフィア・ヴァレンタインの記録』",
    "venue": "オンライン（PC／スマートフォン・特設ページ）",
-   "venueType": "limited"
+   "venueType": "limited",
+   "webOnly": true
   },
   {
    "category": "online",
@@ -7573,7 +7575,8 @@
    "ticketUrl": null,
    "title": "Renunciation.exe ~葬られた罪を辿って~",
    "venue": "オンライン（PCブラウザ）",
-   "venueType": "limited"
+   "venueType": "limited",
+   "webOnly": true
   },
   {
    "category": "online",
@@ -7628,7 +7631,8 @@
    "ticketUrl": null,
    "title": "埼玉りそな Presents 道徳銀行×謎解き「ことばの銀行」",
    "venue": null,
-   "venueType": "limited"
+   "venueType": "limited",
+   "webOnly": true
   },
   {
    "category": "online",
@@ -7663,7 +7667,8 @@
    "ticketUrl": "https://rohtoanddonkiescape.com/2026/webnazo/",
    "title": "謎にまみれたドン・キホーテからの脱出 WEB版",
    "venue": "オンライン",
-   "venueType": "limited"
+   "venueType": "limited",
+   "webOnly": true
   },
   {
    "category": "online",
@@ -7732,7 +7737,8 @@
    "ticketUrl": null,
    "title": "名探偵コナン ふたりの名探偵 SHERLOCK PROJECT",
    "venue": "オンライン（ブラウザ）",
-   "venueType": "limited"
+   "venueType": "limited",
+   "webOnly": true
   },
   {
    "category": "onsite",
