@@ -71,6 +71,18 @@
   .chips{display:flex;gap:6px;flex-wrap:wrap}
   .chip{border:1px solid var(--line);background:var(--chip);border-radius:999px;padding:4px 11px;font-size:12px;cursor:pointer}
   .chip.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  /* 場所・日付・ジャンルのコンパクトバー（ESCAPE.ID式、2026-12-12） */
+  .fbar{display:flex;gap:6px;flex-wrap:wrap;align-items:flex-start;margin:0 0 4px}
+  .fwrap{position:relative}
+  .fbtn{padding:6px 11px;border:1px solid var(--line);background:var(--card);border-radius:999px;cursor:pointer;font-size:12.5px;font-family:inherit;white-space:nowrap;color:var(--ink)}
+  .fbtn.on{border-color:var(--accent);color:var(--accent);font-weight:700}
+  .fbtn.freset{color:var(--red);border-color:var(--red)}
+  .fpop{position:absolute;top:calc(100% + 6px);left:0;z-index:50;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;box-shadow:0 10px 24px rgba(43,38,32,.16);min-width:230px;max-width:86vw}
+  .fwrap.g .fpop{left:auto;right:0}
+  .fpop .chips{max-width:330px}
+  .fdate-row{display:flex;gap:8px;align-items:center;margin-top:10px}
+  .fdate-row input[type=date]{padding:6px 8px;border:1px solid var(--line);border-radius:8px;font-size:13px;font-family:inherit}
+  .fclear1{padding:6px 10px;border:1px solid var(--line);background:var(--card);border-radius:8px;cursor:pointer;font-size:12.5px;font-family:inherit}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
   .card img{width:100%;height:160px;object-fit:cover;background:var(--accent-soft);display:block}
@@ -182,14 +194,13 @@
     <nav class="tabs" id="tabs"></nav>
     <div class="toolbar">
       <input type="search" id="q" placeholder="タイトル・会場・地域で検索">
-      <button id="filterBtn" type="button">絞り込み（ジャンル・地域）</button>
     </div>
-    <section class="filters" id="filters">
-      <h3>ジャンル</h3>
-      <div class="chips" id="genreChips"></div>
-      <h3>地域</h3>
-      <div class="chips" id="regionChips"></div>
-    </section>
+    <div class="fbar" id="fbar">
+      <span class="fwrap"><button class="fbtn" id="fPlaceBtn" type="button">場所 ▽</button><div class="fpop" id="fPlacePop" style="display:none"><div class="chips" id="regionChips"></div></div></span>
+      <span class="fwrap"><button class="fbtn" id="fDateBtn" type="button">日付 ▽</button><div class="fpop" id="fDatePop" style="display:none"><div class="chips" id="dateQuick"></div><div class="fdate-row"><input type="date" id="dateInput"><button type="button" class="fclear1" id="dateClear">指定なし</button></div></div></span>
+      <span class="fwrap g"><button class="fbtn" id="fGenreBtn" type="button">ジャンル ▽</button><div class="fpop" id="fGenrePop" style="display:none"><div class="chips" id="genreChips"></div></div></span>
+      <button class="fbtn freset" id="fReset" type="button" style="display:none">解除</button>
+    </div>
   </div>
   </div>
   <main>
@@ -228,7 +239,7 @@ const TABS = [
 ];
 const SGROUPS = ["すべて","マダミス","謎解き・脱出","イマーシブ","展示"];
 let DATA = [], CARDS = [], GENERATED = "";
-let tab = "now", genreSel = new Set(), regionSel = new Set(), query = "";
+let tab = "now", genreSel = new Set(), regionSel = new Set(), query = "", dateSel = "";
 let sGroup = "すべて", sRegionSel = new Set(), sQuery = "";
 
 function sealSVG(px){
@@ -282,6 +293,17 @@ function renderTabs(){
   ).join("");
   document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.dataset.tab; renderEvents(); });
 }
+function addDays(ds, n){ const t = new Date(ds+"T00:00:00Z"); t.setUTCDate(t.getUTCDate()+n); return t.toISOString().slice(0,10); }
+function quickDates(){
+  const dow = new Date(TODAY+"T00:00:00Z").getUTCDay();
+  const sat = addDays(TODAY, (6 - dow + 7) % 7), sun = addDays(TODAY, (7 - dow) % 7);
+  return [
+    {d: TODAY, label: "今日 "+md(TODAY)},
+    {d: addDays(TODAY, 1), label: "明日 "+md(addDays(TODAY, 1))},
+    {d: sat, label: "今週末（土）"+md(sat)},
+    {d: sun, label: "今週末（日）"+md(sun)},
+  ];
+}
 function renderChips(){
   const gc = document.getElementById("genreChips");
   gc.innerHTML = GENRES.map(g => `<span class="chip ${genreSel.has(g)?"active":""}" data-g="${g}">${g}</span>`).join("");
@@ -290,12 +312,33 @@ function renderChips(){
   const rc = document.getElementById("regionChips");
   rc.innerHTML = regions.map(r => `<span class="chip ${regionSel.has(r)?"active":""}" data-r="${esc(r)}">${esc(r)}</span>`).join("");
   rc.querySelectorAll(".chip").forEach(c => c.onclick = () => { regionSel.has(c.dataset.r) ? regionSel.delete(c.dataset.r) : regionSel.add(c.dataset.r); renderEvents(); });
+  const dq = document.getElementById("dateQuick");
+  dq.innerHTML = quickDates().map(o => `<span class="chip ${dateSel===o.d?"active":""}" data-d="${o.d}">${o.label}</span>`).join("");
+  dq.querySelectorAll(".chip").forEach(c => c.onclick = () => { dateSel = c.dataset.d; document.getElementById("dateInput").value = dateSel; closePops(); renderEvents(); });
+  const di = document.getElementById("dateInput");
+  if (di.value !== dateSel) di.value = dateSel;
+  const pb = document.getElementById("fPlaceBtn"), db = document.getElementById("fDateBtn"), gb = document.getElementById("fGenreBtn");
+  pb.textContent = "場所" + (regionSel.size ? "："+[...regionSel][0]+(regionSel.size>1?" ほか":"") : "") + " ▽";
+  pb.classList.toggle("on", regionSel.size > 0);
+  db.textContent = "日付" + (dateSel ? "："+md(dateSel) : "") + " ▽";
+  db.classList.toggle("on", !!dateSel);
+  gb.textContent = "ジャンル" + (genreSel.size ? "："+[...genreSel][0]+(genreSel.size>1?" ほか":"") : "") + " ▽";
+  gb.classList.toggle("on", genreSel.size > 0);
+  document.getElementById("fReset").style.display = (regionSel.size || genreSel.size || dateSel) ? "" : "none";
+}
+function onDate(e, d){
+  const runs = (e.runs && e.runs.length) ? e.runs : [e];
+  return runs.some(r => {
+    const s = r.startDate || e.startDate || "", en = r.endDate || e.endDate || "";
+    return (!s || s <= d) && (!en || en >= d);
+  });
 }
 function matches(e){
   if (e.venueType === "permanent") return false;
   if (tabOf(e) !== tab) return false;
   if (genreSel.size && !e.genres.some(g => genreSel.has(g))) return false;
   if (regionSel.size && !regionSel.has(e.region)) return false;
+  if (dateSel && !onDate(e, dateSel)) return false;
   if (query){
     const hay = [e.title, e.venue, e.prefecture, e.region, (e.genres||[]).join(" ")].join(" ");
     if (!hay.includes(query)) return false;
@@ -336,11 +379,25 @@ function renderEvents(){
   document.getElementById("empty").style.display = list.length ? "none" : "block";
 }
 document.getElementById("q").addEventListener("input", ev => { query = ev.target.value.trim(); renderEvents(); });
-document.getElementById("filterBtn").onclick = () => document.getElementById("filters").classList.toggle("open");
+const POPS = [["fPlaceBtn","fPlacePop"],["fDateBtn","fDatePop"],["fGenreBtn","fGenrePop"]];
+function closePops(){ POPS.forEach(([,p]) => { document.getElementById(p).style.display = "none"; }); }
+POPS.forEach(([b,p]) => {
+  document.getElementById(b).onclick = ev => {
+    ev.stopPropagation();
+    const el = document.getElementById(p), was = el.style.display !== "none";
+    closePops();
+    el.style.display = was ? "none" : "";
+  };
+  document.getElementById(p).addEventListener("click", ev => ev.stopPropagation());
+});
+document.addEventListener("click", () => closePops());
+document.getElementById("dateInput").addEventListener("change", ev => { dateSel = ev.target.value || ""; closePops(); renderEvents(); });
+document.getElementById("dateClear").onclick = () => { dateSel = ""; document.getElementById("dateInput").value = ""; closePops(); renderEvents(); };
+document.getElementById("fReset").onclick = () => { genreSel.clear(); regionSel.clear(); dateSel = ""; document.getElementById("dateInput").value = ""; closePops(); renderEvents(); };
 function openEvent(id){
   const e = DATA.find(x => x.id === id);
   if (!e) return;
-  tab = tabOf(e); genreSel.clear(); regionSel.clear(); query = ""; document.getElementById("q").value = "";
+  tab = tabOf(e); genreSel.clear(); regionSel.clear(); dateSel = ""; document.getElementById("dateInput").value = ""; query = ""; document.getElementById("q").value = "";
   showView("events"); renderEvents();
   const el = document.querySelector(`[data-eid="${id}"]`);
   if (el){
