@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11",
- "count": 352,
+ "generatedAt": "2026-12-12T22:36:06+09:00",
+ "count": 382,
  "events": [
   {
    "category": "onsite",
@@ -119,6 +119,40 @@
    "ticketUrl": "https://escape.id/odoru/",
    "title": "JR東日本脱出ゲーム『踊る山手大捜査線』",
    "venue": "山手線沿線",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "チケットは提携劇場THEATRE E9 KYOTO（アーツシード京都）のチケットページで取り扱い。前売 一般3,000円／学生1,500円",
+   "description": "THEATRE E9 KYOTOの2026年度提携公演として上演される、REFUGIAによる演劇公演。",
+   "endDate": "2026-12-13",
+   "eventUrl": "https://askyoto.or.jp/e9/ticket/202612",
+   "genres": [
+    "イマーシブ"
+   ],
+   "id": 48,
+   "imagePageUrl": "https://askyoto.or.jp/e9/ticket/202612",
+   "imageUrl": "https://askyoto.or.jp/wp-content/themes/askyoto.or.jp_ver.2/asset/img/ogp.jpg",
+   "ongoing": false,
+   "prefecture": "京都府",
+   "priceText": "前売 一般3,000円・学生1,500円、当日 一般3,500円・学生2,000円",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "チケットは提携劇場THEATRE E9 KYOTO（アーツシード京都）のチケットページで取り扱い。前売 一般3,000円／学生1,500円",
+     "endDate": "2026-12-13",
+     "prefecture": "京都府",
+     "startDate": "2026-12-12",
+     "venue": "THEATRE E9 KYOTO"
+    }
+   ],
+   "sourceName": "THEATRE E9 KYOTO 2026年度プログラム",
+   "startDate": "2026-12-12",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://askyoto.or.jp/e9/ticket/202612",
+   "title": "REFUGIA “キリヌキ魂”",
+   "venue": "THEATRE E9 KYOTO",
    "venueType": "limited"
   },
   {
@@ -251,6 +285,41 @@
    "ticketUrl": null,
    "title": "琵琶湖疏水周遊型謎解きゲーム「成瀬は謎めく道をいく」",
    "venue": "琵琶湖疏水沿線（大津・山科・蹴上）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。Xの紹介投稿では12月20日・ベルサール飯田橋ファーストとされていたが、公式特設ページの記載（12月12日・13日／東京国際フォーラム）を正とした",
+   "description": "東京こころフェス2026の体験型謎解きアトラクション。参加者自身が物語の主人公となり、会場を巡りながら3つの「感情の扉」を開く全4章の周遊型謎解き（制限時間60分）。「自分の気持ちがわからなくなる」心のモヤモヤの原因や無理をしてしまう背景に、心理学の視点から触れられる。謎解き制作は「なぞのデザイナー」、監修は精神科医・ゆうきゆう（ゆうメンタルクリニック）。主催はこころフェス実行委員会",
+   "endDate": "2026-12-13",
+   "eventUrl": "https://556fes.com/challenge",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 335,
+   "imagePageUrl": "https://556fes.com/challenge",
+   "imageUrl": "https://556fes.com/wp-content/uploads/cropped-%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3.png",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "謎解き券2,000円（税込・フェス入場券付き）。フェス入場券のみは500円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。Xの紹介投稿では12月20日・ベルサール飯田橋ファーストとされていたが、公式特設ページの記載（12月12日・13日／東京国際フォーラム）を正とした",
+     "endDate": "2026-12-13",
+     "prefecture": "東京都",
+     "startDate": "2026-12-12",
+     "venue": "東京国際フォーラム"
+    }
+   ],
+   "sourceName": "東京こころフェス2026公式サイト（556fes.com）",
+   "startDate": "2026-12-12",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://556fes.com/tokyo2026",
+   "title": "『閉ざされた心からの脱出』",
+   "venue": "東京国際フォーラム",
    "venueType": "limited"
   },
   {
@@ -1098,6 +1167,40 @@
   },
   {
    "category": "onsite",
+   "datesNote": "営業時間10:00〜19:00（最終日は17:00まで）。東京メトロ「外苑前駅」から徒歩2分。",
+   "description": "NOTHING NEW『口にできないチョコレート展』のスピンオフ。架空のチョコレートブランド「Champ Chime Chocolate」のマスコットキャラクター「チャンプくん」をテーマにしたコラボカフェ。コラボメニュー：もりもり！チャンプチャイムチョコレートミルク（ICE／HOT）1,500円、飲んでびっくり！チャンプカカオスペシャル1,300円、チャンプくんのお腹みたいなカフェラテ1,200円、チャンプくんのわくわくマカロンセット1,500円。注文特典にオリジナルコースター。世界観の仕掛けとして、メニューの材料表記には「？？？」の材料や「？？？味」が混ざっている。",
+   "endDate": "2026-12-27",
+   "eventUrl": null,
+   "genres": [
+    "その他"
+   ],
+   "id": 385,
+   "imagePageUrl": null,
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "コラボメニュー1,200円〜1,500円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "営業時間10:00〜19:00（最終日は17:00まで）。東京メトロ「外苑前駅」から徒歩2分。",
+     "endDate": "2026-12-27",
+     "prefecture": "東京都",
+     "startDate": "2026-12-12",
+     "venue": "cafe MARCO（東京都港区北青山2-12-7 1F）"
+    }
+   ],
+   "sourceName": "公式X @ChampChime",
+   "startDate": "2026-12-12",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "Champ Chime Chocolate コラボカフェ",
+   "venue": "cafe MARCO（東京都港区北青山2-12-7 1F）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "参加対象は中学生以下。オンラインでのチケット販売はなく、現地で入館券を購入する形式。",
    "description": "「赤れんがユキグニファンタジー」の一環として開催される体験型ゲーム。庁舎内に隠されたヒントを探し、謎を解きながら消えたプレゼントを見つけ出す。",
    "endDate": "2026-12-28",
@@ -1556,6 +1659,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": null,
+   "description": "恋愛をテーマにした性格診断を会場を歩きながら体験する展示会。30個以上の設問に本音で答えると、魔王様が12種類の「恋の罪」と心に巣くう「恋の悪魔」を言い渡す。東京・池袋PARCOでは約15,000人を動員した。",
+   "endDate": "2027-01-11",
+   "eventUrl": "https://devilslovetypequiz.com",
+   "genres": [
+    "展示",
+    "その他"
+   ],
+   "id": 108,
+   "imagePageUrl": "https://devilslovetypequiz.com",
+   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/d2dc5175-dd20-42da-abcc-53c6ed457689",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "通常3,000円／ペア5,500円（2人）／学割500円（税込）",
+   "region": "中部・東海",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": "2027-01-11",
+     "prefecture": "愛知県",
+     "startDate": "2026-12-12",
+     "venue": "PARCO GALLERY（名古屋PARCO 西館6F）"
+    }
+   ],
+   "sourceName": "悪魔の恋愛診断展公式サイト",
+   "startDate": "2026-12-12",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://ticketdive.com/event/devilslovetypequiz_nagoya",
+   "title": "悪魔の恋愛診断展",
+   "venue": "PARCO GALLERY（名古屋PARCO 西館6F）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "チケットはローチケ・TBSチケット・アソビュー等複数プレイガイドで販売され、個別の販売URLは未確認のためticketUrlは未登録",
    "description": "代々木公園の約1.8kmのコースに17の光のゾーンが広がる体験型イルミネーション。ヨーロッパの冬の森をモチーフに、光と音が織りなす幻想的な夜の森を歩いて巡る。",
    "endDate": "2027-01-11",
@@ -1672,6 +1810,40 @@
    "ticketUrl": null,
    "title": "チームラボ 福岡城跡 光ノ祭 2026-2027",
    "venue": "舞鶴公園 福岡城跡（福岡市中央区城内）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "開催日は土日祝＋12/28・29、1/2・3など指定日のみ。最終受付18:30。",
+   "description": "目覚めると白い壁の迷宮に閉じ込められていた、という設定で謎や暗号を解いてループからの脱出を目指す。初心者向けヒントあり。運営はナゾトキアドベンチャー。60〜90分、制限時間なし、1人〜可、15歳以上推奨。",
+   "endDate": "2027-01-11",
+   "eventUrl": "https://nazoad.com/event/loop_maze/",
+   "genres": [
+    "脱出ゲーム"
+   ],
+   "id": 389,
+   "imagePageUrl": "https://nazoad.com/event/loop_maze/",
+   "imageUrl": "https://nazoad.com/wp-content/uploads/2026/11/lm_banner_2026_OGP_1110.jpg",
+   "ongoing": false,
+   "prefecture": "新潟県",
+   "priceText": "一般2,000円／学割1,500円（前売）",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": "開催日は土日祝＋12/28・29、1/2・3など指定日のみ。最終受付18:30。",
+     "endDate": "2027-01-11",
+     "prefecture": "新潟県",
+     "startDate": "2026-12-12",
+     "venue": "ナゾトキエンタメスペース・ワンダーラボ（新潟県新潟市中央区春日町5-1、新潟駅より徒歩7分）"
+    }
+   ],
+   "sourceName": "ナゾヒロバ／ナゾアド公式",
+   "startDate": "2026-12-12",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": "https://escape.id/hirameki_party2025-org/e-loopmaze/",
+   "title": "突破型ナゾトキアトラクション「ループメイズ」",
+   "venue": "ナゾトキエンタメスペース・ワンダーラボ（新潟県新潟市中央区春日町5-1、新潟駅より徒歩7分）",
    "venueType": "limited"
   },
   {
@@ -3723,6 +3895,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": "謎解き冊子は三島・沼津・富士・静岡・掛川・浜松・御殿場の各駅のパンフレットラックで配布。LINEを用いて周遊する。予約不要。",
+   "description": "JR東海のLINE公式アカウント開設1周年を記念した周遊型謎解き。静岡県東部地区を周遊しながら、地元高校生が考案した謎解きを楽しめる。所要5時間〜。",
+   "endDate": "2027-05-31",
+   "eventUrl": null,
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 416,
+   "imagePageUrl": null,
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "静岡県",
+   "priceText": "無料",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": "謎解き冊子は三島・沼津・富士・静岡・掛川・浜松・御殿場の各駅のパンフレットラックで配布。LINEを用いて周遊する。予約不要。",
+     "endDate": "2027-05-31",
+     "prefecture": "静岡県",
+     "startDate": "2026-12-01",
+     "venue": "三島駅・沼津駅・富士駅・御殿場駅・裾野駅・修善寺駅の各駅及びその周辺（静岡県）"
+    }
+   ],
+   "sourceName": "ナゾヒロバ／JR東海／ふらいと12選（2026-12-12）",
+   "startDate": "2026-12-01",
+   "status": "now",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "解決!!しずおか謎めぐり",
+   "venue": "三島駅・沼津駅・富士駅・御殿場駅・裾野駅・修善寺駅の各駅及びその周辺（静岡県）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "期間内の指定日のみ開催（カレンダー制）。キット引換・購入方法は特設サイト案内のためticketUrlは未登録",
    "description": "特設サイトの開催日カレンダーあり。月・火・水曜等は開催なしの日あり。",
    "endDate": "2027-06-27",
@@ -5069,144 +5276,6 @@
   },
   {
    "category": "onsite",
-   "datesNote": "チケットは提携劇場THEATRE E9 KYOTO（アーツシード京都）のチケットページで取り扱い。前売 一般3,000円／学生1,500円",
-   "description": "THEATRE E9 KYOTOの2026年度提携公演として上演される、REFUGIAによる演劇公演。",
-   "endDate": "2026-12-13",
-   "eventUrl": "https://askyoto.or.jp/e9/ticket/202612",
-   "genres": [
-    "イマーシブ"
-   ],
-   "id": 48,
-   "imagePageUrl": "https://askyoto.or.jp/e9/ticket/202612",
-   "imageUrl": "https://askyoto.or.jp/wp-content/themes/askyoto.or.jp_ver.2/asset/img/ogp.jpg",
-   "ongoing": false,
-   "prefecture": "京都府",
-   "priceText": "前売 一般3,000円・学生1,500円、当日 一般3,500円・学生2,000円",
-   "region": "関西",
-   "runs": [
-    {
-     "datesNote": "チケットは提携劇場THEATRE E9 KYOTO（アーツシード京都）のチケットページで取り扱い。前売 一般3,000円／学生1,500円",
-     "endDate": "2026-12-13",
-     "prefecture": "京都府",
-     "startDate": "2026-12-12",
-     "venue": "THEATRE E9 KYOTO"
-    }
-   ],
-   "sourceName": "THEATRE E9 KYOTO 2026年度プログラム",
-   "startDate": "2026-12-12",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": "https://askyoto.or.jp/e9/ticket/202612",
-   "title": "REFUGIA “キリヌキ魂”",
-   "venue": "THEATRE E9 KYOTO",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": null,
-   "description": "恋愛をテーマにした性格診断を会場を歩きながら体験する展示会。30個以上の設問に本音で答えると、魔王様が12種類の「恋の罪」と心に巣くう「恋の悪魔」を言い渡す。東京・池袋PARCOでは約15,000人を動員した。",
-   "endDate": "2027-01-11",
-   "eventUrl": "https://devilslovetypequiz.com",
-   "genres": [
-    "展示",
-    "その他"
-   ],
-   "id": 108,
-   "imagePageUrl": "https://devilslovetypequiz.com",
-   "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/d2dc5175-dd20-42da-abcc-53c6ed457689",
-   "ongoing": false,
-   "prefecture": "愛知県",
-   "priceText": "通常3,000円／ペア5,500円（2人）／学割500円（税込）",
-   "region": "中部・東海",
-   "runs": [
-    {
-     "datesNote": null,
-     "endDate": "2027-01-11",
-     "prefecture": "愛知県",
-     "startDate": "2026-12-12",
-     "venue": "PARCO GALLERY（名古屋PARCO 西館6F）"
-    }
-   ],
-   "sourceName": "悪魔の恋愛診断展公式サイト",
-   "startDate": "2026-12-12",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": "https://ticketdive.com/event/devilslovetypequiz_nagoya",
-   "title": "悪魔の恋愛診断展",
-   "venue": "PARCO GALLERY（名古屋PARCO 西館6F）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。Xの紹介投稿では12月20日・ベルサール飯田橋ファーストとされていたが、公式特設ページの記載（12月12日・13日／東京国際フォーラム）を正とした",
-   "description": "東京こころフェス2026の体験型謎解きアトラクション。参加者自身が物語の主人公となり、会場を巡りながら3つの「感情の扉」を開く全4章の周遊型謎解き（制限時間60分）。「自分の気持ちがわからなくなる」心のモヤモヤの原因や無理をしてしまう背景に、心理学の視点から触れられる。謎解き制作は「なぞのデザイナー」、監修は精神科医・ゆうきゆう（ゆうメンタルクリニック）。主催はこころフェス実行委員会",
-   "endDate": "2026-12-13",
-   "eventUrl": "https://556fes.com/challenge",
-   "genres": [
-    "謎解き",
-    "周遊型"
-   ],
-   "id": 335,
-   "imagePageUrl": "https://556fes.com/challenge",
-   "imageUrl": "https://556fes.com/wp-content/uploads/cropped-%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3.png",
-   "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": "謎解き券2,000円（税込・フェス入場券付き）。フェス入場券のみは500円",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。Xの紹介投稿では12月20日・ベルサール飯田橋ファーストとされていたが、公式特設ページの記載（12月12日・13日／東京国際フォーラム）を正とした",
-     "endDate": "2026-12-13",
-     "prefecture": "東京都",
-     "startDate": "2026-12-12",
-     "venue": "東京国際フォーラム"
-    }
-   ],
-   "sourceName": "東京こころフェス2026公式サイト（556fes.com）",
-   "startDate": "2026-12-12",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": "https://556fes.com/tokyo2026",
-   "title": "『閉ざされた心からの脱出』",
-   "venue": "東京国際フォーラム",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "営業時間10:00〜19:00（最終日は17:00まで）。東京メトロ「外苑前駅」から徒歩2分。",
-   "description": "NOTHING NEW『口にできないチョコレート展』のスピンオフ。架空のチョコレートブランド「Champ Chime Chocolate」のマスコットキャラクター「チャンプくん」をテーマにしたコラボカフェ。コラボメニュー：もりもり！チャンプチャイムチョコレートミルク（ICE／HOT）1,500円、飲んでびっくり！チャンプカカオスペシャル1,300円、チャンプくんのお腹みたいなカフェラテ1,200円、チャンプくんのわくわくマカロンセット1,500円。注文特典にオリジナルコースター。世界観の仕掛けとして、メニューの材料表記には「？？？」の材料や「？？？味」が混ざっている。",
-   "endDate": "2026-12-27",
-   "eventUrl": null,
-   "genres": [
-    "その他"
-   ],
-   "id": 385,
-   "imagePageUrl": null,
-   "imageUrl": null,
-   "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": "コラボメニュー1,200円〜1,500円",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": "営業時間10:00〜19:00（最終日は17:00まで）。東京メトロ「外苑前駅」から徒歩2分。",
-     "endDate": "2026-12-27",
-     "prefecture": "東京都",
-     "startDate": "2026-12-12",
-     "venue": "cafe MARCO（東京都港区北青山2-12-7 1F）"
-    }
-   ],
-   "sourceName": "公式X @ChampChime",
-   "startDate": "2026-12-12",
-   "status": "upcoming",
-   "ticketDeadline": null,
-   "ticketUrl": null,
-   "title": "Champ Chime Chocolate コラボカフェ",
-   "venue": "cafe MARCO（東京都港区北青山2-12-7 1F）",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
    "datesNote": null,
    "description": "スミソニアン国立アジア美術館が所蔵する葛飾北斎の肉筆画（屏風・掛軸）を高精細デジタルで再現する展覧会。主催はNTT東日本。開館時間11:00〜18:00（入館は17:30まで）。休館日は月曜日（祝日・振替休日の場合は翌日）、年末年始（12月28日〜1月4日）、ビル保守点検日（2月14日）。来場予約（チケット販売）は来場希望日の7日前午前11時より開始。",
    "endDate": "2027-03-28",
@@ -5628,6 +5697,74 @@
   },
   {
    "category": "onsite",
+   "datesNote": "営業時間17:00〜19:00（最終入場18:30）、約30分、1組最大4名、7歳以上。チケット販売は12/15 18:00〜予定。",
+   "description": "世界最大級のお化け屋敷「戦慄迷宮」にVRゴーグルを装着して入る、ゴーグル装着型心霊ツアー。現実の病院空間にMR技術で亡霊が重なって現れる。製作：ABAL、主催：富士急行。",
+   "endDate": "2027-01-31",
+   "eventUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
+   "genres": [
+    "ホラー"
+   ],
+   "id": 391,
+   "imagePageUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
+   "imageUrl": "http://www.fujiq.jp/igflrr000000003t-img/ogimage.png",
+   "ongoing": false,
+   "prefecture": "山梨県",
+   "priceText": "2,000円（税込）",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": "営業時間17:00〜19:00（最終入場18:30）、約30分、1組最大4名、7歳以上。チケット販売は12/15 18:00〜予定。",
+     "endDate": "2027-01-31",
+     "prefecture": "山梨県",
+     "startDate": "2026-12-18",
+     "venue": "富士急ハイランド「戦慄迷宮」（山梨県富士吉田市新倉5-6-1）"
+    }
+   ],
+   "sourceName": "ABAL（PR TIMES 2026-12-11）／ふらいと",
+   "startDate": "2026-12-18",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
+   "title": "『MR戦慄迷宮』",
+   "venue": "富士急ハイランド「戦慄迷宮」（山梨県富士吉田市新倉5-6-1）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "期間限定。当日窓口購入制。",
+   "description": "異世界に連れていかれる「くらやみ列車」を舞台にしたサウンドホラー。乗ったら最後、乗客は亡霊に乗り移られ殺されてしまう。",
+   "endDate": "2027-01-17",
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "ホラー"
+   ],
+   "id": 405,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,200円（1〜4名、約25分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "期間限定。当日窓口購入制。",
+     "endDate": "2027-01-17",
+     "prefecture": "東京都",
+     "startDate": "2026-12-18",
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": "2026-12-18",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "くらやみ列車",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": null,
    "description": "KAGENAZO×JR東日本びゅうツーリズム＆セールスの貸切列車イマーシブミステリーツアー。2026-12-19一日限り開催。上野10:10発、横川着後、碓氷峠鉄道文化むらを舞台に捜索する。推奨年齢15歳以上。予約はJR東日本びゅうツーリズム＆セールスの予約ページから。",
    "endDate": "2026-12-19",
@@ -5817,6 +5954,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": "本編キットは彦根市観光案内所（JR彦根駅 西口すぐ、〒522-0007 滋賀県彦根市古沢町40番7号 JR彦根駅構内）で販売。営業時間10:00〜17:00（12月〜2月は10:00〜16:00）。体験版（無料謎解き冊子）あり。推奨年齢は小学4年生以上。",
+   "description": "グルメ雑誌の記者となり、彦根に眠る「幻のグルメ」を探して城下町をめぐる謎解きの旅。彦根駅から彦根城周辺を歩いて巡りながら謎を解く。所要3〜4時間程度。主催：株式会社いろあわせ。",
+   "endDate": "2027-03-31",
+   "eventUrl": "https://p-con.iroawase.jp/hikonenazo/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 415,
+   "imagePageUrl": "https://p-con.iroawase.jp/hikonenazo/",
+   "imageUrl": "https://p-con.iroawase.jp/hikonenazo/assets/images/4094-1188-984f9.png",
+   "ongoing": false,
+   "prefecture": "滋賀県",
+   "priceText": "体験版 無料／本編 2,500円（税込）",
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "本編キットは彦根市観光案内所（JR彦根駅 西口すぐ、〒522-0007 滋賀県彦根市古沢町40番7号 JR彦根駅構内）で販売。営業時間10:00〜17:00（12月〜2月は10:00〜16:00）。体験版（無料謎解き冊子）あり。推奨年齢は小学4年生以上。",
+     "endDate": "2027-03-31",
+     "prefecture": "滋賀県",
+     "startDate": "2026-12-19",
+     "venue": "滋賀県彦根市内（彦根駅〜彦根城周辺）"
+    }
+   ],
+   "sourceName": "いろあわせ公式／ふらいと12選（2026-12-12）",
+   "startDate": "2026-12-19",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "彦根まちあるき謎解き「幻のグルメとおいしいヒミツ」",
+   "venue": "滋賀県彦根市内（彦根駅〜彦根城周辺）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "開催時間11:00〜21:00（最終入場20:45）。4人1組のチーム制（1人参加も可、その場の参加者とチームを組む）",
    "description": "「平成恋愛展」「あの職員室」を手がけた博展のIntangible Studioによる体験型イベント。仲間が次々と不在になりワンオペになったサンタからSOSが届き、来場者は助っ人「SANTA Crew」として原宿の配送スタジオ「SANTA BASE」で、手紙の読み取り・おもちゃのピック・梱包・そりへの積み込みといったクリスマス直前の出荷準備に追われる。出荷数に応じてサンタクロースランクが認定され、参加者全員にお礼の「サンタエナドリ」が配られる。",
    "endDate": "2026-12-24",
@@ -5847,6 +6019,41 @@
    "ticketUrl": "https://d.pass-store.jp/products/ticket-santasos-2026-12-20",
    "title": "『SANTA SOS』",
    "venue": "WAG GALLERY & PROJECT SPACE（東京都渋谷区神宮前4-26-28 JUNK YARD 3F）※会場名「SANTA BASE」",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "チケットの最終購入可能期限は公演3日前の20時。購入後キャンセル不可。8名に満たない場合は公演3日前の20時頃に中止連絡。16歳以上。会場の詳細住所は購入後に案内。",
+   "description": "実際の3階建ての一軒家を使って行われる推理と謎解き。参加者はわずか8名、全員がストーリーの登場人物の一人となり、脱出ゲームを行っている最中に実際の事件現場に遭遇する。マーダーミステリーのように配役され、本格的な脱出ゲームに参加し、推理小説のように犯人を推理する、約4時間の体験。主催：NEXPERI。",
+   "endDate": "2027-01-24",
+   "eventUrl": "https://nexperi.com/",
+   "genres": [
+    "謎解き",
+    "マーダーミステリー"
+   ],
+   "id": 393,
+   "imagePageUrl": "https://nexperi.com/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "大阪府",
+   "priceText": null,
+   "region": "関西",
+   "runs": [
+    {
+     "datesNote": "チケットの最終購入可能期限は公演3日前の20時。購入後キャンセル不可。8名に満たない場合は公演3日前の20時頃に中止連絡。16歳以上。会場の詳細住所は購入後に案内。",
+     "endDate": "2027-01-24",
+     "prefecture": "大阪府",
+     "startDate": "2026-12-20",
+     "venue": "大阪・大国町（大阪市浪速区敷津東3-11-10、詳細は購入後に案内）"
+    }
+   ],
+   "sourceName": "NEXPERI公式／ESCAPE.ID（ユーザー提供URL）",
+   "startDate": "2026-12-20",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": "https://escape.id/nexperi-org/e-event-a/",
+   "title": "NEXPERI『事実は小説より奇なり』",
+   "venue": "大阪・大国町（大阪市浪速区敷津東3-11-10、詳細は購入後に案内）",
    "venueType": "limited"
   },
   {
@@ -6001,7 +6208,7 @@
    "imageUrl": "https://immersive-navi.com/uploads/og/immersive-shinkigeki-cool-japan-park-osaka-tt-2026-12.jpg",
    "ongoing": false,
    "prefecture": "大阪府",
-   "priceText": null,
+   "priceText": "前売・当日共4,500円",
    "region": "関西",
    "runs": [
     {
@@ -6832,6 +7039,75 @@
   },
   {
    "category": "onsite",
+   "datesNote": "前売券は公演日時に関わらず2027年1月18日（月）23:59まで販売。チケット購入後のキャンセル不可。Wキャストあり（富士岡青／横松龍、町田恵理子／牧石春奈）。開場は各公演の開始15分前。",
+   "description": "体験型コンテンツクリエイター とんとん脚本によるイマーシブ演劇。未練や後悔の糸で生者と死者を繋ぐ不思議なBar「Regret」で、十年前の誘拐・殺人事件の被害者・加害者家族が集う「厚井夏彦」の告別式が執り行われる。幽霊となった夏彦が現れ、参列者と共に事件の本当の動機の謎を紐解いていく切ないイマーシブ・ミステリー。所要時間70〜80分、限定20席、全8公演。脚本：とんとん、演出：祝井ゆん、製作：株式会社Dressers。",
+   "endDate": "2027-01-24",
+   "eventUrl": "https://ticket.dressers.group/summerfuneral/",
+   "genres": [
+    "イマーシブ",
+    "謎解き"
+   ],
+   "id": 387,
+   "imagePageUrl": "https://ticket.dressers.group/summerfuneral/",
+   "imageUrl": "https://ticket.dressers.group/wp-content/uploads/2026/12/夏の告別式R-723x1024.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "前売6,300円／当日6,800円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "前売券は公演日時に関わらず2027年1月18日（月）23:59まで販売。チケット購入後のキャンセル不可。Wキャストあり（富士岡青／横松龍、町田恵理子／牧石春奈）。開場は各公演の開始15分前。",
+     "endDate": "2027-01-24",
+     "prefecture": "東京都",
+     "startDate": "2027-01-19",
+     "venue": "MONSTER THEATER ROPPONGI（東京都港区六本木5-9-22 第2千陽ビル4階）"
+    }
+   ],
+   "sourceName": "Dressers Ticket",
+   "startDate": "2027-01-19",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": "https://ticket.dressers.group/summerfuneral/",
+   "title": "イマーシブ演劇『夏の告別式』",
+   "venue": "MONSTER THEATER ROPPONGI（東京都港区六本木5-9-22 第2千陽ビル4階）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "ミッドランドスクエア シネマ×中京大学中村ゼミの産学連携企画。所要1時間30分〜。公式ページのURLは未確認のため未登録。",
+   "description": "映画館を舞台にした謎解きゲーム。ミッドランドスクエアシネマ2 スクリーン14で開催。",
+   "endDate": "2027-01-24",
+   "eventUrl": null,
+   "genres": [
+    "謎解き"
+   ],
+   "id": 392,
+   "imagePageUrl": null,
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "3,200円",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": "ミッドランドスクエア シネマ×中京大学中村ゼミの産学連携企画。所要1時間30分〜。公式ページのURLは未確認のため未登録。",
+     "endDate": "2027-01-24",
+     "prefecture": "愛知県",
+     "startDate": "2027-01-22",
+     "venue": "ミッドランドスクエアシネマ2 スクリーン14（名古屋市中村区名駅4-7-1）"
+    }
+   ],
+   "sourceName": "ナゾヒロバ／みんかぶ（適時開示 2026-12-11）／ふらいと",
+   "startDate": "2027-01-22",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "ミッドランドスクエアシネマ×中京大学中村ゼミ「謎解きゲーム ジャックされた映画祭」",
+   "venue": "ミッドランドスクエアシネマ2 スクリーン14（名古屋市中村区名駅4-7-1）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
    "datesNote": "開催は2027年1月23日・30日の2日間のみ。申込締切は各開催日の3日前23:59",
    "description": "閉館後の竹島水族館で開催される謎解きイベント。開催は2027年1月23日（土）・30日（土）の2日間のみ（17:30～19:30）。申込締切は各開催日の3日前23:59。",
    "endDate": "2027-01-30",
@@ -7050,6 +7326,41 @@
    "ticketUrl": null,
    "title": "『異界からの着信』",
    "venue": "新宿エリア（HUB BRITISH PUB 新宿ほか）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "少年探偵SCRAP団（FC）先行 2026-12-12 12:00〜12-18 23:59、一般販売 2026-12-19 00:00〜。制限時間35分（所要約60分）、1チーム2〜6人、推奨12歳以上。色の判別を要する謎あり。",
+   "description": "色を失った真っ白なモノクロの部屋に閉じ込められ、色を集めながら脱出を目指す。すべての謎を解くとマジック（奇跡）が待つ、リアル脱出ゲーム×マジックの融合作。メインディレクターはマジシャン高橋ヒロキ氏。",
+   "endDate": null,
+   "eventUrl": "https://mysterycircus.jp/s/irononaiheya/",
+   "genres": [
+    "脱出ゲーム",
+    "謎解き"
+   ],
+   "id": 388,
+   "imagePageUrl": "https://mysterycircus.jp/s/irononaiheya/",
+   "imageUrl": "https://mysterycircus.jp/s/irononaiheya/img/og.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "前売 一般 平日3,500円／土日祝・ハイシーズン3,800円、グループ（2〜6人貸切）1人あたり平日3,200円／土日祝3,500円、当日 一般 平日3,800円／土日祝4,100円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "少年探偵SCRAP団（FC）先行 2026-12-12 12:00〜12-18 23:59、一般販売 2026-12-19 00:00〜。制限時間35分（所要約60分）、1チーム2〜6人、推奨12歳以上。色の判別を要する謎あり。",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2027-02-05",
+     "venue": "東京ミステリーサーカス 4F（東京都新宿区歌舞伎町1-27-5 APMビル）"
+    }
+   ],
+   "sourceName": "SCRAP（@Press 2026-12-11）／ふらいとまとめ",
+   "startDate": "2027-02-05",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "リアル脱出ゲーム×マジック『色のない部屋からの脱出』",
+   "venue": "東京ミステリーサーカス 4F（東京都新宿区歌舞伎町1-27-5 APMビル）",
    "venueType": "limited"
   },
   {
@@ -7340,6 +7651,40 @@
    "ticketUrl": null,
    "title": "『ユメウツシ ―記憶の箱と、消えた君―』",
    "venue": "山形県北村山郡大石田町（集合：KOE no KURA、宿泊：アトリエ×ゲストハウス KURUTO）",
+   "venueType": "limited"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "チケット情報は公開待ち（2026-12-11時点）。新作スタジアム型公演『AnotherVision Jarner』は3/21（日）19:30〜。",
+   "description": "東京大学謎解き制作団体AnotherVisionによる大型謎解きイベント。完全新作公演・過去作品の再演に加え、当日その場で遊べるコンテンツも多数。協力：ESCAPE.ID。",
+   "endDate": "2027-03-21",
+   "eventUrl": "https://journey.anothervision.info/",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 390,
+   "imagePageUrl": "https://journey.anothervision.info/",
+   "imageUrl": null,
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": null,
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "チケット情報は公開待ち（2026-12-11時点）。新作スタジアム型公演『AnotherVision Jarner』は3/21（日）19:30〜。",
+     "endDate": "2027-03-21",
+     "prefecture": "東京都",
+     "startDate": "2027-03-19",
+     "venue": "ベルサール新宿グランド コンファレンスセンター（住友不動産新宿グランドタワー5F）"
+    }
+   ],
+   "sourceName": "AnotherVision公式／ふらいとリポスト",
+   "startDate": "2027-03-19",
+   "status": "upcoming",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "AnotherVision『JOURNEY』",
+   "venue": "ベルサール新宿グランド コンファレンスセンター（住友不動産新宿グランドタワー5F）",
    "venueType": "limited"
   },
   {
@@ -8967,6 +9312,348 @@
   {
    "category": "onsite",
    "datesNote": null,
+   "description": "「人間界から隠された魔法世界」をテーマにした魔法世界体験型謎解き施設。2025年12月23日オープン。平日11:00〜21:00／土日祝10:00〜21:00、水曜定休。店内周遊型の謎解きコンテンツに加え、屋外の3部作シリーズや2Fの新エリア「ドラキュラ城」がある。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 394,
+   "imagePageUrl": "https://nanica-nagoya.jp/",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": null,
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2025-12-23",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE 4F）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式／PR TIMES（2025-12-22）",
+   "startDate": "2025-12-23",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA-",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE 4F）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "店内周遊型の謎解き。魔法を使ったイカサマが噂される悪徳カジノ『DOUBT』の不正を暴く。イカサマの道具を調べ、謎を解き、手がかりを集めた先にはディーラーとの一発勝負が待つ。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/doubt.html",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 398,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/doubt.html",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "2,900円〜／1人",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2025-12-23",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式",
+   "startDate": "2025-12-23",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- DOUBT",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "全3部作の壮大な謎解き、第1章。屋外・予約不要。",
+   "description": "全3部作の壮大な謎解き、第1章。幻の魔法鉄道祭、その幕開けをめぐる物語。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 402,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": null,
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": "全3部作の壮大な謎解き、第1章。屋外・予約不要。",
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2025-12-23",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式",
+   "startDate": "2025-12-23",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- HARVEST",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "店内周遊型の謎解き。あるカフェで発生した毒殺事件。依頼人の無実を信じて調査に乗り出し、聞き込みやアリバイ整理、魔法道具を使った現場検証で証拠品を見つけ、最後は法廷での直接対決へ。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/judge.html",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 399,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/judge.html",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "2,700円〜／1人",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2025-12-23",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式",
+   "startDate": "2025-12-23",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- JUDGE",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "店内周遊型の謎解き。必ず当たるという予言で恐れられる魔女と実際に対話し、「電話」を駆使しながら町の住人に危険を知らせ、魔女に隠された本当の想いに近づいていく。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/oracle.html",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 397,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/oracle.html",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "2,700円〜／1人",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2025-12-23",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式",
+   "startDate": "2025-12-23",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- ORACLE",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "店内周遊型の謎解き。目の前に広がるのはどこかがおかしい、見知らぬ商店街。五感を使って手がかりを探し、帰還を目指す。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/portal.html",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 396,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/portal.html",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "2,700円〜／1人",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2025-12-23",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式",
+   "startDate": "2025-12-23",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- PORTAL",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "全3部作の壮大な謎解き、第2章。専用1日乗車券付き。",
+   "description": "全3部作の壮大な謎解き、第2章。華やかな祭りの裏で、思いもよらない事件が動きはじめる。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/",
+   "genres": [
+    "謎解き",
+    "周遊型"
+   ],
+   "id": 403,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "3,500円／1人",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": "全3部作の壮大な謎解き、第2章。専用1日乗車券付き。",
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2027-02-05",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式",
+   "startDate": "2027-02-05",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- RELEASE",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "店内周遊型の謎解き。描いたものが実体化する魔法がかけられた絵画を読み解く体験。並ぶ絵画にはどこか抜け落ちたものがあり、散りばめられた手がかりを辿って幻の作品へと辿り着く。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/reveal.html",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 400,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/reveal.html",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "2,200円〜／1人",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2025-12-23",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式",
+   "startDate": "2025-12-23",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- REVEAL",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "店内周遊型の謎解き。物語がつながっているため順番にプレイするシリーズ。1通の手紙から事件の真相を解き明かし、想いをとどける。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/stasis-resolution.html",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 401,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/stasis-resolution.html",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "2,400円〜／1人",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2025-12-23",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式",
+   "startDate": "2025-12-23",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- STASIS",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "ドラキュラ城エリアは2F、チケット受付は4F。水曜定休。当日券は前売に残りがある場合のみ（前売＋200円）。キャンセル・日程変更不可。",
+   "description": "「人間界から隠された魔法世界」の新エリア。重厚な装飾や古びた調度品に囲まれた古城を舞台に、物語や謎の解き方が異なる4つの完全新作（MIST・LUMINOUS・MIRAGE・CRYPT）に挑戦できる。MIST：記憶を失った声の主を探す見学ツアー／LUMINOUS：宝物庫の呪いの腕輪／MIRAGE：招待客が行方不明になる晩餐会／CRYPT：ドラキュラ復活のツアー。",
+   "endDate": null,
+   "eventUrl": "https://nanica-nagoya.jp/event/",
+   "genres": [
+    "謎解き"
+   ],
+   "id": 395,
+   "imagePageUrl": "https://nanica-nagoya.jp/event/",
+   "imageUrl": "https://nanica-nagoya.jp/img/sns.jpg",
+   "ongoing": false,
+   "prefecture": "愛知県",
+   "priceText": "2,200〜3,200円（作品・平日／休日で変動）",
+   "region": "中部",
+   "runs": [
+    {
+     "datesNote": "ドラキュラ城エリアは2F、チケット受付は4F。水曜定休。当日券は前売に残りがある場合のみ（前売＋200円）。キャンセル・日程変更不可。",
+     "endDate": null,
+     "prefecture": "愛知県",
+     "startDate": "2026-12-03",
+     "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）"
+    }
+   ],
+   "sourceName": "NANICA-NAGOYA-公式／ファッションプレス／THE CAST",
+   "startDate": "2026-12-03",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "NANICA-NAGOYA- ドラキュラ城",
+   "venue": "NANICA-NAGOYA-（愛知県名古屋市中区栄3-32-6 BECOME SAKAE）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
    "description": "完全貸切制のリアル体験脱出ゲーム「NoEscape」の関西初出店。2026年12月21日オープン、全9ルーム・5作品（異変回遊201「禁足倉庫」、分断された実験室からの脱出、不思議の国の女王からの脱出、ぼったくりな高級Barからの脱出、謎の研究施設からの脱出）。制限時間50分（一部20分）。2026年12月9日13:00より公式サイトで予約受付開始。",
    "endDate": null,
    "eventUrl": "https://noescape.co.jp/",
@@ -9671,6 +10358,41 @@
   },
   {
    "category": "onsite",
+   "datesNote": null,
+   "description": "放課後の教室。私たちは「やってはいけない」占いをしてしまった。不思議な現象。襲い来る恐怖。制限時間内に占いの謎を解き教室から脱出することができるか。リアル謎解きゲーム。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "謎解き",
+    "脱出ゲーム"
+   ],
+   "id": 414,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,700円（1〜5名、約25分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "エンジェルさま",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
    "datesNote": "住所：大阪府大阪市淀川区西中島4-8-26 タイビル3階。",
    "description": "ロストプロダクトが運営する大阪のマーダーミステリー専門店。西中島南方駅から徒歩3分。",
    "endDate": null,
@@ -9847,6 +10569,109 @@
    "ticketUrl": "https://escape.id/queens-waltz-org/e-kuroike",
    "title": "クインズワルツ物語展示『黒井家告別写真展』",
    "venue": "大塚",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "「いらっしゃいませ こんな雨の中、よくお越しいただきました。本日はどうぞごゆっくり私の特別な料理をご堪能ください」。今回のディナーを完成させるには、皆様のご協力が必要です。サウンドホラー。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "ホラー"
+   ],
+   "id": 410,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,200円（1〜6名、約15分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "くらやみレストラン",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "営業時間10:00〜23:00（最終受付22:00）。予約なしで入場可、入り口でチケットを購入。タイトーステーションアプリの登録と誓約書の記入でスムーズに入場可。",
+   "description": "タイトーステーション新宿南口ゲームワールド店B2のホラーアトラクションエリア。サウンドホラー、ホラー脱出・探索ゲーム、リアル謎解きゲームなど10のアトラクションが常時稼働する常設施設。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "ホラー"
+   ],
+   "id": 404,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": null,
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "営業時間10:00〜23:00（最終受付22:00）。予約なしで入場可、入り口でチケットを購入。タイトーステーションアプリの登録と誓約書の記入でスムーズに入場可。",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "くらやみ遊園地 新宿南口ゲームワールド店",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "“こっくりさん”という、呪われたアプリの噂があった。その噂を確かめるという内容で、廃校に忍び込みアプリを起動する様子の配信をしている動画がSNS上に出回っていた。リアル謎解きゲーム。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "謎解き",
+    "脱出ゲーム"
+   ],
+   "id": 413,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,700円（1〜5名、約25分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "こっくりさん",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
    "venueType": "permanent"
   },
   {
@@ -11788,6 +12613,111 @@
   },
   {
    "category": "onsite",
+   "datesNote": null,
+   "description": "『ある病院の話を聞くと呪われる』。呪われると丑の刻に、夢の中で病院に閉じ込められて殺される。制限時間内に病院から抜け出すには数々の謎や試練を乗り越えないといけない。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "ホラー",
+    "脱出ゲーム"
+   ],
+   "id": 407,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,700円（1〜5名、約20分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "丑の刻地下病院 怨",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "うちの旧校舎のトイレには幽霊が出るらしい。噂に興味を持ったアナタは学校に忍び込み、トイレに隠された数々の謎を解き『旧校舎の花子さん』の真実を見つけよう。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "ホラー",
+    "謎解き"
+   ],
+   "id": 408,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,200円（1〜4名、約15分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "旧校舎の花子さん",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "見習い探偵のアナタの元に老夫婦が現れた。「数十年前に失踪した娘の花子を探してください」。ホラー探索ゲーム。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "ホラー",
+    "謎解き"
+   ],
+   "id": 409,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "2,000円（1〜6名、約25分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "旧校舎の花子さん カイ",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
    "datesNote": "終了日未定。ゲーム90分（前説・後説含め所要約120分）、2〜6名。貸切プラン23,000円定額（最大6名、2026-10-27開始）。ダークエスケープ 新宿歌舞伎町店（東京都新宿区歌舞伎町2-46-8 新宿日章ビル9階）",
    "description": "ダークエスケープ新宿歌舞伎町店のファンタジー冒険劇。イマーシブ型の脱出ゲーム。",
    "endDate": null,
@@ -11936,6 +12866,41 @@
    "ticketUrl": null,
    "title": "刺客",
    "venue": "ゼオクシー（XEOXY）3F",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "2026年12月18日公演開始。当日窓口購入制。",
+   "description": "あるホテルの使われていない部屋に置かれた「触れてはいけないロッカー」を動かしてしまったことから始まるホラー密室ゲーム。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "ホラー",
+    "脱出ゲーム"
+   ],
+   "id": 406,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,500円（1〜4名、約15分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "2026年12月18日公演開始。当日窓口購入制。",
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": "2026-12-18",
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": "2026-12-18",
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "四桁ロッカー",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
    "venueType": "permanent"
   },
   {
@@ -12626,6 +13591,76 @@
    "ticketUrl": "https://imgame.jp/stores/themes/231/",
    "title": "妖奇白書 -紅月に咲く宿-",
    "venue": "魔王の日曜日 池袋1号店",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "理科準備室にある骨格標本は満月の夜、深夜0時になると動き出し、その動く標本を見た人は呪いにかかってしまうという。深夜0時まではあと20分。無事に脱出することができるか。リアル謎解きゲーム。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "謎解き",
+    "脱出ゲーム"
+   ],
+   "id": 411,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,700円（1〜5名、約25分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "理科室に棲みつくあのコ",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+   "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": null,
+   "description": "わたしの通う中学校には、「理科室に悪魔がでる」という噂があった。噂を確かめるため理科室に隠しカメラを仕掛けると、奥にある「開かずの間」に出入りする理科の先生が映っていた。リアル謎解きゲーム。",
+   "endDate": null,
+   "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "genres": [
+    "謎解き",
+    "脱出ゲーム"
+   ],
+   "id": 412,
+   "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+   "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "1,700円（1〜5名、約25分）",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": null,
+     "endDate": null,
+     "prefecture": "東京都",
+     "startDate": null,
+     "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+    }
+   ],
+   "sourceName": "タイトー公式",
+   "startDate": null,
+   "status": "permanent",
+   "ticketDeadline": null,
+   "ticketUrl": null,
+   "title": "理科室の黒魔術",
+   "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
    "venueType": "permanent"
   },
   {
