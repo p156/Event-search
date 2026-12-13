@@ -60,7 +60,7 @@ function md(s){ if(!s) return ""; const p = s.split("-"); return (+p[1])+"/"+(+p
 function areaLabel(e){
 if (e.category === "online") return "オンライン";
 const p = e.prefecture || e.region || "";
-return p.replace(/県$/,"").replace(/府$/,"").replace(/都$/,"") || "全国";
+return p.split("・").map(s => s.replace(/(県|府|都)$/,"")).join("・") || "全国";
 }
 function autoLabel(e){
 const until = e.startDate? diffDays(e.startDate, TODAY): null;
