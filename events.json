@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:36:06+09:00",
+ "generatedAt": "2026-12-13T22:54:58+09:00",
  "count": 382,
  "events": [
   {
@@ -35,40 +35,6 @@
    "ticketUrl": null,
    "title": "南九州3県お宝発掘の旅！！！謎解きアドベンチャー！！！",
    "venue": "熊本県・宮崎県・鹿児島県の対象スポット",
-   "venueType": "limited"
-  },
-  {
-   "category": "onsite",
-   "datesNote": "開催日は12月9日（水）・12日（土）の2日間。各日8回（11:10〜22:00）、各回60分。集合場所からスタッフが会場のシェアハウスへ案内",
-   "description": "15人が実際に暮らすシェアハウスに上がり込み、生活感の残る部屋を覗き見る体験型展示。ベッドや机、並んだ本や日用品といった「誰かのいつもの暮らし」の中に、住人たち自身が『生活』をテーマにつくった作品が紛れ込んでいる。私物と作品の境界線を探りながら15通りの日常の裏側を覗く。",
-   "endDate": "2026-12-12",
-   "eventUrl": "https://peatix.com/event/5271625",
-   "genres": [
-    "展示"
-   ],
-   "id": 350,
-   "imagePageUrl": "https://peatix.com/event/5271625",
-   "imageUrl": "https://cdn.peatix.com/event/5271625/cover-NhvIo7U3NT1jSFAwEaHX08yfg7KvVUah.jpeg",
-   "ongoing": false,
-   "prefecture": "東京都",
-   "priceText": "3,000円",
-   "region": "関東",
-   "runs": [
-    {
-     "datesNote": "開催日は12月9日（水）・12日（土）の2日間。各日8回（11:10〜22:00）、各回60分。集合場所からスタッフが会場のシェアハウスへ案内",
-     "endDate": "2026-12-12",
-     "prefecture": "東京都",
-     "startDate": "2026-12-09",
-     "venue": "向丘一丁目遊び場（東京都文京区向丘1-16-25、集合場所）"
-    }
-   ],
-   "sourceName": "Peatix",
-   "startDate": "2026-12-09",
-   "status": "now",
-   "ticketDeadline": null,
-   "ticketUrl": "https://peatix.com/event/5271625",
-   "title": "シェアハウス型体験展示「まだ、つくってる」",
-   "venue": "向丘一丁目遊び場（東京都文京区向丘1-16-25、集合場所）",
    "venueType": "limited"
   },
   {
@@ -8666,7 +8632,7 @@
    "startDate": "2027-02-06",
    "status": "permanent",
    "ticketDeadline": null,
-   "ticketUrl": null,
+   "ticketUrl": "https://escape.id/riddler-org/e-cargo/",
    "title": "CARGO",
    "venue": "リドラの謎解きスタジオ（池袋）",
    "venueType": "permanent"
@@ -13662,6 +13628,40 @@
    "title": "理科室の黒魔術",
    "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
    "venueType": "permanent"
+  },
+  {
+   "category": "onsite",
+   "datesNote": "開催日は12月9日（水）・12日（土）の2日間。各日8回（11:10〜22:00）、各回60分。集合場所からスタッフが会場のシェアハウスへ案内",
+   "description": "15人が実際に暮らすシェアハウスに上がり込み、生活感の残る部屋を覗き見る体験型展示。ベッドや机、並んだ本や日用品といった「誰かのいつもの暮らし」の中に、住人たち自身が『生活』をテーマにつくった作品が紛れ込んでいる。私物と作品の境界線を探りながら15通りの日常の裏側を覗く。",
+   "endDate": "2026-12-12",
+   "eventUrl": "https://peatix.com/event/5271625",
+   "genres": [
+    "展示"
+   ],
+   "id": 350,
+   "imagePageUrl": "https://peatix.com/event/5271625",
+   "imageUrl": "https://cdn.peatix.com/event/5271625/cover-NhvIo7U3NT1jSFAwEaHX08yfg7KvVUah.jpeg",
+   "ongoing": false,
+   "prefecture": "東京都",
+   "priceText": "3,000円",
+   "region": "関東",
+   "runs": [
+    {
+     "datesNote": "開催日は12月9日（水）・12日（土）の2日間。各日8回（11:10〜22:00）、各回60分。集合場所からスタッフが会場のシェアハウスへ案内",
+     "endDate": "2026-12-12",
+     "prefecture": "東京都",
+     "startDate": "2026-12-09",
+     "venue": "向丘一丁目遊び場（東京都文京区向丘1-16-25、集合場所）"
+    }
+   ],
+   "sourceName": "Peatix",
+   "startDate": "2026-12-09",
+   "status": "ended",
+   "ticketDeadline": null,
+   "ticketUrl": "https://peatix.com/event/5271625",
+   "title": "シェアハウス型体験展示「まだ、つくってる」",
+   "venue": "向丘一丁目遊び場（東京都文京区向丘1-16-25、集合場所）",
+   "venueType": "limited"
   },
   {
    "category": "onsite",
