@@ -98,6 +98,12 @@
   .price{font-size:13px}
   .genres{display:flex;gap:5px;flex-wrap:wrap}
   .genre{font-size:11px;background:var(--chip);border-radius:4px;padding:2px 7px}
+  .otags{display:flex;gap:5px;flex-wrap:wrap}
+  .otag{font-size:11px;font-weight:700;border-radius:4px;padding:2px 7px;color:#fff}
+  .otag.free{background:#2e7d32}
+  .otag.paid{background:#b26a00}
+  .otag.nazo{background:#1565c0}
+  .otag.arg{background:#6a1b9a}
   .exp{align-self:flex-start;font-size:11.5px;font-weight:700;border:1.5px solid var(--red);color:var(--red);border-radius:4px;padding:2px 8px;background:#fff}
   .exp.far{border-color:var(--muted);color:var(--muted)}
   .links{display:flex;gap:8px;margin-top:auto;padding-top:6px}
@@ -377,6 +383,17 @@ function expBadge(e){
   if (d <= 14) return `<span class="exp">賞味期限：${md(e.endDate)}（あと${d}日）</span>`;
   return `<span class="exp far">賞味期限：${md(e.endDate)}</span>`;
 }
+function onlineTags(e){
+  if (e.category !== "online") return "";
+  const tags = [];
+  const p = e.priceText || "";
+  if (p.startsWith("無料")) tags.push(`<span class="otag free">無料</span>`);
+  else if (p.includes("円")) tags.push(`<span class="otag paid">有料</span>`);
+  const g = e.genres || [];
+  if (g.includes("謎解き")) tags.push(`<span class="otag nazo">謎解き</span>`);
+  if (g.includes("ARG・オンライン")) tags.push(`<span class="otag arg">ARG</span>`);
+  return tags.length ? `<div class="otags">${tags.join("")}</div>` : "";
+}
 function card(e){
   const img = `<div class="visual"><span class="vph">${esc((e.genres||[])[0]||"イベント")}</span>${e.imageUrl ? `<img src="${esc(e.imageUrl)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</div>`;
   const runs = (e.runs||[]).length > 1
@@ -385,6 +402,7 @@ function card(e){
     ? `<details><summary>詳細</summary>${e.description?`<p>${esc(e.description)}</p>`:""}${e.datesNote?`<p>${esc(e.datesNote)}</p>`:""}${runs}</details>` : "";
   return `<article class="card" data-eid="${e.id}">${img}<div class="body">
     <h2>${esc(e.title)}</h2>
+    ${onlineTags(e)}
     ${expBadge(e)}
     <div class="meta">${esc(e.venue||"")}<br>${period(e)}${e.prefecture?` ・ ${esc(e.prefecture)}`:""}</div>
     ${e.priceText?`<div class="price">${esc(e.priceText)}</div>`:""}
