@@ -248,6 +248,15 @@
       <input type="search" id="oq" placeholder="タイトル・ジャンルで検索">
     </div>
   </div>
+  <div class="bar-in">
+    <div class="chips" id="oTagChips" style="margin-top:6px">
+      <span class="chip" data-ot="free">無料</span>
+      <span class="chip" data-ot="paid">有料</span>
+      <span class="chip" data-ot="nazo">謎解き</span>
+      <span class="chip" data-ot="arg">ARG</span>
+      <span class="chip" id="oTagReset" style="display:none">解除</span>
+    </div>
+  </div>
   </div>
   <main>
     <h3 class="sec">ブラウザで遊べる（オンラインのみ）</h3>
@@ -442,6 +451,7 @@ function openEvent(id){
   if (!e) return;
   if (e.category === "online"){
     oQuery = ""; document.getElementById("oq").value = "";
+    oTagsClear();
     showView("online"); renderOnline();
   } else {
     tab = tabOf(e); genreSel.clear(); regionSel.clear(); dateSel = ""; document.getElementById("dateInput").value = ""; query = ""; document.getElementById("q").value = "";
@@ -456,9 +466,20 @@ function openEvent(id){
 }
 
 /* ===== online ===== */
+let oTags = new Set();
+function priceTag(e){ const p = e.priceText || ""; if (p.startsWith("無料")) return "free"; if (p.includes("円")) return "paid"; return null; }
+function typeTags(e){ const t = []; const g = e.genres || []; if (g.includes("謎解き")) t.push("nazo"); if (g.includes("ARG・オンライン")) t.push("arg"); return t; }
+function oTagHit(e){
+  const ps = [...oTags].filter(t => t === "free" || t === "paid");
+  if (ps.length && !ps.includes(priceTag(e))) return false;
+  const ts = [...oTags].filter(t => t === "nazo" || t === "arg");
+  if (ts.length && !typeTags(e).some(t => ts.includes(t))) return false;
+  return true;
+}
+function oTagsClear(){ oTags.clear(); document.querySelectorAll("#oTagChips .chip[data-ot]").forEach(x => x.classList.remove("active")); document.getElementById("oTagReset").style.display = "none"; }
 function renderOnline(){
   const all = DATA.filter(e => e.category === "online");
-  const hit = e => !oQuery || (e.title + " " + (e.genres||[]).join(" ") + " " + (e.description||"")).includes(oQuery);
+  const hit = e => oTagHit(e) && (!oQuery || (e.title + " " + (e.genres||[]).join(" ") + " " + (e.description||"")).includes(oQuery));
   const sortEnd = (a,b) => (a.endDate||"9999").localeCompare(b.endDate||"9999");
   const web = all.filter(e => e.webOnly).filter(hit).sort(sortEnd);
   const join = all.filter(e => !e.webOnly).filter(hit).sort(sortEnd);
@@ -468,6 +489,19 @@ function renderOnline(){
   document.getElementById("oemptyJoin").style.display = join.length ? "none" : "block";
 }
 document.getElementById("oq").addEventListener("input", ev => { oQuery = ev.target.value.trim(); renderOnline(); });
+document.querySelectorAll("#oTagChips .chip[data-ot]").forEach(c => c.onclick = () => {
+  const t = c.dataset.ot;
+  if (oTags.has(t)) oTags.delete(t);
+  else {
+    if (t === "free") oTags.delete("paid");
+    if (t === "paid") oTags.delete("free");
+    oTags.add(t);
+  }
+  document.querySelectorAll("#oTagChips .chip[data-ot]").forEach(x => x.classList.toggle("active", oTags.has(x.dataset.ot)));
+  document.getElementById("oTagReset").style.display = oTags.size ? "" : "none";
+  renderOnline();
+});
+document.getElementById("oTagReset").onclick = () => { oTagsClear(); renderOnline(); };
 
 /* ===== stores ===== */
 function stripParens(s){
