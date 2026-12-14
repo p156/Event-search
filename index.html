@@ -265,6 +265,10 @@
     <h3 class="sec">参加型・キット</h3>
     <div class="grid" id="ogridJoin"></div>
     <p class="empty" id="oemptyJoin" style="display:none">条件に合う作品がありません。</p>
+    <div id="oSecEnd" style="display:none">
+    <h3 class="sec">終了済み</h3>
+    <div class="grid" id="ogridEnd"></div>
+    </div>
   </main>
   <p class="pagefoot">掲載情報の間違いのご指摘・新しいイベントの情報提供は <a href="https://forms.gle/Za8mmpZ2gGCZLDsM7" target="_blank" rel="noopener">こちらのフォーム</a> からお願いします。</p>
 </section>
@@ -481,12 +485,16 @@ function renderOnline(){
   const all = DATA.filter(e => e.category === "online");
   const hit = e => oTagHit(e) && (!oQuery || (e.title + " " + (e.genres||[]).join(" ") + " " + (e.description||"")).includes(oQuery));
   const sortEnd = (a,b) => (a.endDate||"9999").localeCompare(b.endDate||"9999");
-  const web = all.filter(e => e.webOnly).filter(hit).sort(sortEnd);
-  const join = all.filter(e => !e.webOnly).filter(hit).sort(sortEnd);
+  const isEnd = e => e.endDate && e.endDate < TODAY;
+  const web = all.filter(e => e.webOnly && !isEnd(e)).filter(hit).sort(sortEnd);
+  const join = all.filter(e => !e.webOnly && !isEnd(e)).filter(hit).sort(sortEnd);
+  const end = all.filter(isEnd).filter(hit).sort(sortEnd);
   document.getElementById("ogridWeb").innerHTML = web.map(card).join("");
   document.getElementById("oemptyWeb").style.display = web.length ? "none" : "block";
   document.getElementById("ogridJoin").innerHTML = join.map(card).join("");
   document.getElementById("oemptyJoin").style.display = join.length ? "none" : "block";
+  document.getElementById("ogridEnd").innerHTML = end.map(card).join("");
+  document.getElementById("oSecEnd").style.display = end.length ? "" : "none";
 }
 document.getElementById("oq").addEventListener("input", ev => { oQuery = ev.target.value.trim(); renderOnline(); });
 document.querySelectorAll("#oTagChips .chip[data-ot]").forEach(c => c.onclick = () => {
