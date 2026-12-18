@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T23:52:43+09:00",
-  "count": 468,
+  "generatedAt": "2026-12-18T20:12:06+09:00",
+  "count": 476,
   "events": [
     {
       "category": "onsite",
@@ -249,6 +249,48 @@
       "ticketUrl": "https://eticket.tokyo-dome.co.jp/collections/quizknock-layton",
       "title": "レイトン教授と秘密の招待状",
       "venue": "東京ドームシティ",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "名古屋公演は2026年12月18日（金）〜20日（日）の3日間。公演時間は説明・解説込みで約120分。1チーム最大4名（チケット3枚以下の購入では他の参加者と同チームになる場合あり、4枚同時購入で自グループのみのチームになる）。公式サイトは見当たらず、情報とチケット販売はESCAPE.IDの公演ページに集約されている",
+      "description": "謎制作「ひらまつ」によるプレミアムホール型の謎解き公演。致死性のウイルスが流行する20XX年、どんな病気にもかからない人工の肉体「ノア」への置換施術をめぐる物語で、無料でノアを提供するという噂を聞いて集まった参加者たちが「人類置換プログラム」に挑む。運営協力とチケット販売はPrimalade（Primalade制作公演ではない）。スタッフによるヒント対応あり。",
+      "endDate": "2026-12-20",
+      "eventUrl": null,
+      "genres": [
+        "謎解き"
+      ],
+      "id": 67,
+      "imagePageUrl": null,
+      "imageUrl": null,
+      "ongoing": false,
+      "prefecture": "愛知県",
+      "priceText": "一般4,000円／U22+学割3,600円（12月18日は平日割引で400円引き、当日券は300円増し）",
+      "region": "中部・東海",
+      "runs": [
+        {
+          "datesNote": null,
+          "endDate": "2026-12-20",
+          "prefecture": "愛知県",
+          "startDate": "2026-12-18",
+          "venue": "名古屋"
+        },
+        {
+          "datesNote": "名古屋公演は2026年12月18日（金）〜20日（日）の3日間。公演時間は説明・解説込みで約120分。1チーム最大4名（チケット3枚以下の購入では他の参加者と同チームになる場合あり、4枚同時購入で自グループのみのチームになる）。公式サイトは見当たらず、情報とチケット販売はESCAPE.IDの公演ページに集約されている",
+          "endDate": "2026-12-20",
+          "prefecture": "愛知県",
+          "startDate": "2026-12-18",
+          "venue": "ふれあい貸し会議室 栄No142（愛知県名古屋市中区栄4-2-10 栗ビル9階E）"
+        }
+      ],
+      "sourceName": "ESCAPE.ID 公演ページ（運営協力・チケット販売：Primalade）",
+      "startDate": "2026-12-18",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": "https://escape.id/primalade-org/e-hiramatu-replace-nagoya/",
+      "title": "人類置換プログラム",
+      "venue": "名古屋",
       "venueType": "limited",
       "webOnly": false
     },
@@ -790,6 +832,42 @@
       "ticketUrl": "https://escape.id/uzu-org/e-metro_ishitsu/",
       "title": "東京メトロ整備課 異失物係",
       "venue": "東京メトロ駅施設・沿線（集合：新宿三丁目駅某所）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": null,
+      "description": "没入型体験レーベル「ヰ空間」の最新作。美術展スタッフとして松屋浅草に潜入し、主催財団の悪事を示す証拠を探す潜入捜査・対話型体験。約70分、1回1〜4人、20歳以上限定。原則火曜休み。",
+      "endDate": "2026-12-27",
+      "eventUrl": "https://i-ku-kan.com/department",
+      "genres": [
+        "イマーシブ",
+        "謎解き"
+      ],
+      "id": 122,
+      "imagePageUrl": "https://i-ku-kan.com/department",
+      "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/6cb7491c-e285-4bc7-bf82-478a6970f88b",
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": "平日 4,000円／土日祝 4,500円（税込・1名）",
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": null,
+          "endDate": "2026-12-27",
+          "prefecture": "東京都",
+          "startDate": "2026-10-29",
+          "venue": "松屋浅草 3階 都粋ショップ跡地"
+        }
+      ],
+      "sourceName": "ヰ空間公式サイト／Machihack!チケットページ",
+      "startDate": "2026-10-29",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": "https://www.machihack.com/tickets/750d297d-cfef-4ea4-b359-1ee306507a38",
+      "title": "潜入百貨店",
+      "venue": "松屋浅草 3階 都粋ショップ跡地",
       "venueType": "limited",
       "webOnly": false
     },
@@ -1737,6 +1815,48 @@
     },
     {
       "category": "onsite",
+      "datesNote": "開催時間17:30〜21:00。休催日は2026年12月31日〜2027年1月3日。観覧無料で事前申込不要のためチケット販売はない。",
+      "description": "広島城の冬季夜間イベント（17:30～21:00、2026年12月31日～2027年1月3日は休催）。観覧無料でチケット販売はない。",
+      "endDate": "2027-01-11",
+      "eventUrl": "https://hiroshimacastle.com",
+      "genres": [
+        "展示"
+      ],
+      "id": 218,
+      "imagePageUrl": "https://hiroshimacastle.com",
+      "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/0e87ef90-5b05-4218-9292-656ba32c9256",
+      "ongoing": false,
+      "prefecture": "広島県",
+      "priceText": "無料・事前申込不要",
+      "region": "中国・四国",
+      "runs": [
+        {
+          "datesNote": "開催時間17:30〜21:00。休催日：2026年12月31日〜2027年1月3日",
+          "endDate": "2027-01-11",
+          "prefecture": "広島県",
+          "startDate": "2026-12-18",
+          "venue": "広島城（広島市中区基町21-1）"
+        },
+        {
+          "datesNote": "開催時間17:30〜21:00。休催日は2026年12月31日〜2027年1月3日。観覧無料で事前申込不要のためチケット販売はない。",
+          "endDate": "2027-01-11",
+          "prefecture": "広島県",
+          "startDate": "2026-12-18",
+          "venue": "広島城"
+        }
+      ],
+      "sourceName": "広島城 宵めぐり 2026 公式ウェブサイト／広島市公式ウェブサイト",
+      "startDate": "2026-12-18",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "広島城 宵めぐり 2026",
+      "venue": "広島城（広島市中区基町21-1）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
       "datesNote": null,
       "description": "福岡城跡の石垣や木々を、人々の存在や風雨で変化するインタラクティブなアート空間に変える夜の野外アート展。7年ぶり3回目の開催。",
       "endDate": "2027-01-11",
@@ -1887,6 +2007,41 @@
     },
     {
       "category": "onsite",
+      "datesNote": "国内在住者料金は購入者だけでなく来場者全員の日本在住証明（在留カード・運転免許証・マイナンバーカード等）が入場時に必要。確認できない券は現地で1枚＋10,000円の差額支払い。同行者は無料のぴあ会員登録と本人のスマホへの電子チケット分配が必要（分配されていないと入場不可）。",
+      "description": "竣工から百年を迎える九段ハウスを舞台に、観客が晩餐の招待客として館内をめぐるDAZZLEのイマーシブシアター。ダンスと「記憶の皿」で東京の百年をたどる。所要約90分、開場は開演30分前。1月4日・5日休演。チケットはチケットぴあで各開場時刻まで販売。",
+      "endDate": "2027-01-16",
+      "eventUrl": "https://tokyoimmersivedining.com/InformationTicket",
+      "genres": [
+        "イマーシブ"
+      ],
+      "id": 12,
+      "imagePageUrl": "https://tokyoimmersivedining.com/InformationTicket",
+      "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/7d642169-e594-4dd5-905c-ffaffa7a5688",
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": "国内在住者 平日23,000円、金夜・土日祝・12/30〜1/3 25,000円、スペシャルデー27,000円（税込）。当日券は+1,000円",
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": null,
+          "endDate": "2027-01-16",
+          "prefecture": "東京都",
+          "startDate": "2026-12-18",
+          "venue": "kudan house（九段ハウス）"
+        }
+      ],
+      "sourceName": "百年目の晩餐 LONGING 公式サイト／イマーシブナビ",
+      "startDate": "2026-12-18",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": "https://w.pia.jp/t/tokyoimmersivedining/",
+      "title": "イマーシブシアター『百年目の晩餐 LONGING』",
+      "venue": "kudan house（九段ハウス）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
       "datesNote": "心斎橋会場は全日程で会場当日券のみの販売（公式ページ記載）のため、オンラインのチケット販売URLはない。",
       "description": "音と聴覚に訴えるイマーシブ展覧会。来場者は被験者として6つの実験室を巡り、音が感情を書き換える体験をする。",
       "endDate": "2027-01-17",
@@ -2005,6 +2160,76 @@
       "ticketUrl": null,
       "title": "『マスコットオールスター 前夜祭ミッション！』",
       "venue": "名古屋駅・栄・久屋大通・IGアリーナ周辺",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "期間限定。当日窓口購入制。",
+      "description": "異世界に連れていかれる「くらやみ列車」を舞台にしたサウンドホラー。乗ったら最後、乗客は亡霊に乗り移られ殺されてしまう。",
+      "endDate": "2027-01-17",
+      "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+      "genres": [
+        "ホラー"
+      ],
+      "id": 405,
+      "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
+      "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": "1,200円（1〜4名、約25分）",
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": "期間限定。当日窓口購入制。",
+          "endDate": "2027-01-17",
+          "prefecture": "東京都",
+          "startDate": "2026-12-18",
+          "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
+        }
+      ],
+      "sourceName": "タイトー公式",
+      "startDate": "2026-12-18",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "くらやみ列車",
+      "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "開催日は水・金・土・日・祝（12/16、1/1〜3除く）、12/24・28・29も開催。所要時間2時間、2人1組。",
+      "description": "タンブルウィードの毎年恒例クリスマス・ペア・ナゾトキ・イベント。今年のテーマは「子どものゲーム」。2人1組のホール型公演。公演限定の持ち帰りナゾ『Merry Mystery Present』・オリジナルステッカー・ミニ巾着付き。",
+      "endDate": "2027-01-17",
+      "eventUrl": "https://tumbleweed.jp/event/xmas26",
+      "genres": [
+        "謎解き"
+      ],
+      "id": 512,
+      "imagePageUrl": "https://tumbleweed.jp/event/xmas26",
+      "imageUrl": "https://images.microcms-assets.io/assets/1035a640a8044fd09940f419a92280cc/8154617b1049456d8da2e36e3bea8a06/26Xmas_KVyoko.jpg?fit=crop&amp;w=1200&amp;h=630&amp;fm=jpg",
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": "ペアチケット（2名分・グッズ付き）12,000円（学生割引あり）",
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": "開催日は水・金・土・日・祝（12/16、1/1〜3除く）、12/24・28・29も開催。所要時間2時間、2人1組。",
+          "endDate": "2027-01-17",
+          "prefecture": "東京都",
+          "startDate": "2026-12-04",
+          "venue": "タンブルウィード スイッチ下北沢（東京都世田谷区北沢2-15-15 末広ビル2F）"
+        }
+      ],
+      "sourceName": "タンブルウィード公式サイト",
+      "startDate": "2026-12-04",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "『メリー・パニック・クリスマス！』",
+      "venue": "タンブルウィード スイッチ下北沢（東京都世田谷区北沢2-15-15 末広ビル2F）",
       "venueType": "limited",
       "webOnly": false
     },
@@ -2459,6 +2684,41 @@
     },
     {
       "category": "onsite",
+      "datesNote": "営業時間17:00〜19:00（最終入場18:30）、約30分、1組最大4名、7歳以上。チケット販売は12/15 18:00〜予定。",
+      "description": "世界最大級のお化け屋敷「戦慄迷宮」にVRゴーグルを装着して入る、ゴーグル装着型心霊ツアー。現実の病院空間にMR技術で亡霊が重なって現れる。製作：ABAL、主催：富士急行。",
+      "endDate": "2027-01-31",
+      "eventUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
+      "genres": [
+        "ホラー"
+      ],
+      "id": 391,
+      "imagePageUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
+      "imageUrl": "http://www.fujiq.jp/igflrr000000003t-img/ogimage.png",
+      "ongoing": false,
+      "prefecture": "山梨県",
+      "priceText": "2,000円（税込）",
+      "region": "中部",
+      "runs": [
+        {
+          "datesNote": "営業時間17:00〜19:00（最終入場18:30）、約30分、1組最大4名、7歳以上。チケット販売は12/15 18:00〜予定。",
+          "endDate": "2027-01-31",
+          "prefecture": "山梨県",
+          "startDate": "2026-12-18",
+          "venue": "富士急ハイランド「戦慄迷宮」（山梨県富士吉田市新倉5-6-1）"
+        }
+      ],
+      "sourceName": "ABAL（PR TIMES 2026-12-11）／ふらいと",
+      "startDate": "2026-12-18",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
+      "title": "『MR戦慄迷宮』",
+      "venue": "富士急ハイランド「戦慄迷宮」（山梨県富士吉田市新倉5-6-1）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
       "datesNote": null,
       "description": "怪盗Xから玉野競輪場に眠る秘宝を守る周遊謎解き。LINEを使い、所要90〜150分。",
       "endDate": "2027-01-31",
@@ -2539,6 +2799,49 @@
       "ticketUrl": null,
       "title": "やまぐちゼロカーボン・チャレンジ×リアル謎解き『物語の悪役に立ち向かえ！』",
       "venue": "吉香公園（岩国市）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "周遊謎解きは2026年12月18日〜2027年2月6日。最後の謎は2027年2月7日に浜名湖ガーデンパークで開催の「まるっと！グルっと！中央区つながるフェスタ2027」会場で挑戦する。参加はLINE公式アカウントから。",
+      "description": "浜松市中央区の各地域を巡る周遊謎解きラリー。チューオーアドベンターと一緒に各地域のスポットを巡り、すべての謎を解くと抽選で景品が当たる。",
+      "endDate": "2027-02-07",
+      "eventUrl": "https://www.city.hamamatsu.shizuoka.jp/c-machi/20270207.html",
+      "genres": [
+        "謎解き",
+        "周遊型"
+      ],
+      "id": 217,
+      "imagePageUrl": "https://www.tanteijelly.com/events/chuo-ku-nazotoki-adventure-2026/",
+      "imageUrl": "https://www.tanteijelly.com/wp-content/uploads/2026/11/chuo-ku-nazotoki-kv2.jpg",
+      "ongoing": false,
+      "prefecture": "静岡県",
+      "priceText": "無料",
+      "region": "中部・東海",
+      "runs": [
+        {
+          "datesNote": "周遊期間は2026年12月18日〜2027年2月6日。クリア者向け最終編イベントは2027年2月7日に浜名湖ガーデンパークで開催",
+          "endDate": "2027-02-06",
+          "prefecture": "静岡県",
+          "startDate": "2026-12-18",
+          "venue": "舞坂宿脇本陣・三方原古戦場・万斛庄屋公園・浜松まつり会館・浜松城 ほか（浜松市中央区内）"
+        },
+        {
+          "datesNote": "周遊謎解きは2026年12月18日〜2027年2月6日。最後の謎は2027年2月7日に浜名湖ガーデンパークで開催の「まるっと！グルっと！中央区つながるフェスタ2027」会場で挑戦する。参加はLINE公式アカウントから。",
+          "endDate": "2027-02-07",
+          "prefecture": "静岡県",
+          "startDate": "2026-12-18",
+          "venue": "浜松市中央区内（浜松城、万斛庄屋公園、舞坂宿脇本陣、浜松まつり会館、三方原古戦場）"
+        }
+      ],
+      "sourceName": "浜松市公式サイト",
+      "startDate": "2026-12-18",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "中央区ぐるっと！謎解きアドベンチャー",
+      "venue": "舞坂宿脇本陣・三方原古戦場・万斛庄屋公園・浜松まつり会館・浜松城 ほか（浜松市中央区内）",
       "venueType": "limited",
       "webOnly": false
     },
@@ -4064,6 +4367,41 @@
     },
     {
       "category": "onsite",
+      "datesNote": "チケットはチケットぴあ独占販売で2026年11月10日12:00発売開始。前売券販売は2027年4月17日23:59まで",
+      "description": "Webtoon『俺だけレベルアップな件』の体験型エキシビション大阪展。実物大の造形物に照明・サウンド・大画面映像を組み合わせ、原作の名場面を再現。最弱のE級ハンターだった水篠旬の成長をインタラクティブな展示でたどる。東京展（11月1日閉幕）の熱気を受け、関西ファンの要望に応えて開催。大阪展限定イベントやカフェ内PLAY ZONEも予定。毎日11:00〜20:00（最終入場19:30）。",
+      "endDate": "2027-04-18",
+      "eventUrl": "https://sololeveling-exhibition.com",
+      "genres": [
+        "展示"
+      ],
+      "id": 96,
+      "imagePageUrl": "https://sololeveling-exhibition.com",
+      "imageUrl": "https://sololeveling-exhibition.com/wp-content/uploads/2026/11/logo-jp-scaled-1.webp",
+      "ongoing": false,
+      "prefecture": "大阪府",
+      "priceText": "前売 大人 平日2,800円／土日祝3,100円、当日 大人 平日3,300円／土日祝3,600円、スーパーパス3,800円。学生・子ども料金、ファミリーチケットあり",
+      "region": "関西",
+      "runs": [
+        {
+          "datesNote": "チケットはチケットぴあ独占販売で2026年11月10日12:00発売開始。前売券販売は2027年4月17日23:59まで",
+          "endDate": "2027-04-18",
+          "prefecture": "大阪府",
+          "startDate": "2026-12-18",
+          "venue": "三井ショッピングパーク ららぽーとEXPOCITY内 特設会場"
+        }
+      ],
+      "sourceName": "『俺だけレベルアップな件』展 公式サイト",
+      "startDate": "2026-12-18",
+      "status": "now",
+      "ticketDeadline": null,
+      "ticketUrl": "https://w.pia.jp/t/sololeveling-ex/",
+      "title": "『俺だけレベルアップな件』展 大阪",
+      "venue": "三井ショッピングパーク ららぽーとEXPOCITY内 特設会場",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
       "datesNote": "仙台店 2026-11-13〜2026-12-20、福岡・西鉄ホール 2027-04-29〜2027-05-05 でも開催。渋谷一般販売 2026-10-31〜。",
       "description": "謎だらけの南極大陸からの脱出を目指すリアル脱出ゲーム。所要約120分（制限約60分）。",
       "endDate": "2027-05-05",
@@ -5297,6 +5635,13 @@
           "prefecture": "東京都",
           "startDate": "2026-12-05",
           "venue": "千住エリア（北千住駅周辺〜旧日光街道・千住大橋）"
+        },
+        {
+          "datesNote": "2026/12/19のみの特別貸切列車。北千住9:20発→日光方面、定員115名、旅行代金10,000円、事前予約制。申込締切は12/15で終了しており、記録としての追加。車内ではCatrip制作のこの日だけの謎解き、記念硬券・弁当付き。",
+          "endDate": "2026-12-19",
+          "prefecture": "東京都",
+          "startDate": "2026-12-19",
+          "venue": "東武鉄道 特別貸切「足立姫列車」（北千住→日光）"
         }
       ],
       "sourceName": "スクウェア・エニックス発表（産経・PR TIMES転載／電ファミニコゲーマー）",
@@ -6096,273 +6441,6 @@
     },
     {
       "category": "onsite",
-      "datesNote": "国内在住者料金は購入者だけでなく来場者全員の日本在住証明（在留カード・運転免許証・マイナンバーカード等）が入場時に必要。確認できない券は現地で1枚＋10,000円の差額支払い。同行者は無料のぴあ会員登録と本人のスマホへの電子チケット分配が必要（分配されていないと入場不可）。",
-      "description": "竣工から百年を迎える九段ハウスを舞台に、観客が晩餐の招待客として館内をめぐるDAZZLEのイマーシブシアター。ダンスと「記憶の皿」で東京の百年をたどる。所要約90分、開場は開演30分前。1月4日・5日休演。チケットはチケットぴあで各開場時刻まで販売。",
-      "endDate": "2027-01-16",
-      "eventUrl": "https://tokyoimmersivedining.com/InformationTicket",
-      "genres": [
-        "イマーシブ"
-      ],
-      "id": 12,
-      "imagePageUrl": "https://tokyoimmersivedining.com/InformationTicket",
-      "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/7d642169-e594-4dd5-905c-ffaffa7a5688",
-      "ongoing": false,
-      "prefecture": "東京都",
-      "priceText": "国内在住者 平日23,000円、金夜・土日祝・12/30〜1/3 25,000円、スペシャルデー27,000円（税込）。当日券は+1,000円",
-      "region": "関東",
-      "runs": [
-        {
-          "datesNote": null,
-          "endDate": "2027-01-16",
-          "prefecture": "東京都",
-          "startDate": "2026-12-18",
-          "venue": "kudan house（九段ハウス）"
-        }
-      ],
-      "sourceName": "百年目の晩餐 LONGING 公式サイト／イマーシブナビ",
-      "startDate": "2026-12-18",
-      "status": "upcoming",
-      "ticketDeadline": null,
-      "ticketUrl": "https://w.pia.jp/t/tokyoimmersivedining/",
-      "title": "イマーシブシアター『百年目の晩餐 LONGING』",
-      "venue": "kudan house（九段ハウス）",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
-      "datesNote": "名古屋公演は2026年12月18日（金）〜20日（日）の3日間。公演時間は説明・解説込みで約120分。1チーム最大4名（チケット3枚以下の購入では他の参加者と同チームになる場合あり、4枚同時購入で自グループのみのチームになる）。公式サイトは見当たらず、情報とチケット販売はESCAPE.IDの公演ページに集約されている",
-      "description": "謎制作「ひらまつ」によるプレミアムホール型の謎解き公演。致死性のウイルスが流行する20XX年、どんな病気にもかからない人工の肉体「ノア」への置換施術をめぐる物語で、無料でノアを提供するという噂を聞いて集まった参加者たちが「人類置換プログラム」に挑む。運営協力とチケット販売はPrimalade（Primalade制作公演ではない）。スタッフによるヒント対応あり。",
-      "endDate": "2026-12-20",
-      "eventUrl": null,
-      "genres": [
-        "謎解き"
-      ],
-      "id": 67,
-      "imagePageUrl": null,
-      "imageUrl": null,
-      "ongoing": false,
-      "prefecture": "愛知県",
-      "priceText": "一般4,000円／U22+学割3,600円（12月18日は平日割引で400円引き、当日券は300円増し）",
-      "region": "中部・東海",
-      "runs": [
-        {
-          "datesNote": null,
-          "endDate": "2026-12-20",
-          "prefecture": "愛知県",
-          "startDate": "2026-12-18",
-          "venue": "名古屋"
-        },
-        {
-          "datesNote": "名古屋公演は2026年12月18日（金）〜20日（日）の3日間。公演時間は説明・解説込みで約120分。1チーム最大4名（チケット3枚以下の購入では他の参加者と同チームになる場合あり、4枚同時購入で自グループのみのチームになる）。公式サイトは見当たらず、情報とチケット販売はESCAPE.IDの公演ページに集約されている",
-          "endDate": "2026-12-20",
-          "prefecture": "愛知県",
-          "startDate": "2026-12-18",
-          "venue": "ふれあい貸し会議室 栄No142（愛知県名古屋市中区栄4-2-10 栗ビル9階E）"
-        }
-      ],
-      "sourceName": "ESCAPE.ID 公演ページ（運営協力・チケット販売：Primalade）",
-      "startDate": "2026-12-18",
-      "status": "upcoming",
-      "ticketDeadline": null,
-      "ticketUrl": "https://escape.id/primalade-org/e-hiramatu-replace-nagoya/",
-      "title": "人類置換プログラム",
-      "venue": "名古屋",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
-      "datesNote": "チケットはチケットぴあ独占販売で2026年11月10日12:00発売開始。前売券販売は2027年4月17日23:59まで",
-      "description": "Webtoon『俺だけレベルアップな件』の体験型エキシビション大阪展。実物大の造形物に照明・サウンド・大画面映像を組み合わせ、原作の名場面を再現。最弱のE級ハンターだった水篠旬の成長をインタラクティブな展示でたどる。東京展（11月1日閉幕）の熱気を受け、関西ファンの要望に応えて開催。大阪展限定イベントやカフェ内PLAY ZONEも予定。毎日11:00〜20:00（最終入場19:30）。",
-      "endDate": "2027-04-18",
-      "eventUrl": "https://sololeveling-exhibition.com",
-      "genres": [
-        "展示"
-      ],
-      "id": 96,
-      "imagePageUrl": "https://sololeveling-exhibition.com",
-      "imageUrl": "https://sololeveling-exhibition.com/wp-content/uploads/2026/11/logo-jp-scaled-1.webp",
-      "ongoing": false,
-      "prefecture": "大阪府",
-      "priceText": "前売 大人 平日2,800円／土日祝3,100円、当日 大人 平日3,300円／土日祝3,600円、スーパーパス3,800円。学生・子ども料金、ファミリーチケットあり",
-      "region": "関西",
-      "runs": [
-        {
-          "datesNote": "チケットはチケットぴあ独占販売で2026年11月10日12:00発売開始。前売券販売は2027年4月17日23:59まで",
-          "endDate": "2027-04-18",
-          "prefecture": "大阪府",
-          "startDate": "2026-12-18",
-          "venue": "三井ショッピングパーク ららぽーとEXPOCITY内 特設会場"
-        }
-      ],
-      "sourceName": "『俺だけレベルアップな件』展 公式サイト",
-      "startDate": "2026-12-18",
-      "status": "upcoming",
-      "ticketDeadline": null,
-      "ticketUrl": "https://w.pia.jp/t/sololeveling-ex/",
-      "title": "『俺だけレベルアップな件』展 大阪",
-      "venue": "三井ショッピングパーク ららぽーとEXPOCITY内 特設会場",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
-      "datesNote": "周遊謎解きは2026年12月18日〜2027年2月6日。最後の謎は2027年2月7日に浜名湖ガーデンパークで開催の「まるっと！グルっと！中央区つながるフェスタ2027」会場で挑戦する。参加はLINE公式アカウントから。",
-      "description": "浜松市中央区の各地域を巡る周遊謎解きラリー。チューオーアドベンターと一緒に各地域のスポットを巡り、すべての謎を解くと抽選で景品が当たる。",
-      "endDate": "2027-02-07",
-      "eventUrl": "https://www.city.hamamatsu.shizuoka.jp/c-machi/20270207.html",
-      "genres": [
-        "謎解き",
-        "周遊型"
-      ],
-      "id": 217,
-      "imagePageUrl": "https://www.tanteijelly.com/events/chuo-ku-nazotoki-adventure-2026/",
-      "imageUrl": "https://www.tanteijelly.com/wp-content/uploads/2026/11/chuo-ku-nazotoki-kv2.jpg",
-      "ongoing": false,
-      "prefecture": "静岡県",
-      "priceText": "無料",
-      "region": "中部・東海",
-      "runs": [
-        {
-          "datesNote": "周遊期間は2026年12月18日〜2027年2月6日。クリア者向け最終編イベントは2027年2月7日に浜名湖ガーデンパークで開催",
-          "endDate": "2027-02-06",
-          "prefecture": "静岡県",
-          "startDate": "2026-12-18",
-          "venue": "舞坂宿脇本陣・三方原古戦場・万斛庄屋公園・浜松まつり会館・浜松城 ほか（浜松市中央区内）"
-        },
-        {
-          "datesNote": "周遊謎解きは2026年12月18日〜2027年2月6日。最後の謎は2027年2月7日に浜名湖ガーデンパークで開催の「まるっと！グルっと！中央区つながるフェスタ2027」会場で挑戦する。参加はLINE公式アカウントから。",
-          "endDate": "2027-02-07",
-          "prefecture": "静岡県",
-          "startDate": "2026-12-18",
-          "venue": "浜松市中央区内（浜松城、万斛庄屋公園、舞坂宿脇本陣、浜松まつり会館、三方原古戦場）"
-        }
-      ],
-      "sourceName": "浜松市公式サイト",
-      "startDate": "2026-12-18",
-      "status": "upcoming",
-      "ticketDeadline": null,
-      "ticketUrl": null,
-      "title": "中央区ぐるっと！謎解きアドベンチャー",
-      "venue": "舞坂宿脇本陣・三方原古戦場・万斛庄屋公園・浜松まつり会館・浜松城 ほか（浜松市中央区内）",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
-      "datesNote": "開催時間17:30〜21:00。休催日は2026年12月31日〜2027年1月3日。観覧無料で事前申込不要のためチケット販売はない。",
-      "description": "広島城の冬季夜間イベント（17:30～21:00、2026年12月31日～2027年1月3日は休催）。観覧無料でチケット販売はない。",
-      "endDate": "2027-01-11",
-      "eventUrl": "https://hiroshimacastle.com",
-      "genres": [
-        "展示"
-      ],
-      "id": 218,
-      "imagePageUrl": "https://hiroshimacastle.com",
-      "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/0e87ef90-5b05-4218-9292-656ba32c9256",
-      "ongoing": false,
-      "prefecture": "広島県",
-      "priceText": "無料・事前申込不要",
-      "region": "中国・四国",
-      "runs": [
-        {
-          "datesNote": "開催時間17:30〜21:00。休催日：2026年12月31日〜2027年1月3日",
-          "endDate": "2027-01-11",
-          "prefecture": "広島県",
-          "startDate": "2026-12-18",
-          "venue": "広島城（広島市中区基町21-1）"
-        },
-        {
-          "datesNote": "開催時間17:30〜21:00。休催日は2026年12月31日〜2027年1月3日。観覧無料で事前申込不要のためチケット販売はない。",
-          "endDate": "2027-01-11",
-          "prefecture": "広島県",
-          "startDate": "2026-12-18",
-          "venue": "広島城"
-        }
-      ],
-      "sourceName": "広島城 宵めぐり 2026 公式ウェブサイト／広島市公式ウェブサイト",
-      "startDate": "2026-12-18",
-      "status": "upcoming",
-      "ticketDeadline": null,
-      "ticketUrl": null,
-      "title": "広島城 宵めぐり 2026",
-      "venue": "広島城（広島市中区基町21-1）",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
-      "datesNote": "営業時間17:00〜19:00（最終入場18:30）、約30分、1組最大4名、7歳以上。チケット販売は12/15 18:00〜予定。",
-      "description": "世界最大級のお化け屋敷「戦慄迷宮」にVRゴーグルを装着して入る、ゴーグル装着型心霊ツアー。現実の病院空間にMR技術で亡霊が重なって現れる。製作：ABAL、主催：富士急行。",
-      "endDate": "2027-01-31",
-      "eventUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
-      "genres": [
-        "ホラー"
-      ],
-      "id": 391,
-      "imagePageUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
-      "imageUrl": "http://www.fujiq.jp/igflrr000000003t-img/ogimage.png",
-      "ongoing": false,
-      "prefecture": "山梨県",
-      "priceText": "2,000円（税込）",
-      "region": "中部",
-      "runs": [
-        {
-          "datesNote": "営業時間17:00〜19:00（最終入場18:30）、約30分、1組最大4名、7歳以上。チケット販売は12/15 18:00〜予定。",
-          "endDate": "2027-01-31",
-          "prefecture": "山梨県",
-          "startDate": "2026-12-18",
-          "venue": "富士急ハイランド「戦慄迷宮」（山梨県富士吉田市新倉5-6-1）"
-        }
-      ],
-      "sourceName": "ABAL（PR TIMES 2026-12-11）／ふらいと",
-      "startDate": "2026-12-18",
-      "status": "upcoming",
-      "ticketDeadline": null,
-      "ticketUrl": "https://www.fujiq.jp/event/mrsennritsumeikyu.html",
-      "title": "『MR戦慄迷宮』",
-      "venue": "富士急ハイランド「戦慄迷宮」（山梨県富士吉田市新倉5-6-1）",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
-      "datesNote": "期間限定。当日窓口購入制。",
-      "description": "異世界に連れていかれる「くらやみ列車」を舞台にしたサウンドホラー。乗ったら最後、乗客は亡霊に乗り移られ殺されてしまう。",
-      "endDate": "2027-01-17",
-      "eventUrl": "https://www.taito.co.jp/kurayami/shinjuku",
-      "genres": [
-        "ホラー"
-      ],
-      "id": 405,
-      "imagePageUrl": "https://www.taito.co.jp/kurayami/shinjuku",
-      "imageUrl": "https://www.taito.co.jp/Content/images/gc/kurayami/banner_19201080_kurayami_shinjuku.jpg",
-      "ongoing": false,
-      "prefecture": "東京都",
-      "priceText": "1,200円（1〜4名、約25分）",
-      "region": "関東",
-      "runs": [
-        {
-          "datesNote": "期間限定。当日窓口購入制。",
-          "endDate": "2027-01-17",
-          "prefecture": "東京都",
-          "startDate": "2026-12-18",
-          "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）"
-        }
-      ],
-      "sourceName": "タイトー公式",
-      "startDate": "2026-12-18",
-      "status": "upcoming",
-      "ticketDeadline": null,
-      "ticketUrl": null,
-      "title": "くらやみ列車",
-      "venue": "くらやみ遊園地 新宿南口ゲームワールド店（東京都新宿区新宿3-35-8 タイトーステーション新宿南口ゲームワールド店 B2）",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
       "datesNote": null,
       "description": "KAGENAZO×JR東日本びゅうツーリズム＆セールスの貸切列車イマーシブミステリーツアー。2026-12-19一日限り開催。上野10:10発、横川着後、碓氷峠鉄道文化むらを舞台に捜索する。推奨年齢15歳以上。予約はJR東日本びゅうツーリズム＆セールスの予約ページから。",
       "endDate": "2026-12-19",
@@ -6593,6 +6671,42 @@
     },
     {
       "category": "onsite",
+      "datesNote": "参加にはスマートフォンとLINEアプリが必要。公式ページ未確認（新選組ポータル公式Threadsおよびナゾヒロバによる）。",
+      "description": "JR東海主催、タカラッシュ制作の街歩き周遊型謎解き。ヒツジンとともに新選組ゆかりの地を巡り試練に挑戦する。京都編・東京編それぞれ3スポットを巡り、エリアを制覇すると最終試験に挑戦できる。",
+      "endDate": "2027-05-31",
+      "eventUrl": null,
+      "genres": [
+        "謎解き",
+        "周遊型"
+      ],
+      "id": 511,
+      "imagePageUrl": null,
+      "imageUrl": null,
+      "ongoing": false,
+      "prefecture": "京都府・東京都",
+      "priceText": "無料（各スポットの参拝料・交通費は自己負担）",
+      "region": "関西",
+      "runs": [
+        {
+          "datesNote": "参加にはスマートフォンとLINEアプリが必要。公式ページ未確認（新選組ポータル公式Threadsおよびナゾヒロバによる）。",
+          "endDate": "2027-05-31",
+          "prefecture": "京都府・東京都",
+          "startDate": "2026-12-19",
+          "venue": "京都・東京（京都編：壬生寺、金戒光明寺、京都鶴屋鶴寿庵／東京編：寛永寺根本中堂、不忍池弁天堂、傳通院）"
+        }
+      ],
+      "sourceName": "新選組ポータル公式Threads／ナゾヒロバ",
+      "startDate": "2026-12-19",
+      "status": "upcoming",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "『挑め！夢見るヒツジの新選組入隊試験』",
+      "venue": "京都・東京（京都編：壬生寺、金戒光明寺、京都鶴屋鶴寿庵／東京編：寛永寺根本中堂、不忍池弁天堂、傳通院）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
       "datesNote": "開催時間11:00〜21:00（最終入場20:45）。4人1組のチーム制（1人参加も可、その場の参加者とチームを組む）",
       "description": "「平成恋愛展」「あの職員室」を手がけた博展のIntangible Studioによる体験型イベント。仲間が次々と不在になりワンオペになったサンタからSOSが届き、来場者は助っ人「SANTA Crew」として原宿の配送スタジオ「SANTA BASE」で、手紙の読み取り・おもちゃのピック・梱包・そりへの積み込みといったクリスマス直前の出荷準備に追われる。出荷数に応じてサンタクロースランクが認定され、参加者全員にお礼の「サンタエナドリ」が配られる。",
       "endDate": "2026-12-24",
@@ -6623,6 +6737,49 @@
       "ticketUrl": "https://d.pass-store.jp/products/ticket-santasos-2026-12-20",
       "title": "『SANTA SOS』",
       "venue": "WAG GALLERY & PROJECT SPACE（東京都渋谷区神宮前4-26-28 JUNK YARD 3F）※会場名「SANTA BASE」",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "12/12・13（東京国際フォーラム）に続き、12/20（日）12:00〜18:00（最終入場17:30）にベルサール飯田橋ファーストB1Fで再演。公式ページに「本謎解きは過去に開催した公演の再演となります」と明記。料金は公式ページに金額の記載がなく未確認（現行の2,000円は12/12・13回時点のもの）。12/20回は全6章、所要60〜90分、制限時間なし、会場周遊型、スマホ＋LINE公式アカウント登録が必要。受付は会場内ホワイエ。",
+      "description": "東京こころフェス2026の体験型謎解きアトラクション。参加者自身が物語の主人公となり、会場を巡りながら3つの「感情の扉」を開く全6章の周遊型謎解き。「自分の気持ちがわからなくなる」心のモヤモヤの原因や無理をしてしまう背景に、心理学の視点から触れられる。謎解き制作は「なぞのデザイナー」、監修は精神科医・ゆうきゆう（ゆうメンタルクリニック）。主催はこころフェス実行委員会。所要60〜90分、制限時間なし、会場周遊型、スマートフォンとLINE公式アカウントの登録が必要。",
+      "endDate": "2026-12-20",
+      "eventUrl": "https://556fes.com/challenge",
+      "genres": [
+        "謎解き",
+        "周遊型"
+      ],
+      "id": 335,
+      "imagePageUrl": "https://556fes.com/challenge",
+      "imageUrl": "https://556fes.com/wp-content/uploads/cropped-%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3.png",
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": "謎解き券2,000円（税込・フェス入場券付き）。フェス入場券のみは500円",
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。会場は東京国際フォーラム。制限時間60分。",
+          "endDate": "2026-12-13",
+          "prefecture": "東京都",
+          "startDate": "2026-12-12",
+          "venue": "東京国際フォーラム"
+        },
+        {
+          "datesNote": "2026年12月20日（日）12:00〜18:00（最終入場17:30）。過去に開催した公演の再演。全6章、所要60〜90分、制限時間なし、会場周遊型、スマートフォンとLINE公式アカウントの登録が必要。謎解き受付は会場内ホワイエ。",
+          "endDate": "2026-12-20",
+          "prefecture": "東京都",
+          "startDate": "2026-12-20",
+          "venue": "ベルサール飯田橋ファーストB1F"
+        }
+      ],
+      "sourceName": "東京こころフェス2026公式サイト（556fes.com）",
+      "startDate": "2026-12-20",
+      "status": "upcoming",
+      "ticketDeadline": null,
+      "ticketUrl": "https://556fes.com/tokyo2026",
+      "title": "『閉ざされた心からの脱出』",
+      "venue": "ベルサール飯田橋ファーストB1F",
       "venueType": "limited",
       "webOnly": false
     },
@@ -7049,6 +7206,42 @@
       "ticketUrl": null,
       "title": "『Q.とある男女は謎解き公演に参加した。なぜか？』",
       "venue": "ナゾニカ中野坂上（東京都中野区中央2-8-21）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "公式ページ未確認（ホテルシーモア公式Facebookおよびじゃらんのプラン情報による）。予約サイトにより料金が異なる場合あり（じゃらんでは21,000円〜）。",
+      "description": "ホテルシーモアで一夜限りの体験型マーダーミステリー。聖夜のホテルから消えたプレゼントの謎を追う。登場人物になりきり、LINEで会話・手がかりを集めて犯人を推理する。12/26 20:00スタート、12/27 9:00結末。LINE対応のスマホ・タブレットが必要。18歳以上。",
+      "endDate": "2026-12-27",
+      "eventUrl": null,
+      "genres": [
+        "マーダーミステリー",
+        "宿泊型"
+      ],
+      "id": 514,
+      "imagePageUrl": null,
+      "imageUrl": null,
+      "ongoing": false,
+      "prefecture": "和歌山県",
+      "priceText": "1泊2食付き 20,000円",
+      "region": "関西",
+      "runs": [
+        {
+          "datesNote": "公式ページ未確認（ホテルシーモア公式Facebookおよびじゃらんのプラン情報による）。予約サイトにより料金が異なる場合あり（じゃらんでは21,000円〜）。",
+          "endDate": "2026-12-27",
+          "prefecture": "和歌山県",
+          "startDate": "2026-12-26",
+          "venue": "SHIRAHAMA KEY TERRACE HOTEL SEAMORE（和歌山県白浜町）"
+        }
+      ],
+      "sourceName": "ホテルシーモア公式Facebook／じゃらん",
+      "startDate": "2026-12-26",
+      "status": "upcoming",
+      "ticketDeadline": null,
+      "ticketUrl": "https://www.jalan.net/yad348385/plan/plan04544497/",
+      "title": "『ブラックサンタは遅れてやってくる～消えたプレゼントの謎～』",
+      "venue": "SHIRAHAMA KEY TERRACE HOTEL SEAMORE（和歌山県白浜町）",
       "venueType": "limited",
       "webOnly": false
     },
@@ -7778,6 +7971,42 @@
       "ticketUrl": null,
       "title": "『愛してマイダーリン』",
       "venue": "ナゾニカ中野坂上（東京都中野区中央2-8-21）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "1/8・11・13・24・25・27は登場人物の性別が入れ替わった「あべこべver.」（通常料金＋300円）。中学生以下の参加は注意。",
+      "description": "オバケンの畏怖咽び家特別公演。特殊捜査0課として連続殺人事件に挑む没入体験型ホラー。古民家を探索・捜査・推理・選択して物語を進める。定員6名、所要時間最大80分（プレイ約50分）。",
+      "endDate": "2027-02-01",
+      "eventUrl": "https://obaken-event.wixsite.com/scariest-episode-q27",
+      "genres": [
+        "ホラー",
+        "イマーシブ"
+      ],
+      "id": 510,
+      "imagePageUrl": "https://obaken-event.wixsite.com/scariest-episode-q27",
+      "imageUrl": "https://static.wixstatic.com/media/6f6498_7c296cce802e4129846948340f392532%7Emv2.png/v1/fit/w_2500,h_1330,al_c/6f6498_7c296cce802e4129846948340f392532%7Emv2.png",
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": "前売り7,500円／当日8,000円／当日リベンジ6,000円（税込、チケット手数料別）",
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": "1/8・11・13・24・25・27は登場人物の性別が入れ替わった「あべこべver.」（通常料金＋300円）。中学生以下の参加は注意。",
+          "endDate": "2027-02-01",
+          "prefecture": "東京都",
+          "startDate": "2027-01-08",
+          "venue": "方南町「ある一軒家」（集合：東京メトロ丸の内線 方南町駅1番出口、東京都杉並区堀之内1-1-1）"
+        }
+      ],
+      "sourceName": "オバケン公式サイト（畏怖咽び家）",
+      "startDate": "2027-01-08",
+      "status": "upcoming",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "『シブンシ〜錯綜する真実〜』",
+      "venue": "方南町「ある一軒家」（集合：東京メトロ丸の内線 方南町駅1番出口、東京都杉並区堀之内1-1-1）",
       "venueType": "limited",
       "webOnly": false
     },
@@ -9127,6 +9356,78 @@
     },
     {
       "category": "onsite",
+      "datesNote": "会場・料金・チケット情報は公式未発表。ふらいと12/16版「注目の体験型イベント12選」の投稿による。",
+      "description": "SBGCのボードゲーム特化型謎解き公演。名作ボードゲーム「クアックサルバー」と謎解きが融合した180分の公演。東京で再演。",
+      "endDate": "2027-02-23",
+      "eventUrl": null,
+      "genres": [
+        "謎解き",
+        "脱出ゲーム"
+      ],
+      "id": 508,
+      "imagePageUrl": null,
+      "imageUrl": null,
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": null,
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": "会場・料金・チケット情報は公式未発表。ふらいと12/16版「注目の体験型イベント12選」の投稿による。",
+          "endDate": "2027-02-23",
+          "prefecture": "東京都",
+          "startDate": "2027-02-21",
+          "venue": "東京（会場未発表）"
+        }
+      ],
+      "sourceName": "ふらいと12/16版「注目の体験型イベント12選」投稿",
+      "startDate": "2027-02-21",
+      "status": "upcoming",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "『クアックサルバーからの脱出』",
+      "venue": "東京（会場未発表）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "会場・料金・チケット情報は公式未発表。ふらいと12/16版「注目の体験型イベント12選」の投稿による。",
+      "description": "SBGCのボードゲーム特化型謎解き公演。前作の裏側で起きていた物語を描く高難度の180分公演。前作体験者限定。東京で再演。",
+      "endDate": "2027-02-23",
+      "eventUrl": null,
+      "genres": [
+        "謎解き",
+        "脱出ゲーム"
+      ],
+      "id": 509,
+      "imagePageUrl": null,
+      "imageUrl": null,
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": null,
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": "会場・料金・チケット情報は公式未発表。ふらいと12/16版「注目の体験型イベント12選」の投稿による。",
+          "endDate": "2027-02-23",
+          "prefecture": "東京都",
+          "startDate": "2027-02-21",
+          "venue": "東京（会場未発表）"
+        }
+      ],
+      "sourceName": "ふらいと12/16版「注目の体験型イベント12選」投稿",
+      "startDate": "2027-02-21",
+      "status": "upcoming",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "『クアックサルバーからの脱出2』",
+      "venue": "東京（会場未発表）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
       "datesNote": "入場料は未発表（2026年12月時点）。出展マニアの募集は2026年11月30日〜12月20日",
       "description": "「マニア」をテーマにした展示即売会。全国のマニアやコレクターが出展し、偏愛のコレクションや品々を展示・販売する。Vol.9は飯田橋の学校跡地（3F）を会場に2日間開催される",
       "endDate": "2027-02-28",
@@ -9306,6 +9607,42 @@
       "ticketUrl": null,
       "title": "AnotherVision『JOURNEY』",
       "venue": "ベルサール新宿グランド コンファレンスセンター（住友不動産新宿グランドタワー5F）",
+      "venueType": "limited",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "会場・料金・チケット情報は公式未発表。ふらいと12/13版「注目の体験型イベント12選」の投稿による。",
+      "description": "参加者全員がドラマの登場人物となり、ホテルで発生した殺人事件の真相に迫る体験型ミステリー。",
+      "endDate": "2027-04-04",
+      "eventUrl": null,
+      "genres": [
+        "マーダーミステリー",
+        "イマーシブ"
+      ],
+      "id": 513,
+      "imagePageUrl": null,
+      "imageUrl": null,
+      "ongoing": false,
+      "prefecture": "東京都",
+      "priceText": null,
+      "region": "関東",
+      "runs": [
+        {
+          "datesNote": "会場・料金・チケット情報は公式未発表。ふらいと12/13版「注目の体験型イベント12選」の投稿による。",
+          "endDate": "2027-04-04",
+          "prefecture": "東京都",
+          "startDate": "2027-04-03",
+          "venue": "東京（会場未発表）"
+        }
+      ],
+      "sourceName": "ふらいと12/13版「注目の体験型イベント12選」投稿",
+      "startDate": "2027-04-03",
+      "status": "upcoming",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "『ザ・ミッドナイトサスペンス2027「歌声は沈黙の彼方に」』",
+      "venue": "東京（会場未発表）",
       "venueType": "limited",
       "webOnly": false
     },
@@ -10342,7 +10679,7 @@
       "title": "星座と光の物語",
       "venue": "オンライン（ブラウザ）",
       "venueType": "limited",
-      "webOnly": false
+      "webOnly": true
     },
     {
       "category": "online",
@@ -10760,6 +11097,41 @@
       "ticketUrl": null,
       "title": "『アルティメットビンゴ 〜終わらないビンゴパーティー〜』",
       "venue": "各地のリアル脱出ゲーム店・東京ミステリーサーカス",
+      "venueType": "permanent",
+      "webOnly": false
+    },
+    {
+      "category": "onsite",
+      "datesNote": "30〜60分、予約不要。ドリンクワンオーダー制。",
+      "description": "コトリ譚のカフェ謎解き。フォカッチャ専門店で楽しめる。かくれんぼが得意な猫のリクを探す。",
+      "endDate": null,
+      "eventUrl": "https://itsumono-neko-kakurenbo.pages.dev/shop",
+      "genres": [
+        "謎解き"
+      ],
+      "id": 507,
+      "imagePageUrl": "https://itsumono-neko-kakurenbo.pages.dev/shop",
+      "imageUrl": "https://itsumono-neko-kakurenbo.pages.dev/ogp.jpg",
+      "ongoing": true,
+      "prefecture": "大阪府",
+      "priceText": "1人1,200円（税込）＋ドリンクワンオーダー制",
+      "region": "関西",
+      "runs": [
+        {
+          "datesNote": "30〜60分、予約不要。ドリンクワンオーダー制。",
+          "endDate": null,
+          "prefecture": "大阪府",
+          "startDate": "2027-01-08",
+          "venue": "今日も今日とてフォカッチャ（大阪市港区弁天4-12-3 クロスコア弁天町1F）"
+        }
+      ],
+      "sourceName": "コトリ譚公式サイト",
+      "startDate": "2027-01-08",
+      "status": "permanent",
+      "ticketDeadline": null,
+      "ticketUrl": null,
+      "title": "『いつもの猫の、かくれんぼ』",
+      "venue": "今日も今日とてフォカッチャ（大阪市港区弁天4-12-3 クロスコア弁天町1F）",
       "venueType": "permanent",
       "webOnly": false
     },
@@ -16636,42 +17008,6 @@
     {
       "category": "onsite",
       "datesNote": null,
-      "description": "没入型体験レーベル「ヰ空間」の最新作。美術展スタッフとして松屋浅草に潜入し、主催財団の悪事を示す証拠を探す潜入捜査・対話型体験。約70分、1回1〜4人、20歳以上限定。原則火曜休み。",
-      "endDate": "2026-12-14",
-      "eventUrl": "https://i-ku-kan.com/department",
-      "genres": [
-        "イマーシブ",
-        "謎解き"
-      ],
-      "id": 122,
-      "imagePageUrl": "https://i-ku-kan.com/department",
-      "imageUrl": "https://storage.googleapis.com/production-os-assets/assets/6cb7491c-e285-4bc7-bf82-478a6970f88b",
-      "ongoing": false,
-      "prefecture": "東京都",
-      "priceText": "平日 4,000円／土日祝 4,500円（税込・1名）",
-      "region": "関東",
-      "runs": [
-        {
-          "datesNote": null,
-          "endDate": "2026-12-14",
-          "prefecture": "東京都",
-          "startDate": "2026-10-29",
-          "venue": "松屋浅草 3階 都粋ショップ跡地"
-        }
-      ],
-      "sourceName": "ヰ空間公式サイト／Machihack!チケットページ",
-      "startDate": "2026-10-29",
-      "status": "ended",
-      "ticketDeadline": null,
-      "ticketUrl": "https://www.machihack.com/tickets/750d297d-cfef-4ea4-b359-1ee306507a38",
-      "title": "潜入百貨店",
-      "venue": "松屋浅草 3階 都粋ショップ跡地",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
-      "datesNote": null,
       "description": "映画『踊る大捜査線 N.E.W.』とのタイアップによる周遊型脱出ゲーム。参加者は警視庁特別捜査課の刑事となり、青島らとともに山手線沿線の駅や施設を巡り、犯罪グループ「ペンタゴン」の事件を解決する。",
       "endDate": "2026-12-13",
       "eventUrl": "https://escape.id/odoru/",
@@ -16837,42 +17173,6 @@
       "ticketUrl": null,
       "title": "封印都市ナガクテ 戦国の秘宝と未来の鍵",
       "venue": "長久手古戦場記念館（スタート＆ゴール）・長久手市内",
-      "venueType": "limited",
-      "webOnly": false
-    },
-    {
-      "category": "onsite",
-      "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。Xの紹介投稿では12月20日・ベルサール飯田橋ファーストとされていたが、公式特設ページの記載（12月12日・13日／東京国際フォーラム）を正とした",
-      "description": "東京こころフェス2026の体験型謎解きアトラクション。参加者自身が物語の主人公となり、会場を巡りながら3つの「感情の扉」を開く全4章の周遊型謎解き（制限時間60分）。「自分の気持ちがわからなくなる」心のモヤモヤの原因や無理をしてしまう背景に、心理学の視点から触れられる。謎解き制作は「なぞのデザイナー」、監修は精神科医・ゆうきゆう（ゆうメンタルクリニック）。主催はこころフェス実行委員会",
-      "endDate": "2026-12-13",
-      "eventUrl": "https://556fes.com/challenge",
-      "genres": [
-        "謎解き",
-        "周遊型"
-      ],
-      "id": 335,
-      "imagePageUrl": "https://556fes.com/challenge",
-      "imageUrl": "https://556fes.com/wp-content/uploads/cropped-%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3.png",
-      "ongoing": false,
-      "prefecture": "東京都",
-      "priceText": "謎解き券2,000円（税込・フェス入場券付き）。フェス入場券のみは500円",
-      "region": "関東",
-      "runs": [
-        {
-          "datesNote": "開催は12月12日・13日の2日間。受付10:00〜17:00（最終入場16:30）。Xの紹介投稿では12月20日・ベルサール飯田橋ファーストとされていたが、公式特設ページの記載（12月12日・13日／東京国際フォーラム）を正とした",
-          "endDate": "2026-12-13",
-          "prefecture": "東京都",
-          "startDate": "2026-12-12",
-          "venue": "東京国際フォーラム"
-        }
-      ],
-      "sourceName": "東京こころフェス2026公式サイト（556fes.com）",
-      "startDate": "2026-12-12",
-      "status": "ended",
-      "ticketDeadline": null,
-      "ticketUrl": "https://556fes.com/tokyo2026",
-      "title": "『閉ざされた心からの脱出』",
-      "venue": "東京国際フォーラム",
       "venueType": "limited",
       "webOnly": false
     },
