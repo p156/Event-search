@@ -373,7 +373,8 @@ function onDate(e, d){
   const runs = (e.runs && e.runs.length) ? e.runs : [e];
   return runs.some(r => {
     const s = r.startDate || e.startDate || "", en = r.endDate || e.endDate || "";
-    return (!s || s <= d) && (!en || en >= d);
+    return (!s || s <= d) && (!en || en >= d)
+      && (!Array.isArray(r.performanceDates) || r.performanceDates.includes(d));
   });
 }
 function matches(e){
