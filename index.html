@@ -405,6 +405,28 @@ function onDate(e, d){
   const runs = (e.runs && e.runs.length) ? e.runs : [e];
   return runs.some(r => runOnDate(r, e, d));
 }
+/* 地域・日付の絞り込みに一致した公演（run）。絞り込みがなければ全公演。
+   matches() の判定と card() の会場・会期表示、キーワード検索で共通して使う。
+   トップレベルの venue／会期は複数会場の行では1会場分しか表せないため、
+   旧コードでは検索にヒットした公演とカード表示が食い違っていた
+   （例：関東・2/1で東京公演がヒットする『地獄に堕ちる展』のカードが
+   終了済みの大阪会場を表示）。 */
+function matchedRuns(e){
+  const runs = (e.runs && e.runs.length) ? e.runs : [e];
+  if (!regionSel.size && !dateSel) return runs;
+  return runs.filter(r => {
+    if (regionSel.size && !runRegions(r, e).some(x => regionSel.has(x))) return false;
+    if (dateSel && !runOnDate(r, e, dateSel)) return false;
+    return true;
+  });
+}
+/* その行が持つ地域ラベルの一覧（全公演の和集合）。常設カードの地域判定で使う。 */
+function eventRegions(e){
+  const runs = (e.runs && e.runs.length) ? e.runs : [e];
+  const out = new Set();
+  runs.forEach(r => runRegions(r, e).forEach(x => out.add(x)));
+  return [...out];
+}
 function matches(e){
   if (e.venueType === "permanent") return false;
   if (e.category === "online") return false;
@@ -415,16 +437,14 @@ function matches(e){
        複数会場の行では1会場分しか表せないため、旧コードでは #118（町田・名古屋）が
        関西に、#192（東京）・#359（舞浜）が関西に、#172（大阪）が関東にしか出ない
        誤表示があった。いずれかの run が地域・日付の両方に合えば表示する。 */
-    const runs = (e.runs && e.runs.length) ? e.runs : [e];
-    const ok = runs.some(r => {
-      if (regionSel.size && !runRegions(r, e).some(x => regionSel.has(x))) return false;
-      if (dateSel && !runOnDate(r, e, dateSel)) return false;
-      return true;
-    });
-    if (!ok) return false;
+    if (!matchedRuns(e).length) return false;
   }
   if (query){
-    const hay = [e.title, e.venue, e.prefecture, e.region, (e.genres||[]).join(" ")].join(" ");
+    /* キーワード検索も一致した公演の会場・都道府県・地域で判定する。
+       トップレベルの venue は1会場分しかないため、旧コードでは会場名
+       （例：電気文化会館）で検索しても名古屋公演がヒットしなかった。 */
+    const mr = matchedRuns(e);
+    const hay = [e.title, ...mr.map(r => [r.venue, r.prefecture, runRegions(r, e).join(" ")].join(" ")), (e.genres||[]).join(" ")].join(" ");
     if (!hay.includes(query)) return false;
   }
   return true;
@@ -453,11 +473,19 @@ function card(e){
     ? `<ul class="runs">${e.runs.map(r => `<li>${esc(r.venue||"")}（${period(r)}）</li>`).join("")}</ul>` : "";
   const detail = (e.description || e.datesNote || runs)
     ? `<details><summary>詳細</summary>${e.description?`<p>${esc(e.description)}</p>`:""}${e.datesNote?`<p>${esc(e.datesNote)}</p>`:""}${runs}</details>` : "";
+  /* 絞り込み中は一致した公演の会場・会期を表示する。トップレベルの venue／
+     会期は1会場分しかないため、旧コードでは検索にヒットした東京公演と
+     カード表示（終了済みの大阪会場）が食い違っていた。絞り込みなし・
+     単一会場・オンラインは従来通りトップレベルの表示。 */
+  const mr = (regionSel.size || dateSel) && e.category !== "online" && (e.runs||[]).length ? matchedRuns(e) : null;
+  const meta = (mr && mr.length)
+    ? mr.map(r => `${esc(r.venue||"")}<br>${period(r)}${r.prefecture?` ・ ${esc(r.prefecture)}`:""}`).join("<br>")
+    : `${esc(e.venue||"")}<br>${period(e)}${e.prefecture?` ・ ${esc(e.prefecture)}`:""}`;
   return `<article class="card" data-eid="${e.id}">${img}<div class="body">
     <h2>${esc(e.title)}</h2>
     ${onlineTags(e)}
     ${expBadge(e)}
-    <div class="meta">${esc(e.venue||"")}<br>${period(e)}${e.prefecture?` ・ ${esc(e.prefecture)}`:""}</div>
+    <div class="meta">${meta}</div>
     ${e.priceText?`<div class="price">${esc(e.priceText)}</div>`:""}
     <div class="genres">${(e.genres||[]).map(g=>`<span class="genre">${esc(g)}</span>`).join("")}</div>
     ${detail}
@@ -750,9 +778,14 @@ function storeCard2(c){
 }
 function cardMatches(c){
   if (sGroup !== "すべて" && !cardGroups(c).includes(sGroup)) return false;
-  if (sRegionSel.size && !c.members.some(e => sRegionSel.has(e.region))) return false;
+  /* 地域は公演（run）単位で判定する。トップレベルの region は複数会場の行では
+     1会場分しか表せないため、旧コードでは #360『おばあちゃんが残した遺産の謎』
+     （池袋・京都・横浜・静岡の4会場）のカードが「中部・東海」にしか出ず、
+     関東・関西で検索できなかった。いずれかの会員のいずれかの公演が地域に
+     合えば表示する。 */
+  if (sRegionSel.size && !c.members.some(e => eventRegions(e).some(x => sRegionSel.has(x)))) return false;
   if (sQuery){
-    const hay = c.name + " " + c.members.map(e => [e.title, e.venue, e.prefecture].join(" ")).join(" ") + " " + c.entries.map(x => x.label + " " + x.full).join(" ");
+    const hay = c.name + " " + c.members.map(e => [e.title, e.venue, e.prefecture, ...(e.runs||[]).map(r => [r.venue, r.prefecture].join(" "))].join(" ")).join(" ") + " " + c.entries.map(x => x.label + " " + x.full).join(" ");
     if (!hay.includes(sQuery)) return false;
   }
   return true;
@@ -761,7 +794,7 @@ function renderStoreChips(){
   const gc = document.getElementById("sgChips");
   gc.innerHTML = SGROUPS.map(g => `<span class="chip ${sGroup===g?"active":""}" data-g="${g}">${g}</span>`).join("");
   gc.querySelectorAll(".chip").forEach(c => c.onclick = () => { sGroup = c.dataset.g; renderStores(); });
-  const regions = [...new Set(DATA.filter(e=>e.venueType==="permanent").map(e => e.region).filter(Boolean))].sort();
+  const regions = [...new Set(DATA.filter(e=>e.venueType==="permanent").flatMap(e => eventRegions(e)))].sort();
   const rc = document.getElementById("srChips");
   rc.innerHTML = regions.map(r => `<span class="chip ${sRegionSel.has(r)?"active":""}" data-r="${esc(r)}">${esc(r)}</span>`).join("");
   rc.querySelectorAll(".chip").forEach(c => c.onclick = () => { sRegionSel.has(c.dataset.r) ? sRegionSel.delete(c.dataset.r) : sRegionSel.add(c.dataset.r); renderStores(); });

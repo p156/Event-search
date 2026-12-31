@@ -62,21 +62,60 @@ if (e.category === "online") return "オンライン";
 const p = e.prefecture || e.region || "";
 return p.split("・").map(s => s.replace(/(県|府|都)$/,"")).join("・") || "全国";
 }
+function eventRuns(e){ return (e.runs && e.runs.length) ? e.runs : [e]; }
+function runPrefectures(r, e){ return (r.prefecture || e.prefecture || "").split("・").map(s => s.trim()).filter(Boolean); }
+function isTokyoRun(r, e){ return runPrefectures(r, e).includes("東京都"); }
+/* 抽選の対象となる公演。東京限定のときは東京の公演だけを見る。
+   トップレベルの都道府県・会期は複数会場の行では1会場分しか表せないため、
+   旧コードでは東京公演が終了した行（VIVANT 東京 11/27終了、認知症世界 東京
+   12/27終了）が東京限定の抽選に残り「開催中」と出ていた。 */
+function relevantRuns(e){
+  const runs = eventRuns(e);
+  if (scope !== "tokyo") return runs;
+  const tok = runs.filter(r => isTokyoRun(r, e));
+  if (tok.length) return tok;
+  /* run に東京都がないがトップレベルが東京都の行は、行自体を東京公演とする */
+  if (runPrefectures(e, e).includes("東京都")) return [e];
+  return [];
+}
+function runStart(r, e){ return r.startDate || e.startDate || ""; }
+function runEnd(r, e){ return r.endDate || e.endDate || ""; }
+function pool(){
+  return DATA.filter(e => e.venueType !== "permanent" && e.category !== "online"
+    && relevantRuns(e).some(r => { const en = runEnd(r, e); return !en || en >= TODAY; }));
+}
+/* ラベル・日程の基準となる公演：開催中の公演があればそれ、なければ直近の
+   開催予定の公演、どちらもなければ最も遅くまでやる公演。 */
+function labelRun(e){
+  const rel = relevantRuns(e);
+  if (!rel.length) return e;
+  const active = rel.find(r => {
+    const s = runStart(r, e), en = runEnd(r, e);
+    return (!s || s <= TODAY) && (!en || en >= TODAY);
+  });
+  if (active) return active;
+  const future = rel.filter(r => runStart(r, e) > TODAY)
+    .sort((a, b) => runStart(a, e).localeCompare(runStart(b, e)));
+  if (future.length) return future[0];
+  return rel.slice().sort((a, b) => runEnd(b, e).localeCompare(runEnd(a, e)))[0];
+}
 function autoLabel(e){
-const until = e.startDate? diffDays(e.startDate, TODAY): null;
-const left = e.endDate? diffDays(e.endDate, TODAY): null;
-if (until === 0) return "🆕本日開幕";
-if (until!== null && until > 0 && until <= 7) return "🆕開幕直前";
-if (until!== null && until > 7) return "📢開催予定";
-if (left!== null && left <= 7) return "⏰まもなく終了";
-return "🎪開催中";
+  const r = labelRun(e);
+  const until = runStart(r, e) ? diffDays(runStart(r, e), TODAY) : null;
+  const left = runEnd(r, e) ? diffDays(runEnd(r, e), TODAY) : null;
+  if (until === 0) return "🆕本日開幕";
+  if (until!== null && until > 0 && until <= 7) return "🆕開幕直前";
+  if (until!== null && until > 7) return "📢開催予定";
+  if (left!== null && left <= 7) return "⏰まもなく終了";
+  return "🎪開催中";
 }
 function periodText(e){
-if (e.ongoing &&!e.endDate) return "常時開催";
-const a = md(e.startDate), b = md(e.endDate);
-if (a && b) return a+"〜"+b;
-if (a) return a+"〜";
-return b? "〜"+b: "";
+  if (e.ongoing &&!e.endDate) return "常時開催";
+  const r = labelRun(e);
+  const a = md(runStart(r, e)), b = md(runEnd(r, e));
+  if (a && b) return a+"〜"+b;
+  if (a) return a+"〜";
+  return b? "〜"+b: "";
 }
 function autoSummary(e){
 let t = (e.description || "").replace(/\s+/g,"");
@@ -90,12 +129,6 @@ for (const s of sentences){
   if (out.length >= 60) break;
 }
 return out || t;
-}
-function isTokyo(e){ return e.prefecture === "東京都" || (e.runs||[]).some(r => r.prefecture === "東京都");}
-function pool(){
-return DATA.filter(e => e.venueType!== "permanent" && e.category!== "online"
-&& (!e.endDate || e.endDate >= TODAY)
-&& (scope!== "tokyo" || isTokyo(e)));
 }
 function draw(n, exclude){
 const p = pool().filter(e =>!(exclude||[]).includes(e.id));
